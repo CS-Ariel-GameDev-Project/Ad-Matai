@@ -1,0 +1,2405 @@
+fileFormatVersion: 2
+guid: f18a7361ffdd3d145a832c9b61fc313b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8064347523273425788
+    second: commander-sheet_0
+  - first:
+      213: 7698883489925898359
+    second: commander-sheet_1
+  - first:
+      213: -7144475842107662244
+    second: commander-sheet_2
+  - first:
+      213: 1382531999518939333
+    second: commander-sheet_3
+  - first:
+      213: 4150224222986795751
+    second: commander-sheet_4
+  - first:
+      213: -6362975295069901665
+    second: commander-sheet_5
+  - first:
+      213: 8025954510730318056
+    second: commander-sheet_6
+  - first:
+      213: -7510982569175623085
+    second: commander-sheet_7
+  - first:
+      213: 2484467196462668160
+    second: commander-sheet_8
+  - first:
+      213: -279908759217428732
+    second: commander-sheet_9
+  - first:
+      213: -3363679705680542634
+    second: commander-sheet_10
+  - first:
+      213: -2044529431181488522
+    second: commander-sheet_11
+  - first:
+      213: 8623837333560851542
+    second: commander-sheet_12
+  - first:
+      213: -4489049849944765451
+    second: commander-sheet_13
+  - first:
+      213: 938140868366961918
+    second: commander-sheet_14
+  - first:
+      213: 3023507749653148407
+    second: commander-sheet_15
+  - first:
+      213: 1479040835842871320
+    second: commander-sheet_16
+  - first:
+      213: 3066973866292105683
+    second: commander-sheet_17
+  - first:
+      213: 8228345885008561038
+    second: commander-sheet_18
+  - first:
+      213: -526411534712902930
+    second: commander-sheet_19
+  - first:
+      213: 2919125541165269596
+    second: commander-sheet_20
+  - first:
+      213: 5541548630574055091
+    second: commander-sheet_21
+  - first:
+      213: 9129559320409163190
+    second: commander-sheet_22
+  - first:
+      213: -765110636138727435
+    second: commander-sheet_23
+  - first:
+      213: 7837451566615419066
+    second: commander-sheet_24
+  - first:
+      213: 6234078551897377745
+    second: commander-sheet_25
+  - first:
+      213: 495772958847705529
+    second: commander-sheet_26
+  - first:
+      213: 6896889083614915965
+    second: commander-sheet_27
+  - first:
+      213: -2229044412916328845
+    second: commander-sheet_28
+  - first:
+      213: -7737923596414497061
+    second: commander-sheet_29
+  - first:
+      213: 1303981296664600182
+    second: commander-sheet_30
+  - first:
+      213: 6937111950329793953
+    second: commander-sheet_31
+  - first:
+      213: -4344928366285113454
+    second: commander-sheet_32
+  - first:
+      213: -8220965489486463928
+    second: commander-sheet_33
+  - first:
+      213: -6721091106789326649
+    second: commander-sheet_34
+  - first:
+      213: -3550364514283223400
+    second: commander-sheet_35
+  - first:
+      213: 6851903204926607041
+    second: commander-sheet_36
+  - first:
+      213: 3367835290720947612
+    second: commander-sheet_37
+  - first:
+      213: 1522348093808780845
+    second: commander-sheet_38
+  - first:
+      213: 563755363964386187
+    second: commander-sheet_39
+  - first:
+      213: 4228343559378732517
+    second: commander-sheet_40
+  - first:
+      213: -3515006054208864566
+    second: commander-sheet_41
+  - first:
+      213: 8936749778459965002
+    second: commander-sheet_42
+  - first:
+      213: -279822659058551742
+    second: commander-sheet_43
+  - first:
+      213: -8902010618276562687
+    second: commander-sheet_44
+  - first:
+      213: -6200622986472061725
+    second: commander-sheet_45
+  - first:
+      213: 3906957630699941240
+    second: commander-sheet_46
+  - first:
+      213: -3037255510971167646
+    second: commander-sheet_47
+  - first:
+      213: -690970492608550395
+    second: commander-sheet_48
+  - first:
+      213: -673267048145087065
+    second: commander-sheet_49
+  - first:
+      213: 435476179329233859
+    second: commander-sheet_50
+  - first:
+      213: 7478635661067887848
+    second: commander-sheet_51
+  - first:
+      213: -2858187543005841440
+    second: commander-sheet_52
+  - first:
+      213: 5125337633276685229
+    second: commander-sheet_53
+  - first:
+      213: -1877667500798257550
+    second: commander-sheet_54
+  - first:
+      213: 4266960756071253385
+    second: commander-sheet_55
+  - first:
+      213: 1777117356128933102
+    second: commander-sheet_56
+  - first:
+      213: -8938542950358815257
+    second: commander-sheet_57
+  - first:
+      213: 3930560181106348571
+    second: commander-sheet_58
+  - first:
+      213: -2071023584159170383
+    second: commander-sheet_59
+  - first:
+      213: 6017523625633305426
+    second: commander-sheet_60
+  - first:
+      213: -26022942331353164
+    second: commander-sheet_61
+  - first:
+      213: 248248905996187931
+    second: commander-sheet_62
+  - first:
+      213: -411182214560034283
+    second: commander-sheet_63
+  - first:
+      213: -4563097303237205117
+    second: commander-sheet_64
+  - first:
+      213: -5262879056914936357
+    second: commander-sheet_65
+  - first:
+      213: 6267978439065463038
+    second: commander-sheet_66
+  - first:
+      213: -3651854059484740171
+    second: commander-sheet_67
+  - first:
+      213: 6917289331331699689
+    second: commander-sheet_68
+  - first:
+      213: 6721368404168305116
+    second: commander-sheet_69
+  - first:
+      213: -3445259444702146934
+    second: commander-sheet_70
+  - first:
+      213: 3711890048115422663
+    second: commander-sheet_71
+  - first:
+      213: 2372875309067796659
+    second: commander-sheet_72
+  - first:
+      213: -2079521623632398089
+    second: commander-sheet_73
+  - first:
+      213: 2103507372681338478
+    second: commander-sheet_74
+  - first:
+      213: 5355286076669295550
+    second: commander-sheet_75
+  - first:
+      213: 6308644337130423208
+    second: commander-sheet_76
+  - first:
+      213: 134059238766623305
+    second: commander-sheet_77
+  - first:
+      213: 6386961984870445294
+    second: commander-sheet_78
+  - first:
+      213: 3411503305005592210
+    second: commander-sheet_79
+  - first:
+      213: -6933353070463689869
+    second: commander-sheet_80
+  - first:
+      213: -4118222446534361247
+    second: commander-sheet_81
+  - first:
+      213: -4051748601043865278
+    second: commander-sheet_82
+  - first:
+      213: 3022574752334103501
+    second: commander-sheet_83
+  - first:
+      213: -8366710968988460589
+    second: commander-sheet_84
+  - first:
+      213: -4810059078054508245
+    second: commander-sheet_85
+  - first:
+      213: 4347910622367140502
+    second: commander-sheet_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: commander-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 996
+        width: 368
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73830e78515aef60800000000000000
+      internalID: 8064347523273425788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1071
+        width: 291
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77027206ebde7da60800000000000000
+      internalID: 7698883489925898359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 836
+        width: 409
+        height: 586
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5020dc1319b9dc90800000000000000
+      internalID: -7144475842107662244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1111
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8dfe1578dbf2310800000000000000
+      internalID: 1382531999518939333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1063
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea795521fe889930800000000000000
+      internalID: 4150224222986795751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1083
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ca5ce7eab22b7a0800000000000000
+      internalID: -6362975295069901665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1059
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0568baa1be16f60800000000000000
+      internalID: 8025954510730318056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1085
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ad222f521a3c790800000000000000
+      internalID: -7510982569175623085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1081
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089944d70c99a7220800000000000000
+      internalID: 2484467196462668160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1079
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407235d67709d1cf0800000000000000
+      internalID: -279908759217428732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1077
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65488b4112fc151d0800000000000000
+      internalID: -3363679705680542634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1081
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e8891905f50a3e0800000000000000
+      internalID: -2044529431181488522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1063
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c75a32d560ea770800000000000000
+      internalID: 8623837333560851542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 1061
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb850b02f0b3b1c0800000000000000
+      internalID: -4489049849944765451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 663
+        width: 231
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc0a483622f40d00800000000000000
+      internalID: 938140868366961918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1046
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f277b17748a5f920800000000000000
+      internalID: 3023507749653148407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1043
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81016bccdcb968410800000000000000
+      internalID: 1479040835842871320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 713
+        width: 393
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d15fbb5b74109a20800000000000000
+      internalID: 3066973866292105683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1033
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e838bfc9cf4f03270800000000000000
+      internalID: 8228345885008561038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 679
+        width: 294
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeae4cb8f7fc1b8f0800000000000000
+      internalID: -526411534712902930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1000
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c520de7a631d28820800000000000000
+      internalID: 2919125541165269596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 986
+        width: 20
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be3bee7e1987ec40800000000000000
+      internalID: 5541548630574055091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 819
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b548d8d4d5b2be70800000000000000
+      internalID: 9129559320409163190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 726
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7f31f1ee7c165f0800000000000000
+      internalID: -765110636138727435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 715
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8d07cdca834cc60800000000000000
+      internalID: 7837451566615419066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 679
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db89b3d965e38650800000000000000
+      internalID: 6234078551897377745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 725
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1ac5d11e651e600800000000000000
+      internalID: 495772958847705529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 730
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7de22c841ca6bf50800000000000000
+      internalID: 6896889083614915965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 676
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3769d8b9ae7d011e0800000000000000
+      internalID: -2229044412916328845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 709
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdec9908c7f5d9490800000000000000
+      internalID: -7737923596414497061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 705
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e527d941ca81210800000000000000
+      internalID: 1303981296664600182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 321
+        width: 339
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad468e7092954060800000000000000
+      internalID: 6937111950329793953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 648
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297be09dba6b3b3c0800000000000000
+      internalID: -4344928366285113454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 659
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cf960a17349ed80800000000000000
+      internalID: -8220965489486463928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 343
+        width: 286
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c009cc8f33e9b2a0800000000000000
+      internalID: -6721091106789326649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 657
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8960ffee8429abec0800000000000000
+      internalID: -3550364514283223400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 18
+        width: 409
+        height: 678
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cec20579a9d61f50800000000000000
+      internalID: 6851903204926607041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 669
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d42757a54fcbe20800000000000000
+      internalID: 3367835290720947612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 560
+        width: 77
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2627fb8687702510800000000000000
+      internalID: 1522348093808780845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 647
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b7151448cd2d700800000000000000
+      internalID: 563755363964386187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 524
+        width: 50
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5841580181eaa30800000000000000
+      internalID: 4228343559378732517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 626
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace7883fd90383fc0800000000000000
+      internalID: -3515006054208864566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_42
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 614
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4638a71396b50c70800000000000000
+      internalID: 8936749778459965002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_43
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 584
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244b5be26cedd1cf0800000000000000
+      internalID: -279822659058551742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_44
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 570
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109bedee184b57480800000000000000
+      internalID: -8902010618276562687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_45
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 490
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e406310f36f2f9a0800000000000000
+      internalID: -6200622986472061725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 490
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d2f52e34d483630800000000000000
+      internalID: 3906957630699941240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 486
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c4770743089d5d0800000000000000
+      internalID: -3037255510971167646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 476
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a6ac57ffd2966f0800000000000000
+      internalID: -690970492608550395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 359
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a51654df2318a6f0800000000000000
+      internalID: -673267048145087065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 437
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c33011274f1b0600800000000000000
+      internalID: 435476179329233859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_51
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 361
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4258e928379c760800000000000000
+      internalID: 7478635661067887848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_52
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 361
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7b0bda29da558d0800000000000000
+      internalID: -2858187543005841440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_53
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 352
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabe5691c6bd02740800000000000000
+      internalID: 5125337633276685229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_54
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 355
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276df983b5f21f5e0800000000000000
+      internalID: -1877667500798257550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_55
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 353
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985c828433a473b30800000000000000
+      internalID: 4266960756071253385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 354
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee41f30e1d699a810800000000000000
+      internalID: 1777117356128933102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_57
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 339
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed6a4a8b8ae3f380800000000000000
+      internalID: -8938542950358815257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_58
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 250
+        width: 30
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b129323e8a72c8630800000000000000
+      internalID: 3930560181106348571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_59
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 325
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b08cb0e50f3243e0800000000000000
+      internalID: -2071023584159170383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_60
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 17
+        width: 205
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253d465fad9828350800000000000000
+      internalID: 6017523625633305426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_61
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 325
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b74456954c83aff0800000000000000
+      internalID: -26022942331353164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_62
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 313
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1938c19015f17300800000000000000
+      internalID: 248248905996187931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_63
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 317
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512d03354ff2b4af0800000000000000
+      internalID: -411182214560034283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_64
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 17
+        width: 190
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383e005dd2f9ca0c0800000000000000
+      internalID: -4563097303237205117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 327
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd0eb4b16f76f6b0800000000000000
+      internalID: -5262879056914936357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 321
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8ed406e255cf650800000000000000
+      internalID: 6267978439065463038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_67
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 305
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b508dcc412025dc0800000000000000
+      internalID: -3651854059484740171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_68
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 266
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e310aa5ff52fff50800000000000000
+      internalID: 6917289331331699689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_69
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 311
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd96cf6c3f8174d50800000000000000
+      internalID: 6721368404168305116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_70
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 250
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e087fe9caff20d0800000000000000
+      internalID: -3445259444702146934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_71
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 272
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c53a331558438330800000000000000
+      internalID: 3711890048115422663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_72
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 282
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0084585852ee020800000000000000
+      internalID: 2372875309067796659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_73
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 184
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8b5a0e91e0423e0800000000000000
+      internalID: -2079521623632398089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_74
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 126
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e16138fc8213d10800000000000000
+      internalID: 2103507372681338478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_75
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 139
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbf77e205cc15a40800000000000000
+      internalID: 5355286076669295550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_76
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 120
+        width: 33
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a340f8999ecc8750800000000000000
+      internalID: 6308644337130423208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_77
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 210
+        width: 44
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a3b89da264cd100800000000000000
+      internalID: 134059238766623305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 111
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0702ee51c03a850800000000000000
+      internalID: 6386961984870445294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 55
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29eede45e28185f20800000000000000
+      internalID: 3411503305005592210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_80
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 96
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bd5aced18c7cf90800000000000000
+      internalID: -6933353070463689869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_81
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 71
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f7740118229d6c0800000000000000
+      internalID: -4118222446534361247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_82
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 74
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241389b4d1c45c7c0800000000000000
+      internalID: -4051748601043865278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_83
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 53
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc340f319b752f920800000000000000
+      internalID: 3022574752334103501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_84
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 39
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d91413d3b873eb80800000000000000
+      internalID: -8366710968988460589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_85
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 39
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b290be7d0cc3f3db0800000000000000
+      internalID: -4810059078054508245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: commander-sheet_86
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 38
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a4751cca1e65c30800000000000000
+      internalID: 4347910622367140502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      commander-sheet_0: 8064347523273425788
+      commander-sheet_1: 7698883489925898359
+      commander-sheet_10: -3363679705680542634
+      commander-sheet_11: -2044529431181488522
+      commander-sheet_12: 8623837333560851542
+      commander-sheet_13: -4489049849944765451
+      commander-sheet_14: 938140868366961918
+      commander-sheet_15: 3023507749653148407
+      commander-sheet_16: 1479040835842871320
+      commander-sheet_17: 3066973866292105683
+      commander-sheet_18: 8228345885008561038
+      commander-sheet_19: -526411534712902930
+      commander-sheet_2: -7144475842107662244
+      commander-sheet_20: 2919125541165269596
+      commander-sheet_21: 5541548630574055091
+      commander-sheet_22: 9129559320409163190
+      commander-sheet_23: -765110636138727435
+      commander-sheet_24: 7837451566615419066
+      commander-sheet_25: 6234078551897377745
+      commander-sheet_26: 495772958847705529
+      commander-sheet_27: 6896889083614915965
+      commander-sheet_28: -2229044412916328845
+      commander-sheet_29: -7737923596414497061
+      commander-sheet_3: 1382531999518939333
+      commander-sheet_30: 1303981296664600182
+      commander-sheet_31: 6937111950329793953
+      commander-sheet_32: -4344928366285113454
+      commander-sheet_33: -8220965489486463928
+      commander-sheet_34: -6721091106789326649
+      commander-sheet_35: -3550364514283223400
+      commander-sheet_36: 6851903204926607041
+      commander-sheet_37: 3367835290720947612
+      commander-sheet_38: 1522348093808780845
+      commander-sheet_39: 563755363964386187
+      commander-sheet_4: 4150224222986795751
+      commander-sheet_40: 4228343559378732517
+      commander-sheet_41: -3515006054208864566
+      commander-sheet_42: 8936749778459965002
+      commander-sheet_43: -279822659058551742
+      commander-sheet_44: -8902010618276562687
+      commander-sheet_45: -6200622986472061725
+      commander-sheet_46: 3906957630699941240
+      commander-sheet_47: -3037255510971167646
+      commander-sheet_48: -690970492608550395
+      commander-sheet_49: -673267048145087065
+      commander-sheet_5: -6362975295069901665
+      commander-sheet_50: 435476179329233859
+      commander-sheet_51: 7478635661067887848
+      commander-sheet_52: -2858187543005841440
+      commander-sheet_53: 5125337633276685229
+      commander-sheet_54: -1877667500798257550
+      commander-sheet_55: 4266960756071253385
+      commander-sheet_56: 1777117356128933102
+      commander-sheet_57: -8938542950358815257
+      commander-sheet_58: 3930560181106348571
+      commander-sheet_59: -2071023584159170383
+      commander-sheet_6: 8025954510730318056
+      commander-sheet_60: 6017523625633305426
+      commander-sheet_61: -26022942331353164
+      commander-sheet_62: 248248905996187931
+      commander-sheet_63: -411182214560034283
+      commander-sheet_64: -4563097303237205117
+      commander-sheet_65: -5262879056914936357
+      commander-sheet_66: 6267978439065463038
+      commander-sheet_67: -3651854059484740171
+      commander-sheet_68: 6917289331331699689
+      commander-sheet_69: 6721368404168305116
+      commander-sheet_7: -7510982569175623085
+      commander-sheet_70: -3445259444702146934
+      commander-sheet_71: 3711890048115422663
+      commander-sheet_72: 2372875309067796659
+      commander-sheet_73: -2079521623632398089
+      commander-sheet_74: 2103507372681338478
+      commander-sheet_75: 5355286076669295550
+      commander-sheet_76: 6308644337130423208
+      commander-sheet_77: 134059238766623305
+      commander-sheet_78: 6386961984870445294
+      commander-sheet_79: 3411503305005592210
+      commander-sheet_8: 2484467196462668160
+      commander-sheet_80: -6933353070463689869
+      commander-sheet_81: -4118222446534361247
+      commander-sheet_82: -4051748601043865278
+      commander-sheet_83: 3022574752334103501
+      commander-sheet_84: -8366710968988460589
+      commander-sheet_85: -4810059078054508245
+      commander-sheet_86: 4347910622367140502
+      commander-sheet_9: -279908759217428732
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

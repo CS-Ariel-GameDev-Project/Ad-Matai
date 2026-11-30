@@ -1,0 +1,40 @@
+AD-MATAI BASE ART PACK
+Generated with the built-in AI image tool using base-map-concept-v2.png as the style reference.
+Art brief: warm cartoon military base, top-down RPG view, olive/cream colors, blank signs.
+Break area brief: empty table with two opposing benches and a brown triangular gabled roof.
+Commander brief: generic olive-uniformed officer in peaked cap, four directions, idle and alternating walking poses.
+
+ROOT FILES
+Seven interaction sites: commander-office, personnel-office, mess-hall, shooting-range,
+parade-ground, guard-post-gate, break-area.
+Also bus-stop and bus. All are PNGs with alpha transparency and blank signs.
+Ground textures and original source sheets are included at full resolution.
+
+CommanderFrames/
+12 separate 362x362 PNGs. Directions down, up, left, right.
+Each direction has idle, step-a and step-b.
+Suggested walking sequence: idle > step-a > idle > step-b.
+commander-sheet.png contains the same 12 poses in a 3-column x 4-row grid.
+Columns: idle, step-a, step-b. Rows: down, up, left, right.
+The A/B names avoid ambiguity between anatomical left/right and screen left/right.
+
+Tiles/
+12 separate 256x256 PNGs: sand, concrete, asphalt and nine pavement/curb pieces.
+For tiles, 256 Pixels Per Unit corresponds to a 1x1 Unity grid cell.
+The nine pavement pieces are NW/N/NE, W/center/E, SW/S/SE.
+Use these to assemble rectangular paved areas. Their joints and repeats need in-engine review.
+This pack does not contain configured Tile or RuleTile assets.
+
+EnvironmentParts/
+12 separate 362x362 transparent cells with fence segments, greenery, rocks, noticeboard,
+bench, flagpole and curb. Original environment-parts.png is a 4-column x 3-row sheet.
+
+STATUS
+Artwork only. No existing scene, controller or animation was changed.
+Use Sprite (2D and UI) when importing these PNGs.
+For individual PNGs choose Single. For source sheets choose Multiple and slice by cell count.
+Use Bilinear filtering for this illustrated style.
+The large building PNGs include transparent padding. Set pivots and world sizes in Unity.
+These AI-generated graphics have not been tested as a Unity walking animation or Tilemap.
+Check gait, alignment, transparency edges and tile connections before final integration.
+The existing pixel-art player can be redesigned separately to match this illustrated art.

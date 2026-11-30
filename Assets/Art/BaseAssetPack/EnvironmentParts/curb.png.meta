@@ -1,0 +1,1703 @@
+fileFormatVersion: 2
+guid: d80dd286b57bee14f9abd0d45713f4bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2037193626151695485
+    second: curb_0
+  - first:
+      213: -5915934372457285964
+    second: curb_1
+  - first:
+      213: -8245930177697224080
+    second: curb_2
+  - first:
+      213: 2439610915590125130
+    second: curb_3
+  - first:
+      213: 6394526427254854117
+    second: curb_4
+  - first:
+      213: -346507090329457429
+    second: curb_5
+  - first:
+      213: -6119497562347761725
+    second: curb_6
+  - first:
+      213: 983345645667581024
+    second: curb_7
+  - first:
+      213: 5973413230907040665
+    second: curb_8
+  - first:
+      213: -2333067396511241915
+    second: curb_9
+  - first:
+      213: 6073991831232551254
+    second: curb_10
+  - first:
+      213: -3458305374388457480
+    second: curb_11
+  - first:
+      213: -8176921298459345350
+    second: curb_12
+  - first:
+      213: 5995254003140637721
+    second: curb_13
+  - first:
+      213: 2262038173048231313
+    second: curb_14
+  - first:
+      213: -5544830328836330090
+    second: curb_15
+  - first:
+      213: 8629892446875983769
+    second: curb_16
+  - first:
+      213: 3467761492196885595
+    second: curb_17
+  - first:
+      213: 7512419096764926866
+    second: curb_18
+  - first:
+      213: -2939313849642109338
+    second: curb_19
+  - first:
+      213: 9040030345489874822
+    second: curb_20
+  - first:
+      213: -8228715819838258199
+    second: curb_21
+  - first:
+      213: 8425855530959456728
+    second: curb_22
+  - first:
+      213: 342300612624401258
+    second: curb_23
+  - first:
+      213: -929757930771322610
+    second: curb_24
+  - first:
+      213: 4943272970654576022
+    second: curb_25
+  - first:
+      213: 3656036519740594035
+    second: curb_26
+  - first:
+      213: -1921348377398372557
+    second: curb_27
+  - first:
+      213: 1491249894484522582
+    second: curb_28
+  - first:
+      213: 3302619516123371667
+    second: curb_29
+  - first:
+      213: -3554015905706113840
+    second: curb_30
+  - first:
+      213: -7754319748325950621
+    second: curb_31
+  - first:
+      213: 5114095842226094100
+    second: curb_32
+  - first:
+      213: -6273858614688448958
+    second: curb_33
+  - first:
+      213: 2697803853025498872
+    second: curb_34
+  - first:
+      213: 7046462279219459401
+    second: curb_35
+  - first:
+      213: -3495505703071834041
+    second: curb_36
+  - first:
+      213: 8699230628222792502
+    second: curb_37
+  - first:
+      213: -9150072965496895921
+    second: curb_38
+  - first:
+      213: -3420114842274651269
+    second: curb_39
+  - first:
+      213: -7867595519612863138
+    second: curb_40
+  - first:
+      213: 419112675106407188
+    second: curb_41
+  - first:
+      213: -6381957412418445015
+    second: curb_42
+  - first:
+      213: -4101238890554318901
+    second: curb_43
+  - first:
+      213: -4996573892637042950
+    second: curb_44
+  - first:
+      213: 4620060204928474630
+    second: curb_45
+  - first:
+      213: 8851979640300665019
+    second: curb_46
+  - first:
+      213: -1024560342658970134
+    second: curb_47
+  - first:
+      213: 5782918800720240071
+    second: curb_48
+  - first:
+      213: 7419059290880246168
+    second: curb_49
+  - first:
+      213: 2833277801365385541
+    second: curb_50
+  - first:
+      213: 7618700494470940534
+    second: curb_51
+  - first:
+      213: -6826969042189998748
+    second: curb_52
+  - first:
+      213: 3126824517848661855
+    second: curb_53
+  - first:
+      213: 6383512004094260229
+    second: curb_54
+  - first:
+      213: -527550337225964833
+    second: curb_55
+  - first:
+      213: 967135696523578718
+    second: curb_56
+  - first:
+      213: -186044964159671808
+    second: curb_57
+  - first:
+      213: -6535294719823652540
+    second: curb_58
+  - first:
+      213: -6034226489091123003
+    second: curb_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: curb_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bc986c03f6ab3e0800000000000000
+      internalID: -2037193626151695485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_1
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 313
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6f82f380166eda0800000000000000
+      internalID: -5915934372457285964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 333
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07aeea33132909d80800000000000000
+      internalID: -8245930177697224080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 313
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a463aedb33d3bd120800000000000000
+      internalID: 2439610915590125130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_4
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 340
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e19f5be7ebedb850800000000000000
+      internalID: 6394526427254854117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_5
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 317
+        width: 86
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec22c023a5f03bf0800000000000000
+      internalID: -346507090329457429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 345
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf8468b36d231ba0800000000000000
+      internalID: -6119497562347761725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 309
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c717d97ab85ad00800000000000000
+      internalID: 983345645667581024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_8
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 325
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99325dc5fa3d5e250800000000000000
+      internalID: 5973413230907040665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_9
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 317
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549e6e160974f9fd0800000000000000
+      internalID: -2333067396511241915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_10
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 315
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6599d3d93672b4450800000000000000
+      internalID: 6073991831232551254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_11
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 234
+        width: 115
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff60cab591a100d0800000000000000
+      internalID: -3458305374388457480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_12
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 315
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e3109f66db58e80800000000000000
+      internalID: -8176921298459345350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_13
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 226
+        width: 127
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914bf6b60cb633350800000000000000
+      internalID: 5995254003140637721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_14
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 317
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195d9eccbbf546f10800000000000000
+      internalID: 2262038173048231313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_15
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 297
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69de5e5913ecc03b0800000000000000
+      internalID: -5544830328836330090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 247
+        width: 19
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f9ed1157983c770800000000000000
+      internalID: 8629892446875983769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_17
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 272
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b548c2444b6ff1030800000000000000
+      internalID: 3467761492196885595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_18
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 244
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bc882bd59714860800000000000000
+      internalID: 7512419096764926866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_19
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 281
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66632bc70a57537d0800000000000000
+      internalID: -2939313849642109338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_20
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 263
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ffcadf3b3a47d70800000000000000
+      internalID: 9040030345489874822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 275
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e347e83f8abdcd80800000000000000
+      internalID: -8228715819838258199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_22
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 283
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9499b96f6aee470800000000000000
+      internalID: 8425855530959456728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_23
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 268
+        width: 49
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6340e5f79810c400800000000000000
+      internalID: 342300612624401258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_24
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 293
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09e5498616d813f0800000000000000
+      internalID: -929757930771322610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_25
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 255
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69de7a383980a9440800000000000000
+      internalID: 4943272970654576022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_26
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 254
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3775efc18d9dcb230800000000000000
+      internalID: 3656036519740594035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_27
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 252
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337956b94dff555e0800000000000000
+      internalID: -1921348377398372557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656b618c0ebf1b410800000000000000
+      internalID: 1491249894484522582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 145
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3985ecea3f245dd20800000000000000
+      internalID: 3302619516123371667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_30
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 96
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d48c4e1d599daec0800000000000000
+      internalID: -3554015905706113840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_31
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 93
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b3c36e54f136490800000000000000
+      internalID: -7754319748325950621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_32
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 108
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4104037a21be8f640800000000000000
+      internalID: 5114095842226094100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_33
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 104
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e787c84d6cee8a0800000000000000
+      internalID: -6273858614688448958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_34
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 112
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6d34d8f46807520800000000000000
+      internalID: 2697803853025498872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_35
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 82
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945b014fb101ac160800000000000000
+      internalID: 7046462279219459401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_36
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 82
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7402d0245187d7fc0800000000000000
+      internalID: -3495505703071834041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_37
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 102
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633fa667a20e9b870800000000000000
+      internalID: 8699230628222792502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_38
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 98
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4607a6fd19640180800000000000000
+      internalID: -9150072965496895921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_39
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 100
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73ad27ebaf4980d0800000000000000
+      internalID: -3420114842274651269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_40
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 86
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d35092f8fa0d290800000000000000
+      internalID: -7867595519612863138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_41
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 44
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413c498e1ccf0d500800000000000000
+      internalID: 419112675106407188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_42
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 86
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921a025eb8bbe67a0800000000000000
+      internalID: -6381957412418445015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_43
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 29
+        width: 65
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf1e7555f87517c0800000000000000
+      internalID: -4101238890554318901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_44
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 94
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6d063848a98aab0800000000000000
+      internalID: -4996573892637042950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_45
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 76
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e1eab3740cd1040800000000000000
+      internalID: 4620060204928474630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_46
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 79
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb87c13459c88da70800000000000000
+      internalID: 8851979640300665019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_47
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 72
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed0cd4fbc708c1f0800000000000000
+      internalID: -1024560342658970134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_48
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 35
+        width: 31
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd9bd1920e014050800000000000000
+      internalID: 5782918800720240071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_49
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 82
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8918a700e1bc5f660800000000000000
+      internalID: 7419059290880246168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_50
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 80
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54132642623d15720800000000000000
+      internalID: 2833277801365385541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_51
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 78
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677880febbf0bb960800000000000000
+      internalID: 7618700494470940534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_52
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4652da3b3dbb141a0800000000000000
+      internalID: -6826969042189998748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_53
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 37
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ff9551556b46b20800000000000000
+      internalID: 3126824517848661855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_54
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504fa7fa85ac69850800000000000000
+      internalID: 6383512004094260229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_55
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 50
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2428c63c3cda8f0800000000000000
+      internalID: -527550337225964833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_56
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 56
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d43e8bac4fb6d00800000000000000
+      internalID: 967135696523578718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_57
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 15
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002330f37190b6df0800000000000000
+      internalID: -186044964159671808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_58
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 21
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449dc6ae318fd45a0800000000000000
+      internalID: -6535294719823652540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: curb_59
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 21
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c898779afe124ca0800000000000000
+      internalID: -6034226489091123003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      curb_0: -2037193626151695485
+      curb_1: -5915934372457285964
+      curb_10: 6073991831232551254
+      curb_11: -3458305374388457480
+      curb_12: -8176921298459345350
+      curb_13: 5995254003140637721
+      curb_14: 2262038173048231313
+      curb_15: -5544830328836330090
+      curb_16: 8629892446875983769
+      curb_17: 3467761492196885595
+      curb_18: 7512419096764926866
+      curb_19: -2939313849642109338
+      curb_2: -8245930177697224080
+      curb_20: 9040030345489874822
+      curb_21: -8228715819838258199
+      curb_22: 8425855530959456728
+      curb_23: 342300612624401258
+      curb_24: -929757930771322610
+      curb_25: 4943272970654576022
+      curb_26: 3656036519740594035
+      curb_27: -1921348377398372557
+      curb_28: 1491249894484522582
+      curb_29: 3302619516123371667
+      curb_3: 2439610915590125130
+      curb_30: -3554015905706113840
+      curb_31: -7754319748325950621
+      curb_32: 5114095842226094100
+      curb_33: -6273858614688448958
+      curb_34: 2697803853025498872
+      curb_35: 7046462279219459401
+      curb_36: -3495505703071834041
+      curb_37: 8699230628222792502
+      curb_38: -9150072965496895921
+      curb_39: -3420114842274651269
+      curb_4: 6394526427254854117
+      curb_40: -7867595519612863138
+      curb_41: 419112675106407188
+      curb_42: -6381957412418445015
+      curb_43: -4101238890554318901
+      curb_44: -4996573892637042950
+      curb_45: 4620060204928474630
+      curb_46: 8851979640300665019
+      curb_47: -1024560342658970134
+      curb_48: 5782918800720240071
+      curb_49: 7419059290880246168
+      curb_5: -346507090329457429
+      curb_50: 2833277801365385541
+      curb_51: 7618700494470940534
+      curb_52: -6826969042189998748
+      curb_53: 3126824517848661855
+      curb_54: 6383512004094260229
+      curb_55: -527550337225964833
+      curb_56: 967135696523578718
+      curb_57: -186044964159671808
+      curb_58: -6535294719823652540
+      curb_59: -6034226489091123003
+      curb_6: -6119497562347761725
+      curb_7: 983345645667581024
+      curb_8: 5973413230907040665
+      curb_9: -2333067396511241915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -2,10 +2,13 @@ using System;
 using UnityEngine;
 using TMPro;
 
+// Counts down the round, applies time penalties, and reports the final result.
 public class ShootingRangeTimer : MonoBehaviour
 {
+    // Notify gameplay listeners to clean up before the result is displayed.
     public static event Action OnTimerExpired;
-
+    // Send the final score and required score to the result panel.
+    public event Action<int, int> RoundFinished;
     // Constants declared at class level
     private const float DEFAULT_TIME_REMAINING = 60f;
     private const float DEFAULT_PENALTY_DEDUCTION = 5f;
@@ -14,6 +17,7 @@ public class ShootingRangeTimer : MonoBehaviour
     private const float ZERO_TIME = 0f;
 
     [Header("Timer Settings")]
+    [SerializeField, Min(1f)] private float roundDuration = 30f;
     [SerializeField] private float timeRemaining = DEFAULT_TIME_REMAINING;
     [SerializeField] private float penaltyTimeDeduction = DEFAULT_PENALTY_DEDUCTION;
 
@@ -38,6 +42,7 @@ public class ShootingRangeTimer : MonoBehaviour
         TargetEvents.OnPenaltyTargetHit -= DeductTime;
     }
 
+    // The start panel controls when this component is first enabled.
     private void Start()
     {
         StartTimer();
@@ -61,6 +66,16 @@ public class ShootingRangeTimer : MonoBehaviour
         }
     }
 
+    // Every round starts with 30 seconds.
+    // Difficulty controls the penalty for hitting a green target.
+    public void ConfigureRound(float greenTargetPenalty)
+    {
+        timerIsRunning = false;
+        timeRemaining = Mathf.Max(1f, roundDuration);
+        penaltyTimeDeduction = Mathf.Max(0f, greenTargetPenalty);
+
+        UpdateDisplay(timeRemaining);
+    }
     public void StartTimer()
     {
         timerIsRunning = true;
@@ -71,6 +86,7 @@ public class ShootingRangeTimer : MonoBehaviour
         timerIsRunning = false;
     }
 
+    // A penalty can end the round immediately if it uses up the remaining time.
     public void DeductTime()
     {
         timeRemaining = Mathf.Max(ZERO_TIME, timeRemaining - penaltyTimeDeduction);
@@ -88,6 +104,7 @@ public class ShootingRangeTimer : MonoBehaviour
         return timeRemaining;
     }
 
+    // Capture the score and goal before notifying cleanup and result listeners.
     private void TriggerTimerExpired()
     {
         Debug.Log("Time's Up!");
@@ -108,8 +125,10 @@ public class ShootingRangeTimer : MonoBehaviour
         }
 
         OnTimerExpired?.Invoke();
+        RoundFinished?.Invoke(finalScore, requiredScore);
     }
 
+    // Format the remaining time as minutes and whole seconds.
     private void UpdateDisplay(float timeToDisplay)
     {
         float minutes = Mathf.FloorToInt(timeToDisplay / SECONDS_PER_MINUTE);

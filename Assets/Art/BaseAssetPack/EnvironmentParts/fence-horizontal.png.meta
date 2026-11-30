@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: a83b72756b9dbf9408441cfa436cbd66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3675853302849415923
+    second: fence-horizontal_0
+  - first:
+      213: 3948623838637429638
+    second: fence-horizontal_1
+  - first:
+      213: -5122748427050044798
+    second: fence-horizontal_2
+  - first:
+      213: 7010215534737548451
+    second: fence-horizontal_3
+  - first:
+      213: 4374130998423249472
+    second: fence-horizontal_4
+  - first:
+      213: -6020621633569861995
+    second: fence-horizontal_5
+  - first:
+      213: -8492242069782324124
+    second: fence-horizontal_6
+  - first:
+      213: -6279801856633138260
+    second: fence-horizontal_7
+  - first:
+      213: -3822604949207790529
+    second: fence-horizontal_8
+  - first:
+      213: -3854544687643640858
+    second: fence-horizontal_9
+  - first:
+      213: -5828401298160149729
+    second: fence-horizontal_10
+  - first:
+      213: 78449534175463156
+    second: fence-horizontal_11
+  - first:
+      213: 5214625823357525913
+    second: fence-horizontal_12
+  - first:
+      213: 1831251803518347246
+    second: fence-horizontal_13
+  - first:
+      213: -6325947850634149050
+    second: fence-horizontal_14
+  - first:
+      213: -4551229256757953565
+    second: fence-horizontal_15
+  - first:
+      213: -5373665912734840133
+    second: fence-horizontal_16
+  - first:
+      213: -3366084231895633498
+    second: fence-horizontal_17
+  - first:
+      213: -1708637748840919070
+    second: fence-horizontal_18
+  - first:
+      213: -4575657852701296134
+    second: fence-horizontal_19
+  - first:
+      213: 7357868414748361727
+    second: fence-horizontal_20
+  - first:
+      213: -6030708528948970985
+    second: fence-horizontal_21
+  - first:
+      213: 5905435730661790248
+    second: fence-horizontal_22
+  - first:
+      213: -7851688487551874413
+    second: fence-horizontal_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.50276244, y: 0.14917128}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fence-horizontal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 128
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05d63585eebcfcc0800000000000000
+      internalID: -3675853302849415923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 341
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6839f95e5745cc630800000000000000
+      internalID: 3948623838637429638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_2
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 284
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282bdf3727758e8b0800000000000000
+      internalID: -5122748427050044798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_3
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 245
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4e4fa13e9494160800000000000000
+      internalID: 7010215534737548451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 233
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042ea0ac7f804bc30800000000000000
+      internalID: 4374130998423249472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_5
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 217
+        width: 139
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e490cd584727ca0800000000000000
+      internalID: -6020621633569861995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_6
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 302
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c1ff3d4de752a80800000000000000
+      internalID: -8492242069782324124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_7
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 309
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca31b83bb79a9d8a0800000000000000
+      internalID: -6279801856633138260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_8
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 217
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cc1dd3d0163fac0800000000000000
+      internalID: -3822604949207790529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_9
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 210
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebb1226708e18ac0800000000000000
+      internalID: -3854544687643640858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_10
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 146
+        width: 123
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b1db646eb5d1fa0800000000000000
+      internalID: -5828401298160149729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_11
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 266
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6c2598f65b61100800000000000000
+      internalID: 78449534175463156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_12
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fddcdde821e5840800000000000000
+      internalID: 5214625823357525913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_13
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 324
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7210b10d9e96910800000000000000
+      internalID: 1831251803518347246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 320
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6434e4732f7b538a0800000000000000
+      internalID: -6325947850634149050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_15
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 239
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebb39bba19c6d0c0800000000000000
+      internalID: -4551229256757953565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_16
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 231
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba80d1c257ec65b0800000000000000
+      internalID: -5373665912734840133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a131d1b9344941d0800000000000000
+      internalID: -3366084231895633498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 33
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef838a2503b948e0800000000000000
+      internalID: -1708637748840919070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_19
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 35
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af933040d6fff70c0800000000000000
+      internalID: -4575657852701296134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_20
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 19
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3842de6566c1660800000000000000
+      internalID: 7357868414748361727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_21
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71af3148b8e9e4ca0800000000000000
+      internalID: -6030708528948970985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_22
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 0
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822def9328254f150800000000000000
+      internalID: 5905435730661790248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-horizontal_23
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a427cabe2390390800000000000000
+      internalID: -7851688487551874413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fence-horizontal_0: -3675853302849415923
+      fence-horizontal_1: 3948623838637429638
+      fence-horizontal_10: -5828401298160149729
+      fence-horizontal_11: 78449534175463156
+      fence-horizontal_12: 5214625823357525913
+      fence-horizontal_13: 1831251803518347246
+      fence-horizontal_14: -6325947850634149050
+      fence-horizontal_15: -4551229256757953565
+      fence-horizontal_16: -5373665912734840133
+      fence-horizontal_17: -3366084231895633498
+      fence-horizontal_18: -1708637748840919070
+      fence-horizontal_19: -4575657852701296134
+      fence-horizontal_2: -5122748427050044798
+      fence-horizontal_20: 7357868414748361727
+      fence-horizontal_21: -6030708528948970985
+      fence-horizontal_22: 5905435730661790248
+      fence-horizontal_23: -7851688487551874413
+      fence-horizontal_3: 7010215534737548451
+      fence-horizontal_4: 4374130998423249472
+      fence-horizontal_5: -6020621633569861995
+      fence-horizontal_6: -8492242069782324124
+      fence-horizontal_7: -6279801856633138260
+      fence-horizontal_8: -3822604949207790529
+      fence-horizontal_9: -3854544687643640858
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

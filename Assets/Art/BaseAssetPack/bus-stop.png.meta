@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 5bb247977e7167043a814b2a4b5d5781
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5912178938169035714
+    second: bus-stop_0
+  - first:
+      213: -2966808809901585757
+    second: bus-stop_1
+  - first:
+      213: -3719623412762860307
+    second: bus-stop_2
+  - first:
+      213: 1693283104480744405
+    second: bus-stop_3
+  - first:
+      213: -8368324761210623142
+    second: bus-stop_4
+  - first:
+      213: 799899617031509559
+    second: bus-stop_5
+  - first:
+      213: 4468297926131412836
+    second: bus-stop_6
+  - first:
+      213: 4395689373548647064
+    second: bus-stop_7
+  - first:
+      213: -3323914737504628563
+    second: bus-stop_8
+  - first:
+      213: 2085511352725334654
+    second: bus-stop_9
+  - first:
+      213: -772276694747708986
+    second: bus-stop_10
+  - first:
+      213: -3895964559266178359
+    second: bus-stop_11
+  - first:
+      213: -7223932841279527646
+    second: bus-stop_12
+  - first:
+      213: 6975775181716589569
+    second: bus-stop_13
+  - first:
+      213: -2938303358827897870
+    second: bus-stop_14
+  - first:
+      213: -2212387803736014216
+    second: bus-stop_15
+  - first:
+      213: 8778465047914704175
+    second: bus-stop_16
+  - first:
+      213: -4420742882007108753
+    second: bus-stop_17
+  - first:
+      213: 156267090641250900
+    second: bus-stop_18
+  - first:
+      213: 4603298441815129670
+    second: bus-stop_19
+  - first:
+      213: -3839100388933513161
+    second: bus-stop_20
+  - first:
+      213: -6791481276654515662
+    second: bus-stop_21
+  - first:
+      213: 3887171882588965645
+    second: bus-stop_22
+  - first:
+      213: 4280039310217006787
+    second: bus-stop_23
+  - first:
+      213: 1299273898710801506
+    second: bus-stop_24
+  - first:
+      213: -8531097877197559729
+    second: bus-stop_25
+  - first:
+      213: -5584849202661739964
+    second: bus-stop_26
+  - first:
+      213: 911238273398885944
+    second: bus-stop_27
+  - first:
+      213: -2166312545449684642
+    second: bus-stop_28
+  - first:
+      213: -2150909443408713403
+    second: bus-stop_29
+  - first:
+      213: 6501576348300375351
+    second: bus-stop_30
+  - first:
+      213: 5171310582286359455
+    second: bus-stop_31
+  - first:
+      213: 1658742798858923306
+    second: bus-stop_32
+  - first:
+      213: 8377945797807086651
+    second: bus-stop_33
+  - first:
+      213: 3028198980096345497
+    second: bus-stop_34
+  - first:
+      213: 265192705161834792
+    second: bus-stop_35
+  - first:
+      213: 6824416256405209110
+    second: bus-stop_36
+  - first:
+      213: 8941807093892297210
+    second: bus-stop_37
+  - first:
+      213: 28627703714570678
+    second: bus-stop_38
+  - first:
+      213: 9093199862163496025
+    second: bus-stop_39
+  - first:
+      213: 2559610642325031977
+    second: bus-stop_40
+  - first:
+      213: -6819579592145536454
+    second: bus-stop_41
+  - first:
+      213: -5019109639047677972
+    second: bus-stop_42
+  - first:
+      213: 5397698388238330931
+    second: bus-stop_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.48828125, y: 0.23828125}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bus-stop_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 679
+        width: 525
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3473ed6498b3fda0800000000000000
+      internalID: -5912178938169035714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_1
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 817
+        width: 285
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa01513b17c3d6d0800000000000000
+      internalID: -2966808809901585757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_2
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 847
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de42b08a63e316cc0800000000000000
+      internalID: -3719623412762860307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_3
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 853
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3deba1300cf7710800000000000000
+      internalID: 1693283104480744405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_4
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 837
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b6fea87fcbddb80800000000000000
+      internalID: -8368324761210623142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_5
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 849
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7365221b670d91b00800000000000000
+      internalID: 799899617031509559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_6
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 823
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f6dad2a45920e30800000000000000
+      internalID: 4468297926131412836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_7
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 833
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89293552230a00d30800000000000000
+      internalID: 4395689373548647064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_8
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 873
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0d95738251fd1d0800000000000000
+      internalID: -3323914737504628563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_9
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 831
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7aec3a968931fc10800000000000000
+      internalID: 2085511352725334654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_10
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 849
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1004510725845f0800000000000000
+      internalID: -772276694747708986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_11
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 871
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca9d6300e0cee9c0800000000000000
+      internalID: -3895964559266178359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_12
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 877
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225614ada5f6fbb90800000000000000
+      internalID: -7223932841279527646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_13
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 827
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c043b819eeec060800000000000000
+      internalID: 6975775181716589569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_14
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 833
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbd9b6b9ac0937d0800000000000000
+      internalID: -2938303358827897870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_15
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 791
+        width: 97
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87288e4a3050c41e0800000000000000
+      internalID: -2212387803736014216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_16
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 879
+        width: 101
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d6326637f53d970800000000000000
+      internalID: 8778465047914704175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_17
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 833
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6331aa55cd56a2c0800000000000000
+      internalID: -4420742882007108753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_18
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 859
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a61cb471c2b2200800000000000000
+      internalID: 156267090641250900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_19
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 831
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64eff732b8332ef30800000000000000
+      internalID: 4603298441815129670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_20
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 847
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730dd846986c8bac0800000000000000
+      internalID: -3839100388933513161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_21
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 827
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a8a4ef2cfcfb1a0800000000000000
+      internalID: -6791481276654515662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_22
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 799
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b0a9a6b3202f530800000000000000
+      internalID: 3887171882588965645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_23
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 875
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce41367311c56b30800000000000000
+      internalID: 4280039310217006787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_24
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 847
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c189e1ab2f70210800000000000000
+      internalID: 1299273898710801506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_25
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 829
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48ec8d2ea37b9980800000000000000
+      internalID: -8531097877197559729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_26
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 886
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442393f6d31ae72b0800000000000000
+      internalID: -5584849202661739964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_27
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 849
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e4ea7b16e55ac00800000000000000
+      internalID: 911238273398885944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_28
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 853
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51dfffa736bfe1e0800000000000000
+      internalID: -2166312545449684642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_29
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 211
+        width: 357
+        height: 717
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5492799d14f6622e0800000000000000
+      internalID: -2150909443408713403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_30
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 833
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7357680fd3d3a3a50800000000000000
+      internalID: 6501576348300375351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_31
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 783
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b9568639f24c740800000000000000
+      internalID: 5171310582286359455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_32
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 790
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d29b389c9050710800000000000000
+      internalID: 1658742798858923306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_33
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 61
+        width: 1012
+        height: 711
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c94c99051744470800000000000000
+      internalID: 8377945797807086651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_34
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 767
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995c7d5ade2560a20800000000000000
+      internalID: 3028198980096345497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 389
+        width: 235
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821323c3c572ea300800000000000000
+      internalID: 265192705161834792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_36
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 224
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6100f6a8d6235be50800000000000000
+      internalID: 6824416256405209110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_37
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 183
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1b4891d2ea71c70800000000000000
+      internalID: 8941807093892297210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_38
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 159
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b164aeaeb4b56000800000000000000
+      internalID: 28627703714570678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_39
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 149
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cd2e7c819813e70800000000000000
+      internalID: 9093199862163496025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_40
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 153
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cc71b5150958320800000000000000
+      internalID: 2559610642325031977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_41
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 129
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a79ac1e7cfb51a0800000000000000
+      internalID: -6819579592145536454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_42
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 114
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7f2db206a885ab0800000000000000
+      internalID: -5019109639047677972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bus-stop_43
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 105
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ce4abf51a78ea40800000000000000
+      internalID: 5397698388238330931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bus-stop_0: -5912178938169035714
+      bus-stop_1: -2966808809901585757
+      bus-stop_10: -772276694747708986
+      bus-stop_11: -3895964559266178359
+      bus-stop_12: -7223932841279527646
+      bus-stop_13: 6975775181716589569
+      bus-stop_14: -2938303358827897870
+      bus-stop_15: -2212387803736014216
+      bus-stop_16: 8778465047914704175
+      bus-stop_17: -4420742882007108753
+      bus-stop_18: 156267090641250900
+      bus-stop_19: 4603298441815129670
+      bus-stop_2: -3719623412762860307
+      bus-stop_20: -3839100388933513161
+      bus-stop_21: -6791481276654515662
+      bus-stop_22: 3887171882588965645
+      bus-stop_23: 4280039310217006787
+      bus-stop_24: 1299273898710801506
+      bus-stop_25: -8531097877197559729
+      bus-stop_26: -5584849202661739964
+      bus-stop_27: 911238273398885944
+      bus-stop_28: -2166312545449684642
+      bus-stop_29: -2150909443408713403
+      bus-stop_3: 1693283104480744405
+      bus-stop_30: 6501576348300375351
+      bus-stop_31: 5171310582286359455
+      bus-stop_32: 1658742798858923306
+      bus-stop_33: 8377945797807086651
+      bus-stop_34: 3028198980096345497
+      bus-stop_35: 265192705161834792
+      bus-stop_36: 6824416256405209110
+      bus-stop_37: 8941807093892297210
+      bus-stop_38: 28627703714570678
+      bus-stop_39: 9093199862163496025
+      bus-stop_4: -8368324761210623142
+      bus-stop_40: 2559610642325031977
+      bus-stop_41: -6819579592145536454
+      bus-stop_42: -5019109639047677972
+      bus-stop_43: 5397698388238330931
+      bus-stop_5: 799899617031509559
+      bus-stop_6: 4468297926131412836
+      bus-stop_7: 4395689373548647064
+      bus-stop_8: -3323914737504628563
+      bus-stop_9: 2085511352725334654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: f8dd54d10f0f9c4498186cc30011b0f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4389322263522639785
+    second: grass-tuft_0
+  - first:
+      213: 6066848904606438021
+    second: grass-tuft_1
+  - first:
+      213: 5658145068296141809
+    second: grass-tuft_2
+  - first:
+      213: 4680520963935394528
+    second: grass-tuft_3
+  - first:
+      213: 7864559683737149221
+    second: grass-tuft_4
+  - first:
+      213: -7079414288331980121
+    second: grass-tuft_5
+  - first:
+      213: -7714163948006917378
+    second: grass-tuft_6
+  - first:
+      213: -3562815953441384438
+    second: grass-tuft_7
+  - first:
+      213: -7617210731446062177
+    second: grass-tuft_8
+  - first:
+      213: -5614211210592139524
+    second: grass-tuft_9
+  - first:
+      213: -2369461377733593963
+    second: grass-tuft_10
+  - first:
+      213: -630477675559341346
+    second: grass-tuft_11
+  - first:
+      213: 7857837679487835399
+    second: grass-tuft_12
+  - first:
+      213: -5570904867858495943
+    second: grass-tuft_13
+  - first:
+      213: -9167027074195733343
+    second: grass-tuft_14
+  - first:
+      213: 6429784624820561693
+    second: grass-tuft_15
+  - first:
+      213: -3067549093077245012
+    second: grass-tuft_16
+  - first:
+      213: 1443648422586322821
+    second: grass-tuft_17
+  - first:
+      213: 1124780340583693608
+    second: grass-tuft_18
+  - first:
+      213: -2373809834159114796
+    second: grass-tuft_19
+  - first:
+      213: -6939167014906061677
+    second: grass-tuft_20
+  - first:
+      213: -1369161409870676091
+    second: grass-tuft_21
+  - first:
+      213: -1648102360602196380
+    second: grass-tuft_22
+  - first:
+      213: -781141158589131802
+    second: grass-tuft_23
+  - first:
+      213: 8442194139377814321
+    second: grass-tuft_24
+  - first:
+      213: 2317211888963523813
+    second: grass-tuft_25
+  - first:
+      213: 981649134632250610
+    second: grass-tuft_26
+  - first:
+      213: -5360146130215999108
+    second: grass-tuft_27
+  - first:
+      213: -6433887020856647052
+    second: grass-tuft_28
+  - first:
+      213: 6122985122907164916
+    second: grass-tuft_29
+  - first:
+      213: 1671321816968434668
+    second: grass-tuft_30
+  - first:
+      213: -1158134887329624817
+    second: grass-tuft_31
+  - first:
+      213: -7908789437588854156
+    second: grass-tuft_32
+  - first:
+      213: 428210078640555627
+    second: grass-tuft_33
+  - first:
+      213: -5064179890638611322
+    second: grass-tuft_34
+  - first:
+      213: 8148093907296405678
+    second: grass-tuft_35
+  - first:
+      213: 7477367543220603861
+    second: grass-tuft_36
+  - first:
+      213: 4787189905846997567
+    second: grass-tuft_37
+  - first:
+      213: 413457742878030195
+    second: grass-tuft_38
+  - first:
+      213: -6947742472775154653
+    second: grass-tuft_39
+  - first:
+      213: -5636724712832656481
+    second: grass-tuft_40
+  - first:
+      213: 7700788466990111409
+    second: grass-tuft_41
+  - first:
+      213: -6662090311771246856
+    second: grass-tuft_42
+  - first:
+      213: -5478091666829090027
+    second: grass-tuft_43
+  - first:
+      213: -7308968862765780733
+    second: grass-tuft_44
+  - first:
+      213: -8509535107116323197
+    second: grass-tuft_45
+  - first:
+      213: -6012056013526137655
+    second: grass-tuft_46
+  - first:
+      213: 3363229157372903298
+    second: grass-tuft_47
+  - first:
+      213: -496818868317196121
+    second: grass-tuft_48
+  - first:
+      213: 2469966639818339009
+    second: grass-tuft_49
+  - first:
+      213: -7338430138601808399
+    second: grass-tuft_50
+  - first:
+      213: 1186559116984077507
+    second: grass-tuft_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.49447513, y: 0.33977902}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: grass-tuft_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750050e28aef513c0800000000000000
+      internalID: -4389322263522639785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_1
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 320
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582d8096fe6c13450800000000000000
+      internalID: 6066848904606438021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_2
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 356
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb7b6326f4c58e40800000000000000
+      internalID: 5658145068296141809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_3
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 348
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea532ba40d84f040800000000000000
+      internalID: 4680520963935394528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fd2083d57842d60800000000000000
+      internalID: 7864559683737149221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_5
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 250
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2c52e863ed0cd90800000000000000
+      internalID: -7079414288331980121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_6
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 279
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa3cebb2c8c1f490800000000000000
+      internalID: -7714163948006917378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_7
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 235
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08180754c55e8ec0800000000000000
+      internalID: -3562815953441384438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_8
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 125
+        width: 125
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f933ddc823b3a4690800000000000000
+      internalID: -7617210731446062177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_9
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 255
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6c3aa36a05612b0800000000000000
+      internalID: -5614211210592139524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_10
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 269
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5947e2f4e6bfd1fd0800000000000000
+      internalID: -2369461377733593963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_11
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 251
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2b87df4e71047f0800000000000000
+      internalID: -630477675559341346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 237
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d5d84acb5ac0d60800000000000000
+      internalID: 7857837679487835399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_13
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 237
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936ccc1e98b20b2b0800000000000000
+      internalID: -5570904867858495943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_14
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 234
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4cc2ce17d28c080800000000000000
+      internalID: -9167027074195733343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 241
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17a2b0cc0f2b3950800000000000000
+      internalID: 6429784624820561693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca32f083a50ed65d0800000000000000
+      internalID: -3067549093077245012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 194
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f8fc0779ed80410800000000000000
+      internalID: 1443648422586322821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_18
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 170
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d75daa2c50c9f00800000000000000
+      internalID: 1124780340583693608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 89
+        width: 175
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5fd9668888e0fd0800000000000000
+      internalID: -2373809834159114796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 202
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c9a6f7d5023bf90800000000000000
+      internalID: -6939167014906061677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_21
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 174
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f3c7ca3f2cffce0800000000000000
+      internalID: -1369161409870676091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_22
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 206
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466c2d292a3c029e0800000000000000
+      internalID: -1648102360602196380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_23
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 172
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e39bd24144d825f0800000000000000
+      internalID: -781141158589131802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_24
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 187
+        width: 31
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bcf7257d2b82570800000000000000
+      internalID: 8442194139377814321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 109
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e49bf69fe3682020800000000000000
+      internalID: 2317211888963523813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_26
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 109
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc23dbdfa48f9d00800000000000000
+      internalID: 981649134632250610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_27
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 122
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c796a4c6e7fec95b0800000000000000
+      internalID: -5360146130215999108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_28
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 117
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472e7dcb7dd36b6a0800000000000000
+      internalID: -6433887020856647052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 99
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f012ef378639f450800000000000000
+      internalID: 6122985122907164916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_30
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 91
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce393c5665ab13710800000000000000
+      internalID: 1671321816968434668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_31
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 95
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d0bbeb47a7defe0800000000000000
+      internalID: -1158134887329624817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_32
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 73
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47aa729b8e55e3290800000000000000
+      internalID: -7908789437588854156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_33
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 83
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66cc9a3cce41f500800000000000000
+      internalID: 428210078640555627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_34
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 20
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c1fcb783b68b9b0800000000000000
+      internalID: -5064179890638611322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_35
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 77
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea84decfc38d31170800000000000000
+      internalID: 8148093907296405678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_36
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db03bce922f4c760800000000000000
+      internalID: 7477367543220603861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_37
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 8
+        width: 31
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3298521bd38f6240800000000000000
+      internalID: 4787189905846997567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_38
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 63
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37931e560a5ecb500800000000000000
+      internalID: 413457742878030195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_39
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 61
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324c75f1809a49f90800000000000000
+      internalID: -6947742472775154653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_40
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 56
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b91f20db456c1b0800000000000000
+      internalID: -5636724712832656481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_41
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 36
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bade596f42beda60800000000000000
+      internalID: 7700788466990111409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_42
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 20
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fead41a8208b83a0800000000000000
+      internalID: -6662090311771246856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 30
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513ef9737a8e9f3b0800000000000000
+      internalID: -5478091666829090027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_44
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 34
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301747c3b83519a90800000000000000
+      internalID: -7308968862765780733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_45
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 16
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ead90d7ee08e980800000000000000
+      internalID: -8509535107116323197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_46
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 34
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c40600b8e2e09ca0800000000000000
+      internalID: -6012056013526137655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_47
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 46
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fb27779179cae20800000000000000
+      internalID: 3363229157372903298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_48
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 18
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0fd3c1fd1fa19f0800000000000000
+      internalID: -496818868317196121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_49
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 26
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2ff6d8295174220800000000000000
+      internalID: 2469966639818339009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_50
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 24
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd5e9b6ba8a82a90800000000000000
+      internalID: -7338430138601808399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grass-tuft_51
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc46d0fa31877010800000000000000
+      internalID: 1186559116984077507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      grass-tuft_0: -4389322263522639785
+      grass-tuft_1: 6066848904606438021
+      grass-tuft_10: -2369461377733593963
+      grass-tuft_11: -630477675559341346
+      grass-tuft_12: 7857837679487835399
+      grass-tuft_13: -5570904867858495943
+      grass-tuft_14: -9167027074195733343
+      grass-tuft_15: 6429784624820561693
+      grass-tuft_16: -3067549093077245012
+      grass-tuft_17: 1443648422586322821
+      grass-tuft_18: 1124780340583693608
+      grass-tuft_19: -2373809834159114796
+      grass-tuft_2: 5658145068296141809
+      grass-tuft_20: -6939167014906061677
+      grass-tuft_21: -1369161409870676091
+      grass-tuft_22: -1648102360602196380
+      grass-tuft_23: -781141158589131802
+      grass-tuft_24: 8442194139377814321
+      grass-tuft_25: 2317211888963523813
+      grass-tuft_26: 981649134632250610
+      grass-tuft_27: -5360146130215999108
+      grass-tuft_28: -6433887020856647052
+      grass-tuft_29: 6122985122907164916
+      grass-tuft_3: 4680520963935394528
+      grass-tuft_30: 1671321816968434668
+      grass-tuft_31: -1158134887329624817
+      grass-tuft_32: -7908789437588854156
+      grass-tuft_33: 428210078640555627
+      grass-tuft_34: -5064179890638611322
+      grass-tuft_35: 8148093907296405678
+      grass-tuft_36: 7477367543220603861
+      grass-tuft_37: 4787189905846997567
+      grass-tuft_38: 413457742878030195
+      grass-tuft_39: -6947742472775154653
+      grass-tuft_4: 7864559683737149221
+      grass-tuft_40: -5636724712832656481
+      grass-tuft_41: 7700788466990111409
+      grass-tuft_42: -6662090311771246856
+      grass-tuft_43: -5478091666829090027
+      grass-tuft_44: -7308968862765780733
+      grass-tuft_45: -8509535107116323197
+      grass-tuft_46: -6012056013526137655
+      grass-tuft_47: 3363229157372903298
+      grass-tuft_48: -496818868317196121
+      grass-tuft_49: 2469966639818339009
+      grass-tuft_5: -7079414288331980121
+      grass-tuft_50: -7338430138601808399
+      grass-tuft_51: 1186559116984077507
+      grass-tuft_6: -7714163948006917378
+      grass-tuft_7: -3562815953441384438
+      grass-tuft_8: -7617210731446062177
+      grass-tuft_9: -5614211210592139524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
