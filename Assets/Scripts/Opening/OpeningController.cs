@@ -30,12 +30,12 @@ public class OpeningController : MonoBehaviour
         videoPlayer.audioOutputMode = VideoAudioOutputMode.Direct;
         videoPlayer.aspectRatio = VideoAspectRatio.FitInside;
         videoPlayer.waitForFirstFrame = true;
-        
-        #if UNITY_WEBGL && !UNITY_EDITOR
+
+#if UNITY_WEBGL && !UNITY_EDITOR
         // Web builds load the video from StreamingAssets using a URL.
         videoPlayer.source = VideoSource.Url;
         videoPlayer.url = Application.streamingAssetsPath + "/intro.mp4";
-        #endif
+#endif
     }
 
     private void OnEnable()

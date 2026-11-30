@@ -24,15 +24,25 @@ public class RangeDifficultySettings : MonoBehaviour
 
     [Header("Difficulty Settings")]
     [SerializeField] private RangeDifficultyValues easy = new RangeDifficultyValues();
-    [SerializeField] private RangeDifficultyValues medium = new RangeDifficultyValues
+    [SerializeField]
+    private RangeDifficultyValues medium = new RangeDifficultyValues
     {
-        minTargets = 3, maxTargets = 4, greenChance = 0.3f,
-        waveDelay = 0.8f, requiredScore = 160, greenPenalty = 3f
+        minTargets = 3,
+        maxTargets = 4,
+        greenChance = 0.3f,
+        waveDelay = 0.8f,
+        requiredScore = 160,
+        greenPenalty = 3f
     };
-    [SerializeField] private RangeDifficultyValues hard = new RangeDifficultyValues
+    [SerializeField]
+    private RangeDifficultyValues hard = new RangeDifficultyValues
     {
-        minTargets = 4, maxTargets = 5, greenChance = 0.4f,
-        waveDelay = 0.5f, requiredScore = 220, greenPenalty = 4f
+        minTargets = 4,
+        maxTargets = 5,
+        greenChance = 0.4f,
+        waveDelay = 0.5f,
+        requiredScore = 220,
+        greenPenalty = 4f
     };
 
     private void Awake()

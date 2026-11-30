@@ -8,7 +8,8 @@ public class BackgroundMusicManager : MonoBehaviour
     private static BackgroundMusicManager instance;
 
     [Header("Scenes Without Background Music")]
-    [SerializeField] private string[] excludedScenes =
+    [SerializeField]
+    private string[] excludedScenes =
     {
         "ShootingRangeMG"
     };

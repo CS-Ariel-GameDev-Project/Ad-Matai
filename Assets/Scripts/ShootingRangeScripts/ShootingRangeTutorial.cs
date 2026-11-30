@@ -19,40 +19,51 @@ public class ShootingRangeTutorial : MonoBehaviour
 
     [Header("Red Target Lesson")]
     [SerializeField] private Vector2 redTargetPosition = new Vector2(0f, -0.5f);
-    [SerializeField, TextArea(2, 3)] private string redTargetInstruction =
+    [SerializeField, TextArea(2, 3)]
+    private string redTargetInstruction =
         "לחץ על המטרה האדומה";
-    [SerializeField, TextArea(2, 3)] private string redTargetFeedback =
+    [SerializeField, TextArea(2, 3)]
+    private string redTargetFeedback =
         "יפה! פגיעה במטרה אדומה מוסיפה נקודות.";
 
     [Header("Green Target Lesson")]
     [SerializeField] private Vector2 greenTargetPosition = new Vector2(0f, -0.5f);
     [SerializeField, Min(0f)] private float greenTargetPenalty = 2f;
-    [SerializeField, TextArea(2, 3)] private string greenTargetInstruction =
+    [SerializeField, TextArea(2, 3)]
+    private string greenTargetInstruction =
         "להדגמה: לחץ על הירוקה וצפה בזמן שנותר.";
-    [SerializeField, TextArea(2, 3)] private string greenTargetFeedback =
+    [SerializeField, TextArea(2, 3)]
+    private string greenTargetFeedback =
         "הזמן ירד ב־{0} שניות. באימון נמנעים מירוקות!";
 
     [Header("Target Wave Lesson")]
-    [SerializeField] private Vector2[] waveRedPositions =
+    [SerializeField]
+    private Vector2[] waveRedPositions =
     {
         new Vector2(-3f, -0.5f),
         new Vector2(0f, 1f)
     };
     [SerializeField] private Vector2 waveGreenPosition = new Vector2(3f, -0.5f);
-    [SerializeField, TextArea(2, 3)] private string waveInstruction =
+    [SerializeField, TextArea(2, 3)]
+    private string waveInstruction =
         "גל מטרות: פגע בכל האדומות והימנע מהירוקה.";
-    [SerializeField, TextArea(2, 3)] private string lastRedInstruction =
+    [SerializeField, TextArea(2, 3)]
+    private string lastRedInstruction =
         "נשארה עוד מטרה אדומה בגל. הירוקה נשארת עד סיומו.";
-    [SerializeField, TextArea(2, 3)] private string wavePenaltyFeedback =
+    [SerializeField, TextArea(2, 3)]
+    private string wavePenaltyFeedback =
         "פגיעה בירוקה גוררת קנס. נסיים את האדומות וננסה שוב.";
-    [SerializeField, TextArea(2, 3)] private string waveRetryInstruction =
+    [SerializeField, TextArea(2, 3)]
+    private string waveRetryInstruction =
         "ננסה שוב: פגע בכל האדומות והשאר את הירוקה ללא פגיעה.";
-    [SerializeField, TextArea(2, 3)] private string waveFeedback =
+    [SerializeField, TextArea(2, 3)]
+    private string waveFeedback =
         "כל האדומות נפגעו! הירוקה נעלמה ללא קנס.";
 
     [Header("Lesson Transitions")]
     [SerializeField, Min(0f)] private float feedbackDuration = 3.5f;
-    [SerializeField, TextArea(2, 3)] private string completionInstruction =
+    [SerializeField, TextArea(2, 3)]
+    private string completionInstruction =
         "סיימת את ההדרכה! עכשיו אתה מוכן לאימון.";
     [SerializeField] private UnityEvent onTutorialCompleted = new UnityEvent();
 

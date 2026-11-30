@@ -65,16 +65,16 @@ public class ArrivalController : MonoBehaviour
         }
 
         // Returning from a minigame should not replay the arrival.
-       // Keep the exit blocked when returning from a minigame.
-    if (arrivalCompleted)
-    {
-        gateBlocker.SetActive(true);
-        bus.gameObject.SetActive(false);
-        yield break;
-    }
+        // Keep the exit blocked when returning from a minigame.
+        if (arrivalCompleted)
+        {
+            gateBlocker.SetActive(true);
+            bus.gameObject.SetActive(false);
+            yield break;
+        }
 
-    // Allow the soldier to enter during the arrival sequence.
-    gateBlocker.SetActive(false);
+        // Allow the soldier to enter during the arrival sequence.
+        gateBlocker.SetActive(false);
 
         playerBody = player.GetComponent<Rigidbody2D>();
         playerAnimator = player.GetComponent<Animator>();
@@ -128,58 +128,58 @@ public class ArrivalController : MonoBehaviour
     }
 
     private IEnumerator WalkTo(Vector2 destination)
-{
-    var physicsStep = new WaitForFixedUpdate();
-
-    Vector2 initialOffset = destination - playerBody.position;
-
-    // Choose one movement axis for this entire route segment.
-    // Small sideways deviations must not cause an extra turn.
-    bool horizontal =
-        Mathf.Abs(initialOffset.x) > Mathf.Abs(initialOffset.y);
-
-    while (true)
     {
-        Vector2 position = playerBody.position;
+        var physicsStep = new WaitForFixedUpdate();
 
-        float remaining = horizontal
-            ? destination.x - position.x
-            : destination.y - position.y;
+        Vector2 initialOffset = destination - playerBody.position;
 
-        if (Mathf.Abs(remaining) <= 0.03f)
-            break;
+        // Choose one movement axis for this entire route segment.
+        // Small sideways deviations must not cause an extra turn.
+        bool horizontal =
+            Mathf.Abs(initialOffset.x) > Mathf.Abs(initialOffset.y);
 
-        Vector2 direction = horizontal
-            ? new Vector2(Mathf.Sign(remaining), 0f)
-            : new Vector2(0f, Mathf.Sign(remaining));
+        while (true)
+        {
+            Vector2 position = playerBody.position;
 
-        // Slow down for the last physics step to avoid overshooting.
-        float speed = Mathf.Min(
-            walkSpeed,
-            Mathf.Abs(remaining) / Time.fixedDeltaTime
-        );
+            float remaining = horizontal
+                ? destination.x - position.x
+                : destination.y - position.y;
 
-        playerBody.linearVelocity = direction * speed;
-        UpdateWalkingAnimation(direction);
+            if (Mathf.Abs(remaining) <= 0.03f)
+                break;
 
-        yield return physicsStep;
+            Vector2 direction = horizontal
+                ? new Vector2(Mathf.Sign(remaining), 0f)
+                : new Vector2(0f, Mathf.Sign(remaining));
+
+            // Slow down for the last physics step to avoid overshooting.
+            float speed = Mathf.Min(
+                walkSpeed,
+                Mathf.Abs(remaining) / Time.fixedDeltaTime
+            );
+
+            playerBody.linearVelocity = direction * speed;
+            UpdateWalkingAnimation(direction);
+
+            yield return physicsStep;
+        }
+
+        playerBody.linearVelocity = Vector2.zero;
+
+        // Align precisely on the completed axis.
+        Vector2 finalPosition = playerBody.position;
+
+        if (horizontal)
+            finalPosition.x = destination.x;
+        else
+            finalPosition.y = destination.y;
+
+        playerBody.position = finalPosition;
+
+        // Keep the walking animation active between route segments.
+        // Start() switches to idle after the entire route is complete.
     }
-
-    playerBody.linearVelocity = Vector2.zero;
-
-    // Align precisely on the completed axis.
-    Vector2 finalPosition = playerBody.position;
-
-    if (horizontal)
-        finalPosition.x = destination.x;
-    else
-        finalPosition.y = destination.y;
-
-    playerBody.position = finalPosition;
-
-    // Keep the walking animation active between route segments.
-    // Start() switches to idle after the entire route is complete.
-}
 
     private void UpdateWalkingAnimation(Vector2 direction)
     {
