@@ -6,7 +6,8 @@ public class MenuAndDialogueTests : IsolatedGameTests
     private PlayerMovement player;
     private GameObject panel;
     private GameObject difficulties;
-    private RangeMenuController menu;
+    private MinigameMenuController menu;
+    private MinigameStation station;
 
     [SetUp]
     public void CreateMenus()
@@ -15,19 +16,24 @@ public class MenuAndDialogueTests : IsolatedGameTests
         GameTestTools.Call(player, "Awake");
         panel = GameTestTools.Object("Tutorial menu");
         difficulties = GameTestTools.Object("Difficulty menu");
-        menu = GameTestTools.Object("Menus").AddComponent<RangeMenuController>();
+        menu = GameTestTools.Object("Menus").AddComponent<MinigameMenuController>();
         GameTestTools.Set(menu, "player", player);
         GameTestTools.Set(menu, "tutorialPanel", panel);
         GameTestTools.Set(menu, "difficultyPanel", difficulties);
         GameTestTools.Call(menu, "Awake");
-        GameProgress.ResetRangeTutorial();
+        station = GameTestTools.Object("Range station").AddComponent<MinigameStation>();
+        GameTestTools.Set(station, "menu", menu);
+        GameTestTools.Set(station, "game", MinigameId.ShootingRange);
+        GameTestTools.Set(station, "title", "מטווח");
+        GameTestTools.Set(station, "sceneName", "ShootingRangeMG");
+        GameProgress.ResetTutorial(MinigameId.ShootingRange);
     }
 
     [Test]
     public void FirstVisit_ShowsOnlyTutorialAndLocksMovement()
     {
         Assert.That(panel.activeSelf || difficulties.activeSelf, Is.False);
-        menu.OpenMenu();
+        menu.OpenMenu(station);
         Assert.That(panel.activeSelf, Is.True);
         Assert.That(difficulties.activeSelf, Is.False);
         Assert.That(player.enabled, Is.False);
@@ -36,8 +42,8 @@ public class MenuAndDialogueTests : IsolatedGameTests
     [Test]
     public void CompletedTutorial_UnlocksDifficultyMenu()
     {
-        GameProgress.CompleteRangeTutorial();
-        menu.OpenMenu();
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
+        menu.OpenMenu(station);
         Assert.That(difficulties.activeSelf, Is.True);
         Assert.That(panel.activeSelf, Is.False);
     }
@@ -45,31 +51,48 @@ public class MenuAndDialogueTests : IsolatedGameTests
     [Test]
     public void CloseMenu_RestoresMovementAndCanBeCalledTwice()
     {
-        menu.OpenMenu();
-        menu.OpenMenu();
+        menu.OpenMenu(station);
+        menu.OpenMenu(station);
         menu.CloseMenu();
         menu.CloseMenu();
         Assert.That(player.enabled, Is.True);
         Assert.That(panel.activeSelf || difficulties.activeSelf, Is.False);
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.False);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.False);
     }
 
     [Test]
     public void MissingDifficultyPanel_DoesNotLockPlayer()
     {
-        GameProgress.CompleteRangeTutorial();
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
         GameTestTools.Set(menu, "difficultyPanel", null);
-        menu.OpenMenu();
+        menu.OpenMenu(station);
         Assert.That(player.enabled, Is.True);
     }
 
     [Test]
     public void LockedDifficulties_DoNotStartSceneLoad()
     {
+        menu.OpenMenu(station);
         menu.StartEasy();
         menu.StartMedium();
         menu.StartHard();
         Assert.That(GameTestTools.Get<bool>(menu, "isLoading"), Is.False);
+    }
+
+    [Test]
+    public void CompletingRangeTutorial_DoesNotUnlockKitchenMenu()
+    {
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
+        GameProgress.ResetTutorial(MinigameId.Kitchen);
+        GameTestTools.Set(station, "game", MinigameId.Kitchen);
+        menu.OpenMenu(station);
+        Assert.That(panel.activeSelf, Is.True);
+        menu.StartHard();
+        Assert.That(GameTestTools.Get<bool>(menu, "isLoading"), Is.False);
+        menu.CloseMenu();
+        GameProgress.CompleteTutorial(MinigameId.Kitchen);
+        menu.OpenMenu(station);
+        Assert.That(difficulties.activeSelf, Is.True);
     }
 
     private CommanderDialogue CreateDialogue(string[] lines)

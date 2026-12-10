@@ -22,7 +22,7 @@ public class ShootingRangeScoreTests : IsolatedGameTests
     public void NewRound_DisplaysZeroScore()
     {
         Assert.That(score.GetCurrentScore(), Is.Zero);
-        Assert.That(score.GetComponent<TMP_Text>().text, Is.EqualTo("Score: 0"));
+        Assert.That(score.GetComponent<TMP_Text>().text, Is.EqualTo("0"));
     }
 
     [Test]
@@ -32,7 +32,7 @@ public class ShootingRangeScoreTests : IsolatedGameTests
         TargetEvents.TriggerScoreHit();
         TargetEvents.TriggerScoreHit();
         Assert.That(score.GetCurrentScore(), Is.EqualTo(24));
-        Assert.That(score.GetComponent<TMP_Text>().text, Is.EqualTo("Score: 24"));
+        Assert.That(score.GetComponent<TMP_Text>().text, Is.EqualTo("24"));
     }
 
     [Test]
@@ -79,7 +79,7 @@ public class ShootingRangeTimerTests : IsolatedGameTests
         GameTestTools.Set(timer, "roundDuration", 30f);
         timer.ConfigureRound(2f);
         Assert.That(timer.GetTimeRemaining(), Is.EqualTo(30f));
-        Assert.That(display.text, Is.EqualTo("Time: 00:30"));
+        Assert.That(display.text, Is.EqualTo("00:30"));
     }
 
     [TestCase(0f)]
@@ -105,7 +105,7 @@ public class ShootingRangeTimerTests : IsolatedGameTests
         timer.ConfigureRound(2f);
         timer.DeductTime();
         Assert.That(timer.GetTimeRemaining(), Is.EqualTo(28f));
-        Assert.That(display.text, Is.EqualTo("Time: 00:28"));
+        Assert.That(display.text, Is.EqualTo("00:28"));
     }
 
     [Test]
@@ -183,6 +183,6 @@ public class ShootingRangeTimerTests : IsolatedGameTests
         for (int i = 0; i < 5; i++) GameTestTools.Call(timer, "Update");
         Assert.That(finished, Is.EqualTo(1));
         Assert.That(timer.GetTimeRemaining(), Is.Zero);
-        Assert.That(display.text, Is.EqualTo("Time: 00:00"));
+        Assert.That(display.text, Is.EqualTo("00:00"));
     }
 }

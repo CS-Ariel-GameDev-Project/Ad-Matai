@@ -4,58 +4,76 @@ using NUnit.Framework;
 using UnityEngine;
 
 [Category("AdMatai")]
-public class RangeSessionTests
+public class MinigameSessionTests
 {
-    private RangeMode mode;
+    private MinigameMode mode;
     private Vector2 position;
     private bool hasPosition;
     private bool returning;
+    private MinigameId selectedGame;
+    private bool hasSelection;
 
     [SetUp]
     public void SaveSession()
     {
-        mode = RangeSession.Mode;
-        position = RangeSession.BaseReturnPosition;
-        hasPosition = RangeSession.HasBaseReturnPosition;
-        returning = RangeSession.ReturningToBase;
+        mode = MinigameSession.Mode;
+        position = MinigameSession.BaseReturnPosition;
+        hasPosition = MinigameSession.HasBaseReturnPosition;
+        returning = MinigameSession.ReturningToBase;
+        selectedGame = MinigameSession.SelectedGame;
+        hasSelection = MinigameSession.HasSelection;
     }
 
     [TearDown]
     public void RestoreSession()
     {
-        RangeSession.Mode = mode;
-        RangeSession.ReturningToBase = returning;
-        typeof(RangeSession).GetField("<BaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, position);
-        typeof(RangeSession).GetField("<HasBaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, hasPosition);
+        MinigameSession.Mode = mode;
+        MinigameSession.ReturningToBase = returning;
+        typeof(MinigameSession).GetField("<SelectedGame>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, selectedGame);
+        typeof(MinigameSession).GetField("<HasSelection>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, hasSelection);
+        typeof(MinigameSession).GetField("<BaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, position);
+        typeof(MinigameSession).GetField("<HasBaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, hasPosition);
     }
 
-    [TestCase(RangeMode.Tutorial)]
-    [TestCase(RangeMode.Easy)]
-    [TestCase(RangeMode.Medium)]
-    [TestCase(RangeMode.Hard)]
-    public void SelectedMode_CanPassBetweenScenes(RangeMode selected)
+    [TestCase(MinigameMode.Tutorial)]
+    [TestCase(MinigameMode.Easy)]
+    [TestCase(MinigameMode.Medium)]
+    [TestCase(MinigameMode.Hard)]
+    public void SelectedMode_CanPassBetweenScenes(MinigameMode selected)
     {
-        RangeSession.Mode = selected;
-        Assert.That(RangeSession.Mode, Is.EqualTo(selected));
+        MinigameSession.Mode = selected;
+        Assert.That(MinigameSession.Mode, Is.EqualTo(selected));
     }
 
     [TestCase(0f, 0f)]
     [TestCase(-14.5f, 2.75f)]
     public void ReturnPosition_RemembersZeroAndNegativeCoordinates(float x, float y)
     {
-        RangeSession.RememberBasePosition(new Vector2(x, y));
-        Assert.That(RangeSession.HasBaseReturnPosition, Is.True);
-        Assert.That(RangeSession.BaseReturnPosition, Is.EqualTo(new Vector2(x, y)));
+        MinigameSession.RememberBasePosition(new Vector2(x, y));
+        Assert.That(MinigameSession.HasBaseReturnPosition, Is.True);
+        Assert.That(MinigameSession.BaseReturnPosition, Is.EqualTo(new Vector2(x, y)));
     }
 
     [Test]
     public void RememberingPosition_DoesNotRequestReturnOrChangeMode()
     {
-        RangeSession.Mode = RangeMode.Hard;
-        RangeSession.ReturningToBase = false;
-        RangeSession.RememberBasePosition(Vector2.one);
-        Assert.That(RangeSession.Mode, Is.EqualTo(RangeMode.Hard));
-        Assert.That(RangeSession.ReturningToBase, Is.False);
+        MinigameSession.Mode = MinigameMode.Hard;
+        MinigameSession.ReturningToBase = false;
+        MinigameSession.RememberBasePosition(Vector2.one);
+        Assert.That(MinigameSession.Mode, Is.EqualTo(MinigameMode.Hard));
+        Assert.That(MinigameSession.ReturningToBase, Is.False);
+    }
+
+    [Test]
+    public void KitchenSelection_RemembersModeAndExactReturnPosition()
+    {
+        var position = new Vector2(-17, -0.5f);
+        MinigameSession.Select(MinigameId.Kitchen, MinigameMode.Hard, position);
+        Assert.That(MinigameSession.SelectedGame, Is.EqualTo(MinigameId.Kitchen));
+        Assert.That(MinigameSession.Mode, Is.EqualTo(MinigameMode.Hard));
+        Assert.That(MinigameSession.HasSelection, Is.True);
+        Assert.That(MinigameSession.BaseReturnPosition, Is.EqualTo(position));
+        Assert.That(MinigameSession.ReturningToBase, Is.False);
     }
 }
 

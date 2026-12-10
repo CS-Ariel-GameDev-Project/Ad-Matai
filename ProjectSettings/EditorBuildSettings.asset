@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ShootingRangeMG.unity
     guid: 36f5e3e77f6747a42b7bb88efe72481e
+  - enabled: 1
+    path: Assets/Scenes/KitchenMG.unity
+    guid: a85f9dd83274cfd4f920321acdc38da9
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

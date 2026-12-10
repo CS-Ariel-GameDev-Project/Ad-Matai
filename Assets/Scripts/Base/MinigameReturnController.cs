@@ -2,9 +2,10 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// Returns from the shooting range to the base.
-public class RangeReturnController : MonoBehaviour
+// Completes a station's tutorial and returns to the remembered position in the base.
+public class MinigameReturnController : MonoBehaviour
 {
+    [SerializeField] private MinigameId game;
     [SerializeField] private string baseSceneName = "MainScene";
     [SerializeField, Min(0f)] private float tutorialMessageDuration = 2.5f;
 
@@ -17,7 +18,7 @@ public class RangeReturnController : MonoBehaviour
             return;
 
         isReturning = true;
-        GameProgress.CompleteRangeTutorial();
+        GameProgress.CompleteTutorial(game);
         StartCoroutine(ReturnAfterMessage());
     }
 
@@ -40,7 +41,7 @@ public class RangeReturnController : MonoBehaviour
 
     private void LoadBase()
     {
-        RangeSession.ReturningToBase = true;
+        MinigameSession.RequestReturn(game);
         SceneManager.LoadSceneAsync(baseSceneName);
     }
 }

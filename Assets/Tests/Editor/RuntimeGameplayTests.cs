@@ -184,7 +184,7 @@ public class RuntimeGameplayTests : RuntimeGameTests
     [UnityTest]
     public IEnumerator Tutorial_RunsAllLessonsRetriesBadWaveAndCompletesExactlyOnce()
     {
-        GameProgress.ResetRangeTutorial();
+        GameProgress.ResetTutorial(MinigameId.ShootingRange);
         var tutorial = CreateTutorial(out var timer, out var spawner);
         int completions = 0;
         GameTestTools.Get<UnityEvent>(tutorial, "onTutorialCompleted").AddListener(() => completions++);
@@ -224,14 +224,14 @@ public class RuntimeGameplayTests : RuntimeGameTests
         Assert.That(timer.GetTimeRemaining(), Is.EqualTo(beforeCleanup));
         Assert.That(Targets().Length, Is.Zero);
         Assert.That(GameTestTools.Get<ShooterController>(tutorial, "shooter").enabled, Is.False);
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.False,
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.False,
             "Only the return controller should persist completion after the final lesson.");
 
-        var returner = GameTestTools.Object("Return controller").AddComponent<RangeReturnController>();
+        var returner = GameTestTools.Object("Return controller").AddComponent<MinigameReturnController>();
         GameTestTools.Set(returner, "tutorialMessageDuration", 1000f); // Do not load the real map in this isolated test.
         returner.FinishTutorial();
         returner.FinishTutorial();
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.True);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.True);
         Assert.That(GameTestTools.Get<bool>(returner, "isReturning"), Is.True);
         returner.StopAllCoroutines();
     }
@@ -239,7 +239,7 @@ public class RuntimeGameplayTests : RuntimeGameTests
     [UnityTest]
     public IEnumerator StartScreen_DefersGameplayByOneFrameAndIgnoresRepeatedStart()
     {
-        RangeSession.Mode = RangeMode.Easy;
+        MinigameSession.Mode = MinigameMode.Easy;
         var timer = CreateTimer();
         var spawner = CreateSpawner();
         GameTestTools.Set(spawner, "totalWaves", 0);
@@ -320,9 +320,9 @@ public class RuntimeGameplayTests : RuntimeGameTests
     public IEnumerator ReturnToRealBase_RestoresPositionAndUnlocksDifficultyMenu()
     {
         var remembered = new Vector2(6, -3);
-        RangeSession.RememberBasePosition(remembered);
-        GameProgress.CompleteRangeTutorial();
-        var returner = GameTestTools.Object("Return").AddComponent<RangeReturnController>();
+        MinigameSession.RememberBasePosition(remembered);
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
+        var returner = GameTestTools.Object("Return").AddComponent<MinigameReturnController>();
         returner.ReturnToBase();
         returner.ReturnToBase(); // Guard against a double click during async loading.
         yield return Until(() => UnityEngine.SceneManagement.SceneManager.GetActiveScene().name == "MainScene",
@@ -332,9 +332,9 @@ public class RuntimeGameplayTests : RuntimeGameTests
         Assert.That(player, Is.Not.Null);
         Assert.That(Vector2.Distance(player.GetComponent<Rigidbody2D>().position, remembered), Is.LessThan(.01f));
         Assert.That(player.enabled, Is.True);
-        Assert.That(RangeSession.ReturningToBase, Is.False);
-        var menu = Object.FindFirstObjectByType<RangeMenuController>();
-        menu.OpenMenu();
+        Assert.That(MinigameSession.ReturningToBase, Is.False);
+        var menu = Object.FindFirstObjectByType<MinigameMenuController>();
+        menu.OpenMenu(Object.FindObjectsByType<MinigameStation>(FindObjectsSortMode.None).First(station => station.Game == MinigameId.ShootingRange));
         Assert.That(GameTestTools.Get<GameObject>(menu, "difficultyPanel").activeSelf, Is.True);
         Assert.That(GameTestTools.Get<GameObject>(menu, "tutorialPanel").activeSelf, Is.False);
         menu.CloseMenu();

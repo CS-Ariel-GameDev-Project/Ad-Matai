@@ -9,6 +9,8 @@ public class ShootingRangeTimer : MonoBehaviour
     public static event Action OnTimerExpired;
     // Send the final score and required score to the result panel.
     public event Action<int, int> RoundFinished;
+    // Reports the actual loss after clamping at zero, including guided lessons.
+    public event Action<float> TimeDeducted;
     // Constants declared at class level
     private const float DEFAULT_TIME_REMAINING = 60f;
     private const float DEFAULT_PENALTY_DEDUCTION = 5f;
@@ -25,11 +27,23 @@ public class ShootingRangeTimer : MonoBehaviour
     [SerializeField] private TextMeshProUGUI timerText;
 
     private bool timerIsRunning = false;
+    private Color normalTimerColor;
+    private bool hasTimerColor;
 
     private void Awake()
     {
+        CacheTimerColor();
+    }
+
+    private void CacheTimerColor()
+    {
         if (timerText == null)
             timerText = GetComponent<TextMeshProUGUI>();
+        if (timerText != null && !hasTimerColor)
+        {
+            normalTimerColor = timerText.color;
+            hasTimerColor = true;
+        }
     }
 
     private void OnEnable()
@@ -50,6 +64,12 @@ public class ShootingRangeTimer : MonoBehaviour
 
     private void Update()
     {
+        if (timerText != null)
+        {
+            bool isUrgent = timerIsRunning && timeRemaining <= 5;
+            float scale = isUrgent ? 1f + Mathf.Sin(Time.time * 8f) * 0.05f : 1f;
+            timerText.rectTransform.localScale = Vector3.one * scale;
+        }
         if (!timerIsRunning) return;
 
         if (timeRemaining > ZERO_TIME)
@@ -89,8 +109,11 @@ public class ShootingRangeTimer : MonoBehaviour
     // A penalty can end the round immediately if it uses up the remaining time.
     public void DeductTime()
     {
+        float previousTime = timeRemaining;
         timeRemaining = Mathf.Max(ZERO_TIME, timeRemaining - penaltyTimeDeduction);
         UpdateDisplay(timeRemaining);
+        if (timeRemaining < previousTime)
+            TimeDeducted?.Invoke(previousTime - timeRemaining);
 
         if (timeRemaining <= ZERO_TIME && timerIsRunning)
         {
@@ -128,15 +151,17 @@ public class ShootingRangeTimer : MonoBehaviour
         RoundFinished?.Invoke(finalScore, requiredScore);
     }
 
-    // Format the remaining time as minutes and whole seconds.
+    // Use the same clock format and low-time warning as the kitchen.
     private void UpdateDisplay(float timeToDisplay)
     {
-        float minutes = Mathf.FloorToInt(timeToDisplay / SECONDS_PER_MINUTE);
-        float seconds = Mathf.FloorToInt(timeToDisplay % SECONDS_PER_MINUTE);
+        // Difficulty settings can configure this timer before its own Awake runs.
+        CacheTimerColor();
+        int totalSeconds = Mathf.CeilToInt(Mathf.Max(0f, timeToDisplay));
 
         if (timerText != null)
         {
-            timerText.text = string.Format("Time: {0:00}:{1:00}", minutes, seconds);
+            timerText.text = $"{totalSeconds / SECONDS_PER_MINUTE:00}:{totalSeconds % SECONDS_PER_MINUTE:00}";
+            timerText.color = timeToDisplay <= 5 ? new Color(0.85f, 0.15f, 0.1f) : normalTimerColor;
         }
     }
 }

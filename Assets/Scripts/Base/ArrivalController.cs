@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Linq;
 using UnityEngine;
 
 // Plays the arrival sequence inside the base map.
@@ -17,8 +18,9 @@ public class ArrivalController : MonoBehaviour
     [Header("Dialogue")]
     [SerializeField] private CommanderDialogue commanderDialogue;
 
-    [Header("Return From Shooting Range")]
-    [SerializeField] private Transform rangeReturnPoint;
+    [Header("Return From Minigames")]
+    [UnityEngine.Serialization.FormerlySerializedAs("rangeReturnPoint")]
+    [SerializeField] private Transform defaultReturnPoint;
 
     [Header("Timing and Movement")]
     [SerializeField, Min(0f)] private float departureDelay = 1f;
@@ -41,17 +43,19 @@ public class ArrivalController : MonoBehaviour
 
     private IEnumerator Start()
     {
-        // A return from training places the soldier near the range,
+        // A return from training places the soldier near the visited station,
         // without replaying the bus or the commander's introduction.
-        if (RangeSession.ReturningToBase)
+        if (MinigameSession.ReturningToBase)
         {
             gateBlocker.SetActive(true);
             bus.gameObject.SetActive(false);
 
             playerBody = player.GetComponent<Rigidbody2D>();
-            playerBody.position = RangeSession.HasBaseReturnPosition
-                ? RangeSession.BaseReturnPosition
-                : (Vector2)rangeReturnPoint.position;
+            var station = FindObjectsByType<MinigameStation>(FindObjectsSortMode.None)
+                .FirstOrDefault(candidate => candidate.Game == MinigameSession.SelectedGame);
+            playerBody.position = MinigameSession.HasBaseReturnPosition
+                ? MinigameSession.BaseReturnPosition
+                : station != null ? (Vector2)station.transform.position : (Vector2)defaultReturnPoint.position;
             playerBody.linearVelocity = Vector2.zero;
 
             playerAnimator = player.GetComponent<Animator>();
@@ -59,7 +63,7 @@ public class ArrivalController : MonoBehaviour
             playerAnimator.SetInteger("Direction", 0);
 
             arrivalCompleted = true;
-            RangeSession.ReturningToBase = false;
+            MinigameSession.ReturningToBase = false;
             player.enabled = true;
             yield break;
         }

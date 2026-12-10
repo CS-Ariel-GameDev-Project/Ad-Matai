@@ -35,8 +35,8 @@ public class ArrivalTests : IsolatedGameTests
     [Test]
     public void ReturnFromRange_UsesRememberedPositionAndRestoresControl()
     {
-        RangeSession.RememberBasePosition(new Vector2(-6, 4));
-        RangeSession.ReturningToBase = true;
+        MinigameSession.RememberBasePosition(new Vector2(-6, 4));
+        MinigameSession.ReturningToBase = true;
         player.GetComponent<Rigidbody2D>().linearVelocity = Vector2.one;
         GameTestTools.RunImmediate((IEnumerator)GameTestTools.Call(arrival, "Start"));
         Assert.That(player.GetComponent<Rigidbody2D>().position, Is.EqualTo(new Vector2(-6, 4)));
@@ -44,18 +44,18 @@ public class ArrivalTests : IsolatedGameTests
         Assert.That(player.enabled, Is.True);
         Assert.That(bus.activeSelf, Is.False);
         Assert.That(gate.activeSelf, Is.True);
-        Assert.That(RangeSession.ReturningToBase, Is.False);
+        Assert.That(MinigameSession.ReturningToBase, Is.False);
         Assert.That(player.GetComponent<Animator>().GetInteger("Direction"), Is.Zero);
     }
 
     [Test]
     public void ReturnWithoutSavedPosition_UsesRangeReturnMarker()
     {
-        typeof(RangeSession).GetField("<HasBaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, false);
+        typeof(MinigameSession).GetField("<HasBaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic).SetValue(null, false);
         var marker = GameTestTools.Object("Return marker").transform;
         marker.position = new Vector3(5, -2);
-        GameTestTools.Set(arrival, "rangeReturnPoint", marker);
-        RangeSession.ReturningToBase = true;
+        GameTestTools.Set(arrival, "defaultReturnPoint", marker);
+        MinigameSession.ReturningToBase = true;
         GameTestTools.RunImmediate((IEnumerator)GameTestTools.Call(arrival, "Start"));
         Assert.That(player.GetComponent<Rigidbody2D>().position, Is.EqualTo(new Vector2(5, -2)));
     }
@@ -63,7 +63,7 @@ public class ArrivalTests : IsolatedGameTests
     [Test]
     public void CompletedArrival_DoesNotReplayBusOrUnlockGate()
     {
-        RangeSession.ReturningToBase = false;
+        MinigameSession.ReturningToBase = false;
         ArrivalFlag.SetValue(null, true);
         GameTestTools.RunImmediate((IEnumerator)GameTestTools.Call(arrival, "Start"));
         Assert.That(bus.activeSelf, Is.False);

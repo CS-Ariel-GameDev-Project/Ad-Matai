@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: 5d3ff04061734b54480c94b577feb3de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5963047567103444695
+    second: order-rice_0
+  - first:
+      213: 2406452943439254780
+    second: order-rice_1
+  - first:
+      213: -3329813029328478624
+    second: order-rice_2
+  - first:
+      213: -8084994548898788291
+    second: order-rice_3
+  - first:
+      213: -2256387628735970757
+    second: order-rice_4
+  - first:
+      213: -3975768399506413647
+    second: order-rice_5
+  - first:
+      213: 7470933338154514471
+    second: order-rice_6
+  - first:
+      213: -8971155565928347106
+    second: order-rice_7
+  - first:
+      213: 4047036306375394889
+    second: order-rice_8
+  - first:
+      213: -7436024644520535042
+    second: order-rice_9
+  - first:
+      213: -1968173158662384878
+    second: order-rice_10
+  - first:
+      213: 1694504077860946536
+    second: order-rice_11
+  - first:
+      213: -6328527087439293230
+    second: order-rice_12
+  - first:
+      213: -7633507865940574464
+    second: order-rice_13
+  - first:
+      213: -4635380895468395474
+    second: order-rice_14
+  - first:
+      213: 7597171231216388146
+    second: order-rice_15
+  - first:
+      213: 1300056504968881198
+    second: order-rice_16
+  - first:
+      213: -213365827785606755
+    second: order-rice_17
+  - first:
+      213: -4313709018542167177
+    second: order-rice_18
+  - first:
+      213: 629892388325936149
+    second: order-rice_19
+  - first:
+      213: -4672923792564070942
+    second: order-rice_20
+  - first:
+      213: -5845331990811308675
+    second: order-rice_21
+  - first:
+      213: 2181930399182442641
+    second: order-rice_22
+  - first:
+      213: 8172452085739834227
+    second: order-rice_23
+  - first:
+      213: 3696490000486470192
+    second: order-rice_24
+  - first:
+      213: 8352137612207917064
+    second: order-rice_25
+  - first:
+      213: 4851779781866715564
+    second: order-rice_26
+  - first:
+      213: -7067943053004255943
+    second: order-rice_27
+  - first:
+      213: 7422023097359052920
+    second: order-rice_28
+  - first:
+      213: -4182956454867541970
+    second: order-rice_29
+  - first:
+      213: 8386834802683684074
+    second: order-rice_30
+  - first:
+      213: -8524951694091388309
+    second: order-rice_31
+  - first:
+      213: -3371632050375785073
+    second: order-rice_32
+  - first:
+      213: -8790178281431407464
+    second: order-rice_33
+  - first:
+      213: 3142461138737997922
+    second: order-rice_34
+  - first:
+      213: -182541411898081706
+    second: order-rice_35
+  - first:
+      213: -6821850578610908171
+    second: order-rice_36
+  - first:
+      213: -2214628840467635813
+    second: order-rice_37
+  - first:
+      213: 2243148903817299878
+    second: order-rice_38
+  - first:
+      213: 5589784895404856341
+    second: order-rice_39
+  - first:
+      213: -5254168005989820285
+    second: order-rice_40
+  - first:
+      213: 7724313845674832494
+    second: order-rice_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: order-rice_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 1235
+        height: 1200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d645ff2b2001c250800000000000000
+      internalID: 5963047567103444695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1020
+        width: 178
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4d36eb330756120800000000000000
+      internalID: 2406452943439254780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_2
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1179
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e986221b02ac1d0800000000000000
+      internalID: -3329813029328478624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_3
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1100
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c0bed3b445ccf80800000000000000
+      internalID: -8084994548898788291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_4
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1094
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b324b911863bfa0e0800000000000000
+      internalID: -2256387628735970757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_5
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1075
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7623684bb33d8c0800000000000000
+      internalID: -3975768399506413647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_6
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1004
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728b251d9461ea760800000000000000
+      internalID: 7470933338154514471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_7
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1012
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a82144b8d008380800000000000000
+      internalID: -8971155565928347106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 714
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9464d9a1416f92830800000000000000
+      internalID: 4047036306375394889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_9
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 714
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb9d4acbfeedc890800000000000000
+      internalID: -7436024644520535042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_10
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 231
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2135875a0f4afa4e0800000000000000
+      internalID: -1968173158662384878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_11
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 248
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8624a5f1b76148710800000000000000
+      internalID: 1694504077860946536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_12
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 226
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d45eb9d42e8c28a0800000000000000
+      internalID: -6328527087439293230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_13
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 230
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f367c3a05501690800000000000000
+      internalID: -7633507865940574464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_14
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 208
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2469f682a1dbafb0800000000000000
+      internalID: -4635380895468395474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_15
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 210
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2384876bbf29e6960800000000000000
+      internalID: 7597171231216388146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_16
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 190
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e242b96d08aba0210800000000000000
+      internalID: 1300056504968881198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_17
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 211
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99b1abf8e8f90df0800000000000000
+      internalID: -213365827785606755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_18
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 212
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b256da080a224c0800000000000000
+      internalID: -4313709018542167177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_19
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 208
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cc3e43ac3ddb800800000000000000
+      internalID: 629892388325936149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_20
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 216
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e55fb1a190762fb0800000000000000
+      internalID: -4672923792564070942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_21
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 214
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d0775368531eea0800000000000000
+      internalID: -5845331990811308675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_22
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 181
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19055ef3326c74e10800000000000000
+      internalID: 2181930399182442641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_23
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 199
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b4c6a5fd16a6170800000000000000
+      internalID: 8172452085739834227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_24
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 191
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03297c212129c4330800000000000000
+      internalID: 3696490000486470192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_25
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 184
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80805d228e0c8e370800000000000000
+      internalID: 8352137612207917064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_26
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 182
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9769a710cf45340800000000000000
+      internalID: 4851779781866715564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_27
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 176
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dcdf8ad3f99ed90800000000000000
+      internalID: -7067943053004255943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_28
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 168
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870b4d8fea2500760800000000000000
+      internalID: 7422023097359052920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 164
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2061bc344723f5c0800000000000000
+      internalID: -4182956454867541970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_30
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 162
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae428d351d5046470800000000000000
+      internalID: 8386834802683684074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_31
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 169
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a7152f99941b980800000000000000
+      internalID: -8524951694091388309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_32
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 168
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85870c838e8531d0800000000000000
+      internalID: -3371632050375785073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_33
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 150
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8946de6ec63030680800000000000000
+      internalID: -8790178281431407464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_34
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 146
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268a2f691c34c9b20800000000000000
+      internalID: 3142461138737997922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_35
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 138
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e34039d8b777df0800000000000000
+      internalID: -182541411898081706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_36
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 146
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f39a1fda0be351a0800000000000000
+      internalID: -6821850578610908171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_37
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 152
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91679e9dce0441e0800000000000000
+      internalID: -2214628840467635813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_38
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a746561b04412f10800000000000000
+      internalID: 2243148903817299878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_39
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 101
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51453751fb7e29d40800000000000000
+      internalID: 5589784895404856341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_40
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38811cc49027517b0800000000000000
+      internalID: -5254168005989820285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: order-rice_41
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6274197486423b60800000000000000
+      internalID: 7724313845674832494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      order-rice_0: 5963047567103444695
+      order-rice_1: 2406452943439254780
+      order-rice_10: -1968173158662384878
+      order-rice_11: 1694504077860946536
+      order-rice_12: -6328527087439293230
+      order-rice_13: -7633507865940574464
+      order-rice_14: -4635380895468395474
+      order-rice_15: 7597171231216388146
+      order-rice_16: 1300056504968881198
+      order-rice_17: -213365827785606755
+      order-rice_18: -4313709018542167177
+      order-rice_19: 629892388325936149
+      order-rice_2: -3329813029328478624
+      order-rice_20: -4672923792564070942
+      order-rice_21: -5845331990811308675
+      order-rice_22: 2181930399182442641
+      order-rice_23: 8172452085739834227
+      order-rice_24: 3696490000486470192
+      order-rice_25: 8352137612207917064
+      order-rice_26: 4851779781866715564
+      order-rice_27: -7067943053004255943
+      order-rice_28: 7422023097359052920
+      order-rice_29: -4182956454867541970
+      order-rice_3: -8084994548898788291
+      order-rice_30: 8386834802683684074
+      order-rice_31: -8524951694091388309
+      order-rice_32: -3371632050375785073
+      order-rice_33: -8790178281431407464
+      order-rice_34: 3142461138737997922
+      order-rice_35: -182541411898081706
+      order-rice_36: -6821850578610908171
+      order-rice_37: -2214628840467635813
+      order-rice_38: 2243148903817299878
+      order-rice_39: 5589784895404856341
+      order-rice_4: -2256387628735970757
+      order-rice_40: -5254168005989820285
+      order-rice_41: 7724313845674832494
+      order-rice_5: -3975768399506413647
+      order-rice_6: 7470933338154514471
+      order-rice_7: -8971155565928347106
+      order-rice_8: 4047036306375394889
+      order-rice_9: -7436024644520535042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

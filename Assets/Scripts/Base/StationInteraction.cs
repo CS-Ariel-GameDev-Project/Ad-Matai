@@ -2,12 +2,12 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
-// Attach to the shooting range's InteractPoint.
+// Attach to a station's interaction trigger.
 public class StationInteraction : MonoBehaviour
 {
     [SerializeField] private GameObject interactionPrompt;
 
-    // The tutorial or difficulty menu will be connected here later.
+    // Connect the station's menu or another interaction action here.
     [SerializeField] private UnityEvent onInteract = new UnityEvent();
 
     private PlayerMovement nearbyPlayer;

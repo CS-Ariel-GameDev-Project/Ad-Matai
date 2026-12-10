@@ -47,7 +47,7 @@ public class ShootingRangeStart : MonoBehaviour
         yield return null;
 
         // Use the same entry flow for the guided lesson and normal rounds.
-        if (RangeSession.Mode == RangeMode.Tutorial && tutorial != null)
+        if (MinigameSession.Mode == MinigameMode.Tutorial && tutorial != null)
         {
             tutorial.BeginTutorial();
             yield break;

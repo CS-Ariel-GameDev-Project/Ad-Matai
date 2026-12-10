@@ -6,10 +6,10 @@ using UnityEngine.Video;
 
 public class RoundAndOpeningTests : IsolatedGameTests
 {
-    [TestCase(RangeMode.Easy, "easy")]
-    [TestCase(RangeMode.Medium, "medium")]
-    [TestCase(RangeMode.Hard, "hard")]
-    public void SelectedDifficulty_AppliesItsSettingsAndKeepsThirtySeconds(RangeMode mode, string field)
+    [TestCase(MinigameMode.Easy, "easy")]
+    [TestCase(MinigameMode.Medium, "medium")]
+    [TestCase(MinigameMode.Hard, "hard")]
+    public void SelectedDifficulty_AppliesItsSettingsAndKeepsThirtySeconds(MinigameMode mode, string field)
     {
         var timer = GameTestTools.Object("Timer").AddComponent<ShootingRangeTimer>();
         GameTestTools.Set(timer, "timerText", GameTestTools.Text("Time"));
@@ -23,7 +23,7 @@ public class RoundAndOpeningTests : IsolatedGameTests
             requiredScore = 470, greenPenalty = 4f, allowRemoteConfig = false
         };
         GameTestTools.Set(difficulty, field, values);
-        RangeSession.Mode = mode;
+        MinigameSession.Mode = mode;
         GameTestTools.Call(difficulty, "Awake");
         Assert.That(timer.GetTimeRemaining(), Is.EqualTo(30f));
         timer.DeductTime();
@@ -39,14 +39,14 @@ public class RoundAndOpeningTests : IsolatedGameTests
     [Test]
     public void Tutorial_DifficultySettingsDoNotRequireNormalRoundReferences()
     {
-        RangeSession.Mode = RangeMode.Tutorial;
+        MinigameSession.Mode = MinigameMode.Tutorial;
         var difficulty = GameTestTools.Object("Settings").AddComponent<RangeDifficultySettings>();
         Assert.DoesNotThrow(() => GameTestTools.Call(difficulty, "Awake"));
     }
 
-    [TestCase(99, 100, "GAME OVER")]
-    [TestCase(100, 100, "YOU WIN")]
-    [TestCase(101, 100, "YOU WIN")]
+    [TestCase(99, 100, "לא הגעת ליעד")]
+    [TestCase(100, 100, "השלב הושלם!")]
+    [TestCase(101, 100, "השלב הושלם!")]
     public void ResultScreen_UsesActualScoreAndIncludesExactGoalAsWin(int points, int goal, string title)
     {
         var end = GameTestTools.Object("Results").AddComponent<ShootingRangeEnd>();
@@ -62,7 +62,7 @@ public class RoundAndOpeningTests : IsolatedGameTests
         Assert.That(panel.activeSelf, Is.True);
         Assert.That(shooter.enabled, Is.False);
         Assert.That(heading.text, Is.EqualTo(title));
-        Assert.That(score.text, Is.EqualTo($"Final Score: {points} / {goal}"));
+        Assert.That(score.text, Is.EqualTo($"{points} / {goal}"));
     }
 
     private OpeningController CreateOpening(out VideoPlayer video, out GameObject display, out Button button)

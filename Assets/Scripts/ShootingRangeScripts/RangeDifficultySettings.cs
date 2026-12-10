@@ -48,17 +48,17 @@ public class RangeDifficultySettings : MonoBehaviour
     private void Awake()
     {
         // The guided demonstration configures its own lessons.
-        if (RangeSession.Mode == RangeMode.Tutorial)
+        if (MinigameSession.Mode == MinigameMode.Tutorial)
             return;
 
         RangeDifficultyValues settings;
 
-        switch (RangeSession.Mode)
+        switch (MinigameSession.Mode)
         {
-            case RangeMode.Medium:
+            case MinigameMode.Medium:
                 settings = medium;
                 break;
-            case RangeMode.Hard:
+            case MinigameMode.Hard:
                 settings = hard;
                 break;
             default:

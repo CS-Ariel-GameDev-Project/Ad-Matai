@@ -17,6 +17,7 @@ internal static class GameTestTools
     private const BindingFlags Fields = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
     private const string ScopeKey = "AdMatai.Tests.SceneScope";
     private const string ProgressKey = "RangeTutorialCompleted";
+    private const string KitchenProgressKey = "KitchenTutorialCompleted";
 
     [Serializable] private class SavedScene { public string path; public bool loaded; public bool active; }
     [Serializable] private class SavedSetup
@@ -24,7 +25,11 @@ internal static class GameTestTools
         public SavedScene[] scenes;
         public bool hadProgress;
         public int progress;
-        public RangeMode mode;
+        public bool hadKitchenProgress;
+        public int kitchenProgress;
+        public MinigameMode mode;
+        public MinigameId selectedGame;
+        public bool hadSelection;
         public Vector2 returnPosition;
         public bool hadPosition;
         public bool returning;
@@ -63,10 +68,14 @@ internal static class GameTestTools
                 { path = s.path, loaded = s.isLoaded, active = s.isActive }).ToArray(),
             hadProgress = PlayerPrefs.HasKey(ProgressKey),
             progress = PlayerPrefs.GetInt(ProgressKey, 0),
-            mode = RangeSession.Mode,
-            returnPosition = RangeSession.BaseReturnPosition,
-            hadPosition = RangeSession.HasBaseReturnPosition,
-            returning = RangeSession.ReturningToBase
+            hadKitchenProgress = PlayerPrefs.HasKey(KitchenProgressKey),
+            kitchenProgress = PlayerPrefs.GetInt(KitchenProgressKey, 0),
+            mode = MinigameSession.Mode,
+            selectedGame = MinigameSession.SelectedGame,
+            hadSelection = MinigameSession.HasSelection,
+            returnPosition = MinigameSession.BaseReturnPosition,
+            hadPosition = MinigameSession.HasBaseReturnPosition,
+            returning = MinigameSession.ReturningToBase
         };
         SessionState.SetString(ScopeKey, JsonUtility.ToJson(setup));
     }
@@ -79,12 +88,18 @@ internal static class GameTestTools
 
         if (setup.hadProgress) PlayerPrefs.SetInt(ProgressKey, setup.progress);
         else PlayerPrefs.DeleteKey(ProgressKey);
+        if (setup.hadKitchenProgress) PlayerPrefs.SetInt(KitchenProgressKey, setup.kitchenProgress);
+        else PlayerPrefs.DeleteKey(KitchenProgressKey);
         PlayerPrefs.Save();
-        RangeSession.Mode = setup.mode;
-        RangeSession.ReturningToBase = setup.returning;
-        typeof(RangeSession).GetField("<BaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)
+        MinigameSession.Mode = setup.mode;
+        typeof(MinigameSession).GetField("<SelectedGame>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)
+            .SetValue(null, setup.selectedGame);
+        typeof(MinigameSession).GetField("<HasSelection>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)
+            .SetValue(null, setup.hadSelection);
+        MinigameSession.ReturningToBase = setup.returning;
+        typeof(MinigameSession).GetField("<BaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)
             .SetValue(null, setup.returnPosition);
-        typeof(RangeSession).GetField("<HasBaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)
+        typeof(MinigameSession).GetField("<HasBaseReturnPosition>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)
             .SetValue(null, setup.hadPosition);
 
         var scenes = setup.scenes.Where(s => !string.IsNullOrEmpty(s.path)).Select(s => new SceneSetup
@@ -118,6 +133,32 @@ internal static class GameTestTools
         var animator = go.AddComponent<Animator>();
         animator.runtimeAnimatorController = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>("Assets/Animations/Player.controller");
         return go.AddComponent<PlayerMovement>();
+    }
+
+    public static IEnumerator LoadKitchen(KitchenDifficulty difficulty = KitchenDifficulty.Easy)
+    {
+        // Direct-scene tests use their Inspector mode rather than an earlier station selection.
+        typeof(MinigameSession).GetField("<HasSelection>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)
+            .SetValue(null, false);
+        // Tests select their own mode before scene Start, preserving the user's saved choice.
+        UnityEngine.Events.UnityAction<Scene, LoadSceneMode> selectMode = (scene, mode) =>
+        {
+            if (scene.path != "Assets/Scenes/KitchenMG.unity") return;
+            var settings = scene.GetRootGameObjects()
+                .SelectMany(root => root.GetComponentsInChildren<KitchenDifficultySettings>()).First();
+            Set(settings, "difficulty", difficulty);
+            Call(settings, "Awake");
+        };
+        SceneManager.sceneLoaded += selectMode;
+        try
+        {
+            EditorSceneManager.LoadSceneInPlayMode("Assets/Scenes/KitchenMG.unity", new LoadSceneParameters(LoadSceneMode.Single));
+            yield return null;
+        }
+        finally
+        {
+            SceneManager.sceneLoaded -= selectMode;
+        }
     }
 
     public static void RunImmediate(IEnumerator routine)

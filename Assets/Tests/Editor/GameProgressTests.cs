@@ -8,13 +8,18 @@ public class GameProgressTests
     private const string ProgressKey = "RangeTutorialCompleted";
     private bool hadSavedValue;
     private int savedValue;
+    private bool hadKitchenValue;
+    private int kitchenValue;
 
     [SetUp]
     public void SetUp()
     {
         hadSavedValue = PlayerPrefs.HasKey(ProgressKey);
         savedValue = PlayerPrefs.GetInt(ProgressKey, 0);
+        hadKitchenValue = PlayerPrefs.HasKey("KitchenTutorialCompleted");
+        kitchenValue = PlayerPrefs.GetInt("KitchenTutorialCompleted", 0);
         PlayerPrefs.DeleteKey(ProgressKey);
+        PlayerPrefs.DeleteKey("KitchenTutorialCompleted");
     }
 
     [TearDown]
@@ -25,40 +30,42 @@ public class GameProgressTests
         else
             PlayerPrefs.DeleteKey(ProgressKey);
 
+        if (hadKitchenValue) PlayerPrefs.SetInt("KitchenTutorialCompleted", kitchenValue);
+        else PlayerPrefs.DeleteKey("KitchenTutorialCompleted");
         PlayerPrefs.Save();
     }
 
     [Test]
     public void NewPlayer_HasNotCompletedTutorial()
     {
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.False);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.False);
     }
 
     [Test]
     public void CompletingTutorial_UnlocksLaterVisits()
     {
-        GameProgress.CompleteRangeTutorial();
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
 
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.True);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.True);
         Assert.That(PlayerPrefs.GetInt(ProgressKey), Is.EqualTo(1));
     }
 
     [Test]
     public void CompletingTwice_KeepsTheSameProgress()
     {
-        GameProgress.CompleteRangeTutorial();
-        GameProgress.CompleteRangeTutorial();
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
 
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.True);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.True);
     }
 
     [Test]
     public void ResetTutorial_LocksNormalRoundsAgain()
     {
-        GameProgress.CompleteRangeTutorial();
-        GameProgress.ResetRangeTutorial();
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
+        GameProgress.ResetTutorial(MinigameId.ShootingRange);
 
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.False);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.False);
         Assert.That(PlayerPrefs.HasKey(ProgressKey), Is.False);
     }
 
@@ -69,6 +76,17 @@ public class GameProgressTests
     {
         PlayerPrefs.SetInt(ProgressKey, value);
 
-        Assert.That(GameProgress.HasCompletedRangeTutorial, Is.False);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.False);
+    }
+
+    [Test]
+    public void StationTutorials_UnlockAndResetIndependently()
+    {
+        GameProgress.CompleteTutorial(MinigameId.ShootingRange);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.Kitchen), Is.False);
+        GameProgress.CompleteTutorial(MinigameId.Kitchen);
+        GameProgress.ResetTutorial(MinigameId.ShootingRange);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.Kitchen), Is.True);
+        Assert.That(GameProgress.HasCompletedTutorial(MinigameId.ShootingRange), Is.False);
     }
 }

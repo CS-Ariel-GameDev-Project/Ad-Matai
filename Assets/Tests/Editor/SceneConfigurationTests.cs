@@ -25,12 +25,53 @@ public class SceneConfigurationTests : IsolatedGameTests
     }
 
     [Test]
-    public void Build_ContainsOpeningBaseAndRangeInPlayableOrder()
+    public void Build_ContainsOpeningBaseAndMinigamesInPlayableOrder()
     {
         var scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
         Assert.That(scenes, Is.EqualTo(new[] {
-            "Assets/Scenes/Opening.unity", "Assets/Scenes/MainScene.unity", "Assets/Scenes/ShootingRangeMG.unity" }));
+            "Assets/Scenes/Opening.unity", "Assets/Scenes/MainScene.unity",
+            "Assets/Scenes/ShootingRangeMG.unity", "Assets/Scenes/KitchenMG.unity" }));
         foreach (string path in scenes) Assert.That(File.Exists(path), Is.True, path);
+    }
+
+    [Test]
+    public void Kitchen_SplitComponentsHaveTheirSceneReferencesConnected()
+    {
+        EditorSceneManager.OpenScene("Assets/Scenes/KitchenMG.unity");
+        var order = Find<KitchenOrder>();
+        References(Find<KitchenCustomerFlow>(), "order", "generator", "round", "movement", "orderView");
+        References(Find<KitchenRound>(), "order", "timer");
+        References(Find<KitchenEntry>(), "difficulty", "customers", "tutorial");
+        References(Find<KitchenDifficultySettings>(), "orderGenerator", "roundTimer", "round");
+        References(Find<KitchenTutorial>(), "order", "customers", "round", "instructionPanel", "continueButton");
+        References(Find<KitchenOrderView>(), "order", "customerImage", "thoughtBubble");
+        References(Find<KitchenRoundView>(), "round", "roundTimer", "timerText", "servedCountText", "endPanel", "resultTitle");
+        References(Find<KitchenOrderFeedback>(), "order", "round", "feedbackText");
+        Assert.That(GameObject.Find("KitchenSystems").GetComponents<MonoBehaviour>(), Is.Empty);
+        var foodButtons = Object.FindObjectsByType<KitchenFoodButton>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        Assert.That(foodButtons.Length, Is.EqualTo(6));
+        Assert.That(foodButtons.All(button => GameTestTools.Get<KitchenOrder>(button, "order") == order), Is.True);
+        var returner = Find<MinigameReturnController>();
+        Assert.That(GameTestTools.Get<MinigameId>(returner, "game"), Is.EqualTo(MinigameId.Kitchen));
+        var completed = GameTestTools.Get<UnityEvent>(Find<KitchenTutorial>(), "onTutorialCompleted");
+        Assert.That(completed.GetPersistentTarget(0), Is.EqualTo(returner));
+    }
+
+    [Test]
+    public void Base_BothStationsUseTheSameMenuAndSeparateDoorTriggers()
+    {
+        EditorSceneManager.OpenScene("Assets/Scenes/MainScene.unity");
+        var menu = Find<MinigameMenuController>();
+        var stations = Object.FindObjectsByType<MinigameStation>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        Assert.That(stations.Length, Is.EqualTo(2));
+        Assert.That(stations.Select(station => station.Game).Distinct().Count(), Is.EqualTo(2));
+        Assert.That(stations.All(station => GameTestTools.Get<MinigameMenuController>(station, "menu") == menu), Is.True);
+        foreach (var station in stations)
+        {
+            Assert.That(station.GetComponent<Collider2D>().isTrigger, Is.True);
+            References(station.GetComponent<StationInteraction>(), "interactionPrompt");
+        }
+        Assert.That(Object.FindObjectsByType<MinigameMenuController>(FindObjectsInactive.Include, FindObjectsSortMode.None).Length, Is.EqualTo(1));
     }
 
     [Test]
@@ -61,10 +102,10 @@ public class SceneConfigurationTests : IsolatedGameTests
     {
         EditorSceneManager.OpenScene("Assets/Scenes/MainScene.unity");
         References(Find<ArrivalController>(), "player", "bus", "arrivalStart", "busExitPoint",
-            "gateBlocker", "commanderDialogue", "rangeReturnPoint");
+            "gateBlocker", "commanderDialogue", "defaultReturnPoint");
         Assert.That(GameTestTools.Get<Transform[]>(Find<ArrivalController>(), "playerWaypoints").All(p => p != null), Is.True);
         References(Find<CommanderDialogue>(), "dialoguePanel", "dialogueText", "player");
-        References(Find<RangeMenuController>(), "player", "tutorialPanel", "difficultyPanel");
+        References(Find<MinigameMenuController>(), "player", "tutorialPanel", "difficultyPanel");
         var interaction = Find<StationInteraction>();
         References(interaction, "interactionPrompt");
         var callback = GameTestTools.Get<UnityEvent>(interaction, "onInteract");
@@ -86,7 +127,7 @@ public class SceneConfigurationTests : IsolatedGameTests
         References(tutorial, "spawner", "timer", "shooter", "scoreText", "timerText", "instructionPanel", "instructionText");
         var completed = GameTestTools.Get<UnityEvent>(tutorial, "onTutorialCompleted");
         Assert.That(completed.GetPersistentEventCount(), Is.GreaterThan(0));
-        Assert.That(completed.GetPersistentTarget(0), Is.InstanceOf<RangeReturnController>());
+        Assert.That(completed.GetPersistentTarget(0), Is.InstanceOf<MinigameReturnController>());
         Assert.That(completed.GetPersistentMethodName(0), Is.EqualTo("FinishTutorial"));
         References(Find<ShootingRangeStart>(), "startPanel", "timer", "spawner", "shooter", "scoreText", "timerText", "tutorial");
         Assert.That(GameTestTools.Get<bool>(Find<ShootingRangeStart>(), "startAutomatically"), Is.True);

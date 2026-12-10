@@ -28,8 +28,8 @@ public class ShootingRangeEnd : MonoBehaviour
     {
         // Stop shooting and display the result reported by the timer.
         shooter.enabled = false;
-        resultTitle.text = finalScore >= requiredScore ? "YOU WIN" : "GAME OVER";
-        finalScoreText.text = $"Final Score: {finalScore} / {requiredScore}";
+        resultTitle.text = finalScore >= requiredScore ? "השלב הושלם!" : "לא הגעת ליעד";
+        finalScoreText.text = $"{finalScore} / {requiredScore}";
         endPanel.SetActive(true);
     }
     // Reload the shooting range to reset the round.
