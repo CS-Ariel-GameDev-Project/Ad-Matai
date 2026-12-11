@@ -6,7 +6,7 @@ using UnityEngine;
 public class ShiftTimer : MonoBehaviour
 {
     private const float DefaultShiftDurationSeconds = 30f;
-    private const string TimerFormat = "Shift: 00:{0:00}";
+    private const string TimerFormat = "00:{0:00}";
 
     [SerializeField] private float shiftDurationSeconds = DefaultShiftDurationSeconds;
 
@@ -33,6 +33,13 @@ public class ShiftTimer : MonoBehaviour
     public void StopTimer()
     {
         isRunning = false;
+    }
+
+    public void SetShiftDuration(float seconds)
+    {
+        shiftDurationSeconds = seconds;
+        remainingTime = shiftDurationSeconds;
+        RefreshLabel();
     }
 
     private void Update()

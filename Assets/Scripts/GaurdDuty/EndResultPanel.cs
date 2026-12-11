@@ -6,69 +6,129 @@ using UnityEngine.UI;
 public class EndResultPanel : MonoBehaviour
 {
     private const string DefaultBaseSceneName = "MainScene";
-    private const string LoseTitle = "BUSTED!";
-    private const string LoseSubtitle = "The chair tipped over and woke up the commander!";
-    private const string WinTitle = "SHIFT COMPLETE!";
-    private const string WinSubtitle = "You survived Shin-Gimel without getting caught.";
+    private const string LoseTitle = "התעוררת ונתפסת!";
+    private const string LoseSubtitle = "הכיסא התהפך התעוררת והמפקד תפס אותך.";
+    private const string WinTitle = "המשמרת הושלמה!";
+    private const string WinSubtitle = "שרדת את השמירה בש״ג בלי להיתפס או להתעורר.";
 
     [Header("Dependencies")]
     [SerializeField] private ChairBalanceController chairController;
     [SerializeField] private ShiftTimer shiftTimer;
+    [SerializeField] private GuardDutyModeFlow modeFlow;
 
     [Header("Panel UI")]
     [SerializeField] private GameObject panelRoot;
     [SerializeField] private TMP_Text titleText;
     [SerializeField] private TMP_Text subtitleText;
     [SerializeField] private Button retryButton;
+    [SerializeField] private Button changeDifficultyButton;
     [SerializeField] private Button returnToBaseButton;
     [SerializeField] private string baseSceneName = DefaultBaseSceneName;
-    [SerializeField] private Color loseTitleColor = Color.red;
-    [SerializeField] private Color winTitleColor = Color.green;
+    [SerializeField] private Color loseTitleColor = new Color(0.95f, 0.32f, 0.28f, 1f);
+    [SerializeField] private Color winTitleColor = new Color(0.95f, 0.83f, 0.29f, 1f);
+
+    private bool isSuppressed;
 
     private void Awake()
     {
-        panelRoot.SetActive(false);
+        if (panelRoot != null)
+            panelRoot.SetActive(false);
     }
 
     private void OnEnable()
     {
-        chairController.OnChairTipped += HandleLose;
-        shiftTimer.OnShiftCompleted += HandleWin;
-        retryButton.onClick.AddListener(HandleRetry);
-        returnToBaseButton.onClick.AddListener(HandleReturnToBase);
+        if (chairController != null)
+            chairController.OnChairTipped += HandleLose;
+        if (shiftTimer != null)
+            shiftTimer.OnShiftCompleted += HandleWin;
+        if (retryButton != null)
+            retryButton.onClick.AddListener(HandleRetry);
+        if (changeDifficultyButton != null)
+            changeDifficultyButton.onClick.AddListener(HandleChangeDifficulty);
+        if (returnToBaseButton != null)
+            returnToBaseButton.onClick.AddListener(HandleReturnToBase);
     }
 
     private void OnDisable()
     {
-        chairController.OnChairTipped -= HandleLose;
-        shiftTimer.OnShiftCompleted -= HandleWin;
-        retryButton.onClick.RemoveListener(HandleRetry);
-        returnToBaseButton.onClick.RemoveListener(HandleReturnToBase);
+        if (chairController != null)
+            chairController.OnChairTipped -= HandleLose;
+        if (shiftTimer != null)
+            shiftTimer.OnShiftCompleted -= HandleWin;
+        if (retryButton != null)
+            retryButton.onClick.RemoveListener(HandleRetry);
+        if (changeDifficultyButton != null)
+            changeDifficultyButton.onClick.RemoveListener(HandleChangeDifficulty);
+        if (returnToBaseButton != null)
+            returnToBaseButton.onClick.RemoveListener(HandleReturnToBase);
+    }
+
+    public void SetSuppressed(bool suppressed)
+    {
+        isSuppressed = suppressed;
+        if (suppressed && panelRoot != null)
+            panelRoot.SetActive(false);
     }
 
     private void HandleLose()
     {
-        shiftTimer.StopTimer();
-        titleText.text = LoseTitle;
-        titleText.color = loseTitleColor;
-        subtitleText.text = LoseSubtitle;
-        panelRoot.SetActive(true);
+        if (isSuppressed) return;
+
+        if (shiftTimer != null)
+            shiftTimer.StopTimer();
+
+        if (titleText != null)
+        {
+            titleText.text = LoseTitle;
+            titleText.color = loseTitleColor;
+        }
+
+        if (subtitleText != null)
+            subtitleText.text = LoseSubtitle;
+
+        if (panelRoot != null)
+            panelRoot.SetActive(true);
     }
 
     private void HandleWin()
     {
-        chairController.StopBalancing();
-        titleText.text = WinTitle;
-        titleText.color = winTitleColor;
-        subtitleText.text = WinSubtitle;
-        panelRoot.SetActive(true);
+        if (isSuppressed) return;
+
+        if (chairController != null)
+            chairController.StopBalancing();
+
+        if (titleText != null)
+        {
+            titleText.text = WinTitle;
+            titleText.color = winTitleColor;
+        }
+
+        if (subtitleText != null)
+            subtitleText.text = WinSubtitle;
+
+        if (panelRoot != null)
+            panelRoot.SetActive(true);
     }
 
     private void HandleRetry()
     {
-        panelRoot.SetActive(false);
-        chairController.BeginBalancing();
-        shiftTimer.StartTimer();
+        if (panelRoot != null)
+            panelRoot.SetActive(false);
+
+        if (chairController != null)
+            chairController.BeginBalancing();
+
+        if (shiftTimer != null)
+            shiftTimer.StartTimer();
+    }
+
+    private void HandleChangeDifficulty()
+    {
+        if (panelRoot != null)
+            panelRoot.SetActive(false);
+
+        if (modeFlow != null)
+            modeFlow.OpenDifficultyMenu();
     }
 
     private void HandleReturnToBase()
