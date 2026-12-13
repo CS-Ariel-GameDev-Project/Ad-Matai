@@ -1,0 +1,12 @@
+AD-MATAI PLAYER ART
+12 transparent PNG frames and the original 3-column x 4-row sheet.
+Rows from top: down, up, left, right.
+Columns from left: idle, step-a, step-b.
+Suggested walking cycle: idle > step-a > idle > step-b.
+Use the individual PNGs as Single sprites, or slice the sheet by 3x4 cell count.
+Keep matching pivots and Pixels Per Unit across all frames.
+Generated using the built-in AI image tool.
+Art brief: match the bus recruit's light brown hair and clean-shaven face,
+and the commander's illustrated chibi rendering and proportions.
+Source references: bus-intro-keyframe.png and BaseAssetPack/commander-sheet.png.
+The sprites have not yet been connected to or tested with the Unity Animator.

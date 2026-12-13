@@ -25,7 +25,9 @@ public class CommanderChecklistTests : RuntimeGameTests
         Assert.That(point.GetComponent<CircleCollider2D>().isTrigger, Is.True);
         Assert.That(rows.Length, Is.EqualTo(4));
         Assert.That(rows[0].isConnected && rows[1].isConnected, Is.True);
-        Assert.That(rows[2].isConnected || rows[3].isConnected, Is.False);
+        Assert.That(rows[2].isConnected, Is.True);
+        Assert.That(rows[2].game, Is.EqualTo(MinigameId.GuardDuty));
+        Assert.That(rows[3].isConnected, Is.False);
 
         interaction.Interact();
         Assert.That(panel.activeSelf, Is.False, "A distant player cannot talk to the commander.");
@@ -34,9 +36,9 @@ public class CommanderChecklistTests : RuntimeGameTests
         yield return new WaitForFixedUpdate();
 
         // Check every combination, reopening the actual board after changing progress.
-        for (int combination = 0; combination < 4; combination++)
+        for (int combination = 0; combination < 8; combination++)
         {
-            for (int i = 0; i < 2; i++)
+            for (int i = 0; i < 3; i++)
             {
                 if ((combination & (1 << i)) != 0) GameProgress.CompleteTutorial(rows[i].game);
                 else GameProgress.ResetTutorial(rows[i].game);

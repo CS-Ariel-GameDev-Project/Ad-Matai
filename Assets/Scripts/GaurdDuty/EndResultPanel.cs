@@ -1,11 +1,10 @@
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
+// Shows the guard result and retries the currently selected shift.
 public class EndResultPanel : MonoBehaviour
 {
-    private const string DefaultBaseSceneName = "MainScene";
     private const string LoseTitle = "התעוררת ונתפסת!";
     private const string LoseSubtitle = "הכיסא התהפך התעוררת והמפקד תפס אותך.";
     private const string WinTitle = "המשמרת הושלמה!";
@@ -14,16 +13,12 @@ public class EndResultPanel : MonoBehaviour
     [Header("Dependencies")]
     [SerializeField] private ChairBalanceController chairController;
     [SerializeField] private ShiftTimer shiftTimer;
-    [SerializeField] private GuardDutyModeFlow modeFlow;
 
     [Header("Panel UI")]
     [SerializeField] private GameObject panelRoot;
     [SerializeField] private TMP_Text titleText;
     [SerializeField] private TMP_Text subtitleText;
     [SerializeField] private Button retryButton;
-    [SerializeField] private Button changeDifficultyButton;
-    [SerializeField] private Button returnToBaseButton;
-    [SerializeField] private string baseSceneName = DefaultBaseSceneName;
     [SerializeField] private Color loseTitleColor = new Color(0.95f, 0.32f, 0.28f, 1f);
     [SerializeField] private Color winTitleColor = new Color(0.95f, 0.83f, 0.29f, 1f);
 
@@ -43,10 +38,6 @@ public class EndResultPanel : MonoBehaviour
             shiftTimer.OnShiftCompleted += HandleWin;
         if (retryButton != null)
             retryButton.onClick.AddListener(HandleRetry);
-        if (changeDifficultyButton != null)
-            changeDifficultyButton.onClick.AddListener(HandleChangeDifficulty);
-        if (returnToBaseButton != null)
-            returnToBaseButton.onClick.AddListener(HandleReturnToBase);
     }
 
     private void OnDisable()
@@ -57,10 +48,6 @@ public class EndResultPanel : MonoBehaviour
             shiftTimer.OnShiftCompleted -= HandleWin;
         if (retryButton != null)
             retryButton.onClick.RemoveListener(HandleRetry);
-        if (changeDifficultyButton != null)
-            changeDifficultyButton.onClick.RemoveListener(HandleChangeDifficulty);
-        if (returnToBaseButton != null)
-            returnToBaseButton.onClick.RemoveListener(HandleReturnToBase);
     }
 
     public void SetSuppressed(bool suppressed)
@@ -122,17 +109,4 @@ public class EndResultPanel : MonoBehaviour
             shiftTimer.StartTimer();
     }
 
-    private void HandleChangeDifficulty()
-    {
-        if (panelRoot != null)
-            panelRoot.SetActive(false);
-
-        if (modeFlow != null)
-            modeFlow.OpenDifficultyMenu();
-    }
-
-    private void HandleReturnToBase()
-    {
-        SceneManager.LoadScene(baseSceneName);
-    }
 }

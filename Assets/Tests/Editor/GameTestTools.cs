@@ -18,6 +18,7 @@ internal static class GameTestTools
     private const string ScopeKey = "AdMatai.Tests.SceneScope";
     private const string ProgressKey = "RangeTutorialCompleted";
     private const string KitchenProgressKey = "KitchenTutorialCompleted";
+    private const string GuardProgressKey = "GuardDuty_HasCompletedTutorial";
 
     [Serializable] private class SavedScene { public string path; public bool loaded; public bool active; }
     [Serializable] private class SavedSetup
@@ -27,6 +28,8 @@ internal static class GameTestTools
         public int progress;
         public bool hadKitchenProgress;
         public int kitchenProgress;
+        public bool hadGuardProgress;
+        public int guardProgress;
         public MinigameMode mode;
         public MinigameId selectedGame;
         public bool hadSelection;
@@ -70,6 +73,8 @@ internal static class GameTestTools
             progress = PlayerPrefs.GetInt(ProgressKey, 0),
             hadKitchenProgress = PlayerPrefs.HasKey(KitchenProgressKey),
             kitchenProgress = PlayerPrefs.GetInt(KitchenProgressKey, 0),
+            hadGuardProgress = PlayerPrefs.HasKey(GuardProgressKey),
+            guardProgress = PlayerPrefs.GetInt(GuardProgressKey, 0),
             mode = MinigameSession.Mode,
             selectedGame = MinigameSession.SelectedGame,
             hadSelection = MinigameSession.HasSelection,
@@ -90,6 +95,8 @@ internal static class GameTestTools
         else PlayerPrefs.DeleteKey(ProgressKey);
         if (setup.hadKitchenProgress) PlayerPrefs.SetInt(KitchenProgressKey, setup.kitchenProgress);
         else PlayerPrefs.DeleteKey(KitchenProgressKey);
+        if (setup.hadGuardProgress) PlayerPrefs.SetInt(GuardProgressKey, setup.guardProgress);
+        else PlayerPrefs.DeleteKey(GuardProgressKey);
         PlayerPrefs.Save();
         MinigameSession.Mode = setup.mode;
         typeof(MinigameSession).GetField("<SelectedGame>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)

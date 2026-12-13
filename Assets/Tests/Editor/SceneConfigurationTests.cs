@@ -30,7 +30,8 @@ public class SceneConfigurationTests : IsolatedGameTests
         var scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
         Assert.That(scenes, Is.EqualTo(new[] {
             "Assets/Scenes/Opening.unity", "Assets/Scenes/MainScene.unity",
-            "Assets/Scenes/ShootingRangeMG.unity", "Assets/Scenes/KitchenMG.unity" }));
+            "Assets/Scenes/ShootingRangeMG.unity", "Assets/Scenes/KitchenMG.unity",
+            "Assets/Scenes/GuardDutyMG.unity" }));
         foreach (string path in scenes) Assert.That(File.Exists(path), Is.True, path);
     }
 
@@ -58,13 +59,13 @@ public class SceneConfigurationTests : IsolatedGameTests
     }
 
     [Test]
-    public void Base_BothStationsUseTheSameMenuAndSeparateDoorTriggers()
+    public void Base_AllStationsUseTheSameMenuAndSeparateDoorTriggers()
     {
         EditorSceneManager.OpenScene("Assets/Scenes/MainScene.unity");
         var menu = Find<MinigameMenuController>();
         var stations = Object.FindObjectsByType<MinigameStation>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        Assert.That(stations.Length, Is.EqualTo(2));
-        Assert.That(stations.Select(station => station.Game).Distinct().Count(), Is.EqualTo(2));
+        Assert.That(stations.Length, Is.EqualTo(3));
+        Assert.That(stations.Select(station => station.Game).Distinct().Count(), Is.EqualTo(3));
         Assert.That(stations.All(station => GameTestTools.Get<MinigameMenuController>(station, "menu") == menu), Is.True);
         foreach (var station in stations)
         {

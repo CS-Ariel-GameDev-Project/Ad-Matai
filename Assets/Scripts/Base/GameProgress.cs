@@ -5,7 +5,13 @@ public static class GameProgress
 {
     private static string TutorialKey(MinigameId game)
     {
-        return game == MinigameId.Kitchen ? "KitchenTutorialCompleted" : "RangeTutorialCompleted";
+        switch (game)
+        {
+            case MinigameId.Kitchen: return "KitchenTutorialCompleted";
+            // Keep the original guard tutorial key so existing progress is preserved.
+            case MinigameId.GuardDuty: return "GuardDuty_HasCompletedTutorial";
+            default: return "RangeTutorialCompleted";
+        }
     }
 
     // New players must complete the tutorial first.

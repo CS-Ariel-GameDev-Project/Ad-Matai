@@ -2,15 +2,11 @@ using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
-using UnityEngine.UI;
+using UnityEngine.Events;
 
+// Starts the mode selected at the base and runs the guard's existing guided lessons.
 public class GuardDutyModeFlow : MonoBehaviour
 {
-    private const string TutorialSeenPrefKey = "GuardDuty_HasCompletedTutorial";
-    private const string DefaultBaseSceneName = "MainScene";
-    private const int NotSeenValue = 0;
-    private const int SeenValue = 1;
 
     // Positive normalizedTilt = leaning left; Negative normalizedTilt = leaning right
     private const float LeftTiltGoal = 0.35f;
@@ -41,19 +37,11 @@ public class GuardDutyModeFlow : MonoBehaviour
     [SerializeField] private ShiftTimer shiftTimer;
     [SerializeField] private EndResultPanel endResultPanel;
 
-    [Header("Difficulty Menu Panel (Matches Shooting Range)")]
-    [SerializeField] private GameObject difficultyPanel;
-    [SerializeField] private Button tutorialModeButton;
-    [SerializeField] private Button easyModeButton;
-    [SerializeField] private Button mediumModeButton;
-    [SerializeField] private Button hardModeButton;
-    [SerializeField] private Button returnToBaseFromMenuButton;
-    [SerializeField] private string baseSceneName = DefaultBaseSceneName;
-
     [Header("Interactive Tutorial Banner")]
     [SerializeField] private GameObject tutorialBanner;
     [SerializeField] private TMP_Text tutorialBannerText;
     [SerializeField] private GameObject endPanelRoot;
+    [SerializeField] private UnityEvent onTutorialCompleted = new UnityEvent();
 
     [Header("Difficulty Presets")]
     [SerializeField]
@@ -113,16 +101,6 @@ public class GuardDutyModeFlow : MonoBehaviour
             chairController.OnChairTipped += HandleChairTippedDuringTutorial;
         }
 
-        if (tutorialModeButton != null)
-            tutorialModeButton.onClick.AddListener(StartInteractiveTutorial);
-        if (easyModeButton != null)
-            easyModeButton.onClick.AddListener(StartEasyShift);
-        if (mediumModeButton != null)
-            mediumModeButton.onClick.AddListener(StartMediumShift);
-        if (hardModeButton != null)
-            hardModeButton.onClick.AddListener(StartHardShift);
-        if (returnToBaseFromMenuButton != null)
-            returnToBaseFromMenuButton.onClick.AddListener(ReturnToBase);
     }
 
     private void OnDisable()
@@ -133,44 +111,31 @@ public class GuardDutyModeFlow : MonoBehaviour
             chairController.OnChairTipped -= HandleChairTippedDuringTutorial;
         }
 
-        if (tutorialModeButton != null)
-            tutorialModeButton.onClick.RemoveListener(StartInteractiveTutorial);
-        if (easyModeButton != null)
-            easyModeButton.onClick.RemoveListener(StartEasyShift);
-        if (mediumModeButton != null)
-            mediumModeButton.onClick.RemoveListener(StartMediumShift);
-        if (hardModeButton != null)
-            hardModeButton.onClick.RemoveListener(StartHardShift);
-        if (returnToBaseFromMenuButton != null)
-            returnToBaseFromMenuButton.onClick.RemoveListener(ReturnToBase);
     }
 
     private void Start()
     {
         if (tutorialBanner != null) tutorialBanner.SetActive(false);
 
-        bool isFirstTime = PlayerPrefs.GetInt(TutorialSeenPrefKey, NotSeenValue) == NotSeenValue;
-        if (isFirstTime)
-            StartInteractiveTutorial();
-        else
-            OpenDifficultyMenu();
-    }
+        // Direct scene entry defaults to the tutorial. Normal rounds require saved training.
+        MinigameMode mode = MinigameSession.HasSelection && MinigameSession.SelectedGame == MinigameId.GuardDuty
+            ? MinigameSession.Mode : MinigameMode.Tutorial;
+        if (!GameProgress.HasCompletedTutorial(MinigameId.GuardDuty))
+            mode = MinigameMode.Tutorial;
 
-    public void OpenDifficultyMenu()
-    {
-        StopTutorialRoutine();
-        if (chairController != null) chairController.StopBalancing();
-        if (shiftTimer != null) shiftTimer.StopTimer();
-        if (endPanelRoot != null) endPanelRoot.SetActive(false);
-        if (tutorialBanner != null) tutorialBanner.SetActive(false);
-        if (difficultyPanel != null) difficultyPanel.SetActive(true);
+        switch (mode)
+        {
+            case MinigameMode.Easy: StartEasyShift(); break;
+            case MinigameMode.Medium: StartMediumShift(); break;
+            case MinigameMode.Hard: StartHardShift(); break;
+            default: StartInteractiveTutorial(); break;
+        }
     }
 
     public void StartInteractiveTutorial()
     {
         StopTutorialRoutine();
         if (endPanelRoot != null) endPanelRoot.SetActive(false);
-        if (difficultyPanel != null) difficultyPanel.SetActive(false);
         tutorialRoutine = StartCoroutine(RunInteractiveTutorialRoutine());
     }
 
@@ -223,12 +188,10 @@ public class GuardDutyModeFlow : MonoBehaviour
         if (endResultPanel != null) endResultPanel.SetSuppressed(false);
         chairController.StopBalancing();
         if (shiftTimer != null) shiftTimer.StopTimer();
-        MarkTutorialSeen();
-
         SetBannerText(TutorialCompletePrompt);
-        yield return new WaitForSeconds(StepFeedbackDelaySeconds);
-
-        OpenDifficultyMenu();
+        // The shared return component saves completion and allows time to read this banner.
+        tutorialRoutine = null;
+        onTutorialCompleted.Invoke();
     }
 
     private void HandleChairTippedDuringTutorial()
@@ -254,9 +217,6 @@ public class GuardDutyModeFlow : MonoBehaviour
     private void ApplyPresetAndStart(DifficultyPreset preset)
     {
         StopTutorialRoutine();
-        MarkTutorialSeen();
-
-        if (difficultyPanel != null) difficultyPanel.SetActive(false);
         if (tutorialBanner != null) tutorialBanner.SetActive(false);
 
         chairController.ApplyDifficultyPhysics(
@@ -281,11 +241,6 @@ public class GuardDutyModeFlow : MonoBehaviour
         shiftTimer.StartTimer();
     }
 
-    private void ReturnToBase()
-    {
-        SceneManager.LoadScene(baseSceneName);
-    }
-
     private void SetBannerText(string message)
     {
         if (tutorialBannerText != null)
@@ -303,9 +258,4 @@ public class GuardDutyModeFlow : MonoBehaviour
         }
     }
 
-    private void MarkTutorialSeen()
-    {
-        PlayerPrefs.SetInt(TutorialSeenPrefKey, SeenValue);
-        PlayerPrefs.Save();
-    }
 }

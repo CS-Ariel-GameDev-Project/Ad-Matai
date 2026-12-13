@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public enum MinigameId { ShootingRange, Kitchen }
+public enum MinigameId { ShootingRange, Kitchen, GuardDuty }
 
 // Shared mode selection used by minigame station menus.
 public enum MinigameMode
