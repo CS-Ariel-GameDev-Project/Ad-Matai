@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public enum MinigameId { ShootingRange, Kitchen, GuardDuty }
+public enum MinigameId { ShootingRange, Kitchen, GuardDuty, Marching }
 
 // Shared mode selection used by minigame station menus.
 public enum MinigameMode
@@ -56,4 +56,6 @@ public static class MinigameSession
         HasBaseReturnPosition = false;
         ReturningToBase = false;
     }
+
+    public static void ResetForNewGame() => ResetSession();
 }

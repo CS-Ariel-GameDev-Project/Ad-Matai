@@ -11,6 +11,7 @@ public class OpeningController : MonoBehaviour
     [SerializeField] private VideoPlayer videoPlayer;
     [SerializeField] private GameObject videoDisplay;
     [SerializeField] private Button playButton;
+    [SerializeField] private Button newGameButton;
     [SerializeField] private ScreenFade screenFade;
 
     [Header("Next Scene")]
@@ -18,6 +19,7 @@ public class OpeningController : MonoBehaviour
 
     private bool hasStarted;
     private bool isTransitioning;
+    public bool HasStarted => hasStarted;
 
     private void Awake()
     {
@@ -61,6 +63,7 @@ public class OpeningController : MonoBehaviour
 
         hasStarted = true;
         playButton.interactable = false;
+        if (newGameButton != null) newGameButton.interactable = false;
 
         // Load the video before displaying it.
         videoPlayer.Prepare();
@@ -101,6 +104,7 @@ public class OpeningController : MonoBehaviour
         videoDisplay.SetActive(false);
         hasStarted = false;
         playButton.interactable = true;
+        if (newGameButton != null) newGameButton.interactable = true;
 
         Debug.LogError($"Intro video failed: {message}", this);
     }

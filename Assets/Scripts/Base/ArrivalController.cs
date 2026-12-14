@@ -15,6 +15,8 @@ public class ArrivalController : MonoBehaviour
     [SerializeField] private Transform[] playerWaypoints;
     [Header("Gate")]
     [SerializeField] private GameObject gateBlocker;
+    [SerializeField] private BaseGateAppearance gateAppearance;
+    [SerializeField, Min(0)] private int closeGateAfterWaypoint = 1;
     [Header("Dialogue")]
     [SerializeField] private CommanderDialogue commanderDialogue;
 
@@ -38,16 +40,19 @@ public class ArrivalController : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetSession()
     {
-        arrivalCompleted = false;
+        ResetForNewGame();
     }
+
+    public static void ResetForNewGame() => arrivalCompleted = false;
 
     private IEnumerator Start()
     {
+        bool returningFromHome = WeeklyGameSequence.ConsumeHomeReturn();
         // A return from training places the soldier near the visited station,
         // without replaying the bus or the commander's introduction.
-        if (MinigameSession.ReturningToBase)
+        if (MinigameSession.ReturningToBase && !returningFromHome)
         {
-            gateBlocker.SetActive(true);
+            SetGateClosed(true);
             bus.gameObject.SetActive(false);
 
             playerBody = player.GetComponent<Rigidbody2D>();
@@ -65,20 +70,26 @@ public class ArrivalController : MonoBehaviour
             arrivalCompleted = true;
             MinigameSession.ReturningToBase = false;
             player.enabled = true;
+            if (WeeklyGameSequence.ConsumeFailedReturn())
+                commanderDialogue.BeginDialogue(new[] {
+                    "הפעם לא הצלחת, חייל.",
+                    "אפשר להתאמן בתחנות או לחזור אליי לניסיון נוסף." });
             yield break;
         }
 
         // Returning from a minigame should not replay the arrival.
         // Keep the exit blocked when returning from a minigame.
-        if (arrivalCompleted)
+        if (arrivalCompleted && !returningFromHome)
         {
-            gateBlocker.SetActive(true);
+            SetGateClosed(true);
             bus.gameObject.SetActive(false);
             yield break;
         }
 
         // Allow the soldier to enter during the arrival sequence.
-        gateBlocker.SetActive(false);
+        SetGateClosed(false);
+        bus.gameObject.SetActive(true);
+        MinigameSession.ReturningToBase = false;
 
         playerBody = player.GetComponent<Rigidbody2D>();
         playerAnimator = player.GetComponent<Animator>();
@@ -114,21 +125,38 @@ public class ArrivalController : MonoBehaviour
         yield return new WaitForSeconds(walkingDelay);
 
         // Follow the route in the same order as the Inspector list.
-        foreach (Transform waypoint in playerWaypoints)
+        for (int i = 0; i < playerWaypoints.Length; i++)
         {
-            yield return WalkTo(waypoint.position);
+            yield return WalkTo(playerWaypoints[i].position);
+            if (i >= closeGateAfterWaypoint) SetGateClosed(true);
         }
 
         playerBody.linearVelocity = Vector2.zero;
         playerAnimator.SetBool("IsMoving", false);
 
         // Block the exit after the soldier has entered the base.
-        gateBlocker.SetActive(true);
+        SetGateClosed(true);
         arrivalCompleted = true;
 
         // Begin the conversation while player movement remains disabled.
         // CommanderDialogue restores control after the final line.
-        commanderDialogue.BeginDialogue();
+        if (returningFromHome)
+            commanderDialogue.BeginDialogue(new[] { "מקווה שנהנית בסופ״ש.", "עוד שבוע מוצלח לפנינו." });
+        else if (PlayerProgressStore.NeedsIntroduction)
+        {
+            PlayerProgressStore.MarkIntroductionSeen();
+            commanderDialogue.BeginDialogue();
+        }
+        else if (!GameProgress.HasCompletedAllTutorials)
+            commanderDialogue.BeginDialogue(new[] { "נשארו לך עוד הדרכות להשלים.", "תעבור בתחנות, ואז תחזור אליי." });
+        else
+            commanderDialogue.BeginDialogue(new[] { "טוב שחזרת לבסיס, חייל.", "כשתהיה מוכן למשימות השבוע, תיגש אליי." });
+    }
+
+    private void SetGateClosed(bool closed)
+    {
+        gateBlocker.SetActive(closed);
+        if (gateAppearance != null) gateAppearance.SetClosed(closed);
     }
 
     private IEnumerator WalkTo(Vector2 destination)

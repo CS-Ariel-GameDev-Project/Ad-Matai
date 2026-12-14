@@ -10,6 +10,21 @@ using UnityEngine.SceneManagement;
 // Integration checks against the actual saved scenes, not copies of their values.
 public class SceneConfigurationTests : IsolatedGameTests
 {
+    [Test]
+    public void Marching_HasUsableUiInputForTutorialAndResults()
+    {
+        EditorSceneManager.OpenScene("Assets/Scenes/MarchingMG.unity");
+        var systems = Object.FindObjectsByType<UnityEngine.EventSystems.EventSystem>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        Assert.That(systems.Length, Is.EqualTo(1));
+        var input = systems[0].GetComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
+        Assert.That(input, Is.Not.Null);
+        Assert.That(input.actionsAsset, Is.Not.Null);
+        Assert.That(input.point, Is.Not.Null);
+        Assert.That(input.leftClick, Is.Not.Null);
+        var canvas = GameObject.Find("MarchingCanvas");
+        Assert.That(canvas.GetComponent<UnityEngine.UI.GraphicRaycaster>(), Is.Not.Null);
+    }
+
     private static T Find<T>() where T : Object
     {
         var component = Object.FindFirstObjectByType<T>(FindObjectsInactive.Include);
@@ -31,7 +46,7 @@ public class SceneConfigurationTests : IsolatedGameTests
         Assert.That(scenes, Is.EqualTo(new[] {
             "Assets/Scenes/Opening.unity", "Assets/Scenes/MainScene.unity",
             "Assets/Scenes/ShootingRangeMG.unity", "Assets/Scenes/KitchenMG.unity",
-            "Assets/Scenes/GuardDutyMG.unity" }));
+            "Assets/Scenes/GuardDutyMG.unity", "Assets/Scenes/MarchingMG.unity" }));
         foreach (string path in scenes) Assert.That(File.Exists(path), Is.True, path);
     }
 
@@ -64,8 +79,8 @@ public class SceneConfigurationTests : IsolatedGameTests
         EditorSceneManager.OpenScene("Assets/Scenes/MainScene.unity");
         var menu = Find<MinigameMenuController>();
         var stations = Object.FindObjectsByType<MinigameStation>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        Assert.That(stations.Length, Is.EqualTo(3));
-        Assert.That(stations.Select(station => station.Game).Distinct().Count(), Is.EqualTo(3));
+        Assert.That(stations.Length, Is.EqualTo(4));
+        Assert.That(stations.Select(station => station.Game).Distinct().Count(), Is.EqualTo(4));
         Assert.That(stations.All(station => GameTestTools.Get<MinigameMenuController>(station, "menu") == menu), Is.True);
         foreach (var station in stations)
         {

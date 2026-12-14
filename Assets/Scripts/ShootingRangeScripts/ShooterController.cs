@@ -1,8 +1,9 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System;
 
-// Plays the muzzle flash for mouse clicks and touchscreen presses.
+// Shows the muzzle flash and reports firing actions for mouse clicks and touchscreen presses.
 [RequireComponent(typeof(SpriteRenderer))]
 public class ShooterController : MonoBehaviour
 {
@@ -18,6 +19,7 @@ public class ShooterController : MonoBehaviour
 
     private SpriteRenderer spriteRenderer;
     private Coroutine flashCoroutine;
+    public event Action ShotFired;
 
     private void Awake()
     {
@@ -40,6 +42,8 @@ public class ShooterController : MonoBehaviour
     // Restart the flash on rapid presses so an earlier routine cannot cut it short.
     public void TriggerMuzzleFlash()
     {
+        // Sound observes the firing action independently of the visual flash.
+        ShotFired?.Invoke();
         if (firingSprite == null || spriteRenderer == null) return;
 
         if (flashCoroutine != null)

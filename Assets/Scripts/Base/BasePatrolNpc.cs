@@ -26,12 +26,16 @@ public class BasePatrolNpc : MonoBehaviour
     [SerializeField] private Sprite[] sheetSprites = new Sprite[TotalExpectedSprites];
 
     [Header("Patrol Route")]
+    // Disable patrol for a stationary NPC while keeping its route and conversation.
+    [SerializeField] private bool patrolEnabled = true;
     [SerializeField] private Transform[] waypoints;
     [SerializeField] private float moveSpeed = DefaultMoveSpeed;
     [SerializeField] private float pauseAtWaypointSeconds = DefaultPauseDuration;
     [SerializeField] private bool loopPatrol = true;
 
     [Header("Animation & Sorting")]
+    // Optional pose used while patrol is disabled, such as sitting on a bench.
+    [SerializeField] private Sprite stationarySprite;
     [SerializeField] private float stepFrameSeconds = DefaultStepInterval;
     [SerializeField] private bool sortByYPosition = false;
     [SerializeField] private int sortingOrderOffset = 1;
@@ -44,8 +48,8 @@ public class BasePatrolNpc : MonoBehaviour
     [SerializeField]
     private string[] dialogueLines =
     {
-        "מה קורה אחי? גם אותך טחנו בשמירות?",
-        "המפקד מחפש אותך ברחבת מסדרים, תזדרז!"
+        "מה קורה, אחי? גם אותך טחנו בשמירות?",
+        "המפקד מחפש אותך ברחבת המסדרים. תזדרז!"
     };
 
     private static readonly int[] WalkSequence = { 1, 0, 2, 0 };
@@ -89,7 +93,7 @@ public class BasePatrolNpc : MonoBehaviour
 
     private void UpdateMovement()
     {
-        if (waypoints == null || waypoints.Length == 0)
+        if (!patrolEnabled || waypoints == null || waypoints.Length == 0)
         {
             isWalking = false;
             return;
@@ -172,7 +176,16 @@ public class BasePatrolNpc : MonoBehaviour
 
     private void ApplySpriteFrame(int localFrameOffset)
     {
-        if (spriteRenderer == null || sheetSprites == null || sheetSprites.Length < TotalExpectedSprites)
+        if (spriteRenderer == null)
+            return;
+
+        if (!patrolEnabled && stationarySprite != null)
+        {
+            spriteRenderer.sprite = stationarySprite;
+            return;
+        }
+
+        if (sheetSprites == null || sheetSprites.Length < TotalExpectedSprites)
             return;
 
         int index = ((int)currentFacing * FramesPerDirection) + localFrameOffset;

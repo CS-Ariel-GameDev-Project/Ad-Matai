@@ -64,6 +64,8 @@ public class EndResultPanel : MonoBehaviour
         if (shiftTimer != null)
             shiftTimer.StopTimer();
 
+        if (WeeklyGameSequence.TryCompleteRound(MinigameId.GuardDuty, false)) return;
+
         if (titleText != null)
         {
             titleText.text = LoseTitle;
@@ -83,6 +85,8 @@ public class EndResultPanel : MonoBehaviour
 
         if (chairController != null)
             chairController.StopBalancing();
+
+        if (WeeklyGameSequence.TryCompleteRound(MinigameId.GuardDuty, true)) return;
 
         if (titleText != null)
         {

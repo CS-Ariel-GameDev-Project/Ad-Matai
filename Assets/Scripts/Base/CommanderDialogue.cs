@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using System;
 
 // Displays the commander's introduction one line at a time.
 public class CommanderDialogue : MonoBehaviour
@@ -21,6 +22,8 @@ public class CommanderDialogue : MonoBehaviour
 
     private int currentLine;
     private bool isOpen;
+    private string[] activeLines;
+    private Action onCompleted;
 
     private void Awake()
     {
@@ -31,13 +34,21 @@ public class CommanderDialogue : MonoBehaviour
     // Called by ArrivalController after the soldier enters the base.
     public void BeginDialogue()
     {
-        if (isOpen || lines.Length == 0)
+        BeginDialogue(lines);
+    }
+
+    // Other base conversations can reuse the same panel and click-to-continue behaviour.
+    public void BeginDialogue(string[] messages, Action completed = null)
+    {
+        if (isOpen || messages == null || messages.Length == 0)
             return;
 
         // Disable movement while the conversation is open.
         player.enabled = false;
 
         currentLine = 0;
+        activeLines = messages;
+        onCompleted = completed;
         isOpen = true;
         dialoguePanel.SetActive(true);
 
@@ -52,7 +63,7 @@ public class CommanderDialogue : MonoBehaviour
 
         currentLine++;
 
-        if (currentLine >= lines.Length)
+        if (currentLine >= activeLines.Length)
         {
             EndDialogue();
             return;
@@ -65,7 +76,7 @@ public class CommanderDialogue : MonoBehaviour
     {
         // Keep Hebrew text in its logical order in the Inspector.
         dialogueText.isRightToLeftText = true;
-        dialogueText.text = lines[currentLine];
+        dialogueText.text = activeLines[currentLine];
     }
 
     private void EndDialogue()
@@ -73,7 +84,10 @@ public class CommanderDialogue : MonoBehaviour
         isOpen = false;
         dialoguePanel.SetActive(false);
 
-        // The player can now walk to the shooting range.
+        // Return control before any follow-up action starts.
         player.enabled = true;
+        var completion = onCompleted;
+        onCompleted = null;
+        completion?.Invoke();
     }
 }

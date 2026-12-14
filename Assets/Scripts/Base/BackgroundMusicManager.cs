@@ -11,7 +11,7 @@ public class BackgroundMusicManager : MonoBehaviour
     [SerializeField]
     private string[] excludedScenes =
     {
-        "ShootingRangeMG"
+        "ShootingRangeMG", "KitchenMG", "GuardDutyMG", "MarchingMG"
     };
 
     private AudioSource musicSource;

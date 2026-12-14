@@ -19,8 +19,10 @@ internal static class GameTestTools
     private const string ProgressKey = "RangeTutorialCompleted";
     private const string KitchenProgressKey = "KitchenTutorialCompleted";
     private const string GuardProgressKey = "GuardDuty_HasCompletedTutorial";
+    private const string MarchingProgressKey = "MarchingTutorialCompleted";
 
     [Serializable] private class SavedScene { public string path; public bool loaded; public bool active; }
+    [Serializable] private class SavedPreference { public string key; public bool existed; public int value; }
     [Serializable] private class SavedSetup
     {
         public SavedScene[] scenes;
@@ -30,12 +32,15 @@ internal static class GameTestTools
         public int kitchenProgress;
         public bool hadGuardProgress;
         public int guardProgress;
+        public bool hadMarchingProgress;
+        public int marchingProgress;
         public MinigameMode mode;
         public MinigameId selectedGame;
         public bool hadSelection;
         public Vector2 returnPosition;
         public bool hadPosition;
         public bool returning;
+        public SavedPreference[] weeklyProgress;
     }
 
     public static void Set(object target, string name, object value)
@@ -75,14 +80,23 @@ internal static class GameTestTools
             kitchenProgress = PlayerPrefs.GetInt(KitchenProgressKey, 0),
             hadGuardProgress = PlayerPrefs.HasKey(GuardProgressKey),
             guardProgress = PlayerPrefs.GetInt(GuardProgressKey, 0),
+            hadMarchingProgress = PlayerPrefs.HasKey(MarchingProgressKey),
+            marchingProgress = PlayerPrefs.GetInt(MarchingProgressKey, 0),
             mode = MinigameSession.Mode,
             selectedGame = MinigameSession.SelectedGame,
             hadSelection = MinigameSession.HasSelection,
             returnPosition = MinigameSession.BaseReturnPosition,
             hadPosition = MinigameSession.HasBaseReturnPosition,
-            returning = MinigameSession.ReturningToBase
+            returning = MinigameSession.ReturningToBase,
+            weeklyProgress = new[] { PlayerProgressStore.RankKey, PlayerProgressStore.ExperienceKey,
+                PlayerProgressStore.CompletedWeeksKey, PlayerProgressStore.ReleasedKey, PlayerProgressStore.IntroductionSeenKey }
+                .Select(key => new SavedPreference { key = key, existed = PlayerPrefs.HasKey(key), value = PlayerPrefs.GetInt(key) }).ToArray()
         };
         SessionState.SetString(ScopeKey, JsonUtility.ToJson(setup));
+        // Each test starts without a pending promotion; real progress is restored afterwards.
+        foreach (var item in setup.weeklyProgress) PlayerPrefs.DeleteKey(item.key);
+        // Inspector-profile tests must not inherit a station selection from a previous play session.
+        MinigameSession.ResetForNewGame();
     }
 
     public static void RestoreEditorState()
@@ -97,6 +111,11 @@ internal static class GameTestTools
         else PlayerPrefs.DeleteKey(KitchenProgressKey);
         if (setup.hadGuardProgress) PlayerPrefs.SetInt(GuardProgressKey, setup.guardProgress);
         else PlayerPrefs.DeleteKey(GuardProgressKey);
+        if (setup.hadMarchingProgress) PlayerPrefs.SetInt(MarchingProgressKey, setup.marchingProgress);
+        else PlayerPrefs.DeleteKey(MarchingProgressKey);
+        if (setup.weeklyProgress != null)
+            foreach (var item in setup.weeklyProgress)
+                if (item.existed) PlayerPrefs.SetInt(item.key, item.value); else PlayerPrefs.DeleteKey(item.key);
         PlayerPrefs.Save();
         MinigameSession.Mode = setup.mode;
         typeof(MinigameSession).GetField("<SelectedGame>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic)

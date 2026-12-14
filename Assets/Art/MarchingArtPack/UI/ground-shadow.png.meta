@@ -1,0 +1,2899 @@
+fileFormatVersion: 2
+guid: c614b53bc82ccac47b13652fa9a00e99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8728231918820932540
+    second: ground-shadow_0
+  - first:
+      213: -6822018905781726984
+    second: ground-shadow_1
+  - first:
+      213: 4711226021198704125
+    second: ground-shadow_2
+  - first:
+      213: -672843777959668301
+    second: ground-shadow_3
+  - first:
+      213: 3710856983429219663
+    second: ground-shadow_4
+  - first:
+      213: 7330398969942564053
+    second: ground-shadow_5
+  - first:
+      213: -2002588032108088478
+    second: ground-shadow_6
+  - first:
+      213: 7357621379316433360
+    second: ground-shadow_7
+  - first:
+      213: -7750820848906442652
+    second: ground-shadow_8
+  - first:
+      213: 5717660636996439033
+    second: ground-shadow_9
+  - first:
+      213: -3629029692518609889
+    second: ground-shadow_10
+  - first:
+      213: -4602398055545514910
+    second: ground-shadow_11
+  - first:
+      213: 5799632801524280323
+    second: ground-shadow_12
+  - first:
+      213: -6802778383218252708
+    second: ground-shadow_13
+  - first:
+      213: 386383195030009081
+    second: ground-shadow_14
+  - first:
+      213: -7207075285306384462
+    second: ground-shadow_15
+  - first:
+      213: 3981576731853708588
+    second: ground-shadow_16
+  - first:
+      213: 3968575950112651306
+    second: ground-shadow_17
+  - first:
+      213: -1168682670764714247
+    second: ground-shadow_18
+  - first:
+      213: -4678459525025746416
+    second: ground-shadow_19
+  - first:
+      213: 5284352177743613414
+    second: ground-shadow_20
+  - first:
+      213: -2164551569097184524
+    second: ground-shadow_21
+  - first:
+      213: 784883554864844840
+    second: ground-shadow_22
+  - first:
+      213: 8596835935524223088
+    second: ground-shadow_23
+  - first:
+      213: 1053655531884635721
+    second: ground-shadow_24
+  - first:
+      213: 1024228371632575620
+    second: ground-shadow_25
+  - first:
+      213: 921835904407871325
+    second: ground-shadow_26
+  - first:
+      213: 7562260470625436770
+    second: ground-shadow_27
+  - first:
+      213: 7510399191631659102
+    second: ground-shadow_28
+  - first:
+      213: 3052439732809922381
+    second: ground-shadow_29
+  - first:
+      213: 4273693158008172066
+    second: ground-shadow_30
+  - first:
+      213: 7040045313656684602
+    second: ground-shadow_31
+  - first:
+      213: -3080516461368862670
+    second: ground-shadow_32
+  - first:
+      213: -2232810498005609213
+    second: ground-shadow_33
+  - first:
+      213: -8102005237819150754
+    second: ground-shadow_34
+  - first:
+      213: -476592457190532125
+    second: ground-shadow_35
+  - first:
+      213: 7214570492529119360
+    second: ground-shadow_36
+  - first:
+      213: -8500554675975126394
+    second: ground-shadow_37
+  - first:
+      213: -1879909687756131624
+    second: ground-shadow_38
+  - first:
+      213: 753937516160004713
+    second: ground-shadow_39
+  - first:
+      213: 4531509041926208355
+    second: ground-shadow_40
+  - first:
+      213: -1394495419604497564
+    second: ground-shadow_41
+  - first:
+      213: -446626131688261383
+    second: ground-shadow_42
+  - first:
+      213: 6433618272308064569
+    second: ground-shadow_43
+  - first:
+      213: 2476364749269583440
+    second: ground-shadow_44
+  - first:
+      213: 986565369526639530
+    second: ground-shadow_45
+  - first:
+      213: -6117404892408880888
+    second: ground-shadow_46
+  - first:
+      213: 8132167279083797746
+    second: ground-shadow_47
+  - first:
+      213: -4925022743496579789
+    second: ground-shadow_48
+  - first:
+      213: 6212223667980827034
+    second: ground-shadow_49
+  - first:
+      213: -1171432636513590949
+    second: ground-shadow_50
+  - first:
+      213: 3711382111358266932
+    second: ground-shadow_51
+  - first:
+      213: 6654863788153514820
+    second: ground-shadow_52
+  - first:
+      213: -6971009736916645955
+    second: ground-shadow_53
+  - first:
+      213: 7546818995494724673
+    second: ground-shadow_54
+  - first:
+      213: 8936455993961426295
+    second: ground-shadow_55
+  - first:
+      213: 5703396788372570099
+    second: ground-shadow_56
+  - first:
+      213: -8914345815587137261
+    second: ground-shadow_57
+  - first:
+      213: -4810116380345181947
+    second: ground-shadow_58
+  - first:
+      213: -8089366075145295333
+    second: ground-shadow_59
+  - first:
+      213: 5401363129243126497
+    second: ground-shadow_60
+  - first:
+      213: 4638119517591631879
+    second: ground-shadow_61
+  - first:
+      213: 6802258707439164115
+    second: ground-shadow_62
+  - first:
+      213: -7887985695545527361
+    second: ground-shadow_63
+  - first:
+      213: 2127741778040265947
+    second: ground-shadow_64
+  - first:
+      213: -5779044270995150055
+    second: ground-shadow_65
+  - first:
+      213: 1904170460284437390
+    second: ground-shadow_66
+  - first:
+      213: -2990149496274739030
+    second: ground-shadow_67
+  - first:
+      213: 5798878530558231808
+    second: ground-shadow_68
+  - first:
+      213: 8963161705845779414
+    second: ground-shadow_69
+  - first:
+      213: 1514573693273894763
+    second: ground-shadow_70
+  - first:
+      213: -5356538908046886847
+    second: ground-shadow_71
+  - first:
+      213: 8814675634689121281
+    second: ground-shadow_72
+  - first:
+      213: -3945755004556448055
+    second: ground-shadow_73
+  - first:
+      213: 8563207949326836419
+    second: ground-shadow_74
+  - first:
+      213: 237202787033175326
+    second: ground-shadow_75
+  - first:
+      213: 7656150433263252031
+    second: ground-shadow_76
+  - first:
+      213: 4173383429678734041
+    second: ground-shadow_77
+  - first:
+      213: -5020208911943063602
+    second: ground-shadow_78
+  - first:
+      213: -2224809059923305492
+    second: ground-shadow_79
+  - first:
+      213: -3774832556373144840
+    second: ground-shadow_80
+  - first:
+      213: -4025735573546038068
+    second: ground-shadow_81
+  - first:
+      213: -81902373360317821
+    second: ground-shadow_82
+  - first:
+      213: 4596552847039556379
+    second: ground-shadow_83
+  - first:
+      213: -1221511205372497756
+    second: ground-shadow_84
+  - first:
+      213: -8929939580714264805
+    second: ground-shadow_85
+  - first:
+      213: -1079472828235757223
+    second: ground-shadow_86
+  - first:
+      213: -6042645936834081826
+    second: ground-shadow_87
+  - first:
+      213: 7041375957066153050
+    second: ground-shadow_88
+  - first:
+      213: 5401971212176352644
+    second: ground-shadow_89
+  - first:
+      213: -481439420148679689
+    second: ground-shadow_90
+  - first:
+      213: -2506159581317443362
+    second: ground-shadow_91
+  - first:
+      213: -8802516601265345988
+    second: ground-shadow_92
+  - first:
+      213: -1614745991531082533
+    second: ground-shadow_93
+  - first:
+      213: 7957253961247057503
+    second: ground-shadow_94
+  - first:
+      213: 3949053531246063496
+    second: ground-shadow_95
+  - first:
+      213: -2317646709020495942
+    second: ground-shadow_96
+  - first:
+      213: 1077997695684222927
+    second: ground-shadow_97
+  - first:
+      213: 3950718065720707013
+    second: ground-shadow_98
+  - first:
+      213: 3760533477175905133
+    second: ground-shadow_99
+  - first:
+      213: -6556721017345458609
+    second: ground-shadow_100
+  - first:
+      213: 375056375783207240
+    second: ground-shadow_101
+  - first:
+      213: -8509241604859585304
+    second: ground-shadow_102
+  - first:
+      213: -5985142281008896980
+    second: ground-shadow_103
+  - first:
+      213: 3804722123121282498
+    second: ground-shadow_104
+  - first:
+      213: -7304173497927657251
+    second: ground-shadow_105
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ground-shadow_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 1482
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb3c8e9fa8e02970800000000000000
+      internalID: 8728231918820932540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_1
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 775
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f091e523f15351a0800000000000000
+      internalID: -6822018905781726984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 553
+        width: 49
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd202aea13a16140800000000000000
+      internalID: 4711226021198704125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_3
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 757
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5d169162499a6f0800000000000000
+      internalID: -672843777959668301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_4
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 758
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f458395f3cc9f7330800000000000000
+      internalID: 3710856983429219663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_5
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 759
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcd059660fcab560800000000000000
+      internalID: 7330398969942564053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_6
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 575
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263bfb28bc06534e0800000000000000
+      internalID: -2002588032108088478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_7
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 577
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1c9f189a58b1660800000000000000
+      internalID: 7357621379316433360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_8
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 559
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4686d37e08d8f6490800000000000000
+      internalID: -7750820848906442652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_9
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 559
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb086e4e06395f40800000000000000
+      internalID: 5717660636996439033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_10
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 559
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c451ad8b813adc0800000000000000
+      internalID: -3629029692518609889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_11
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 497
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264d2406a5ff020c0800000000000000
+      internalID: -4602398055545514910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_12
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 500
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cee822e4f6c7050800000000000000
+      internalID: 5799632801524280323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 22
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54e1966a1da791a0800000000000000
+      internalID: -6802778383218252708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 423
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4b1fef775bc5500800000000000000
+      internalID: 386383195030009081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_15
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 445
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfd0d576335bfb90800000000000000
+      internalID: -7207075285306384462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_16
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 441
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dd91c31f6614730800000000000000
+      internalID: 3981576731853708588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_17
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 438
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a287f9adcc6331730800000000000000
+      internalID: 3968575950112651306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_18
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 442
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f61ae98d4108cfe0800000000000000
+      internalID: -1168682670764714247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_19
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 447
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0123cca79d5c21fb0800000000000000
+      internalID: -4678459525025746416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_20
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 437
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed4876de4ac55940800000000000000
+      internalID: 5284352177743613414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_21
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 407
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faa2f1f0d7f5f1e0800000000000000
+      internalID: -2164551569097184524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_22
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 391
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820d3c54f6774ea00800000000000000
+      internalID: 784883554864844840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_23
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 326
+        width: 26
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078fb314cb81e4770800000000000000
+      internalID: 8596835935524223088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_24
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 375
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946eb9daf165f9e00800000000000000
+      internalID: 1053655531884635721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_25
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 369
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4845904074ac63e00800000000000000
+      internalID: 1024228371632575620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_26
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 309
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f9e67fed40bcc00800000000000000
+      internalID: 921835904407871325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_27
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 286
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2648b9ad4db82f860800000000000000
+      internalID: 7562260470625436770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_28
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 293
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e500692e54c4a3860800000000000000
+      internalID: 7510399191631659102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 207
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d477c64b3c17c5a20800000000000000
+      internalID: 3052439732809922381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_30
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 257
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e2812c8453f4b30800000000000000
+      internalID: 4273693158008172066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_31
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 207
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30092bb9e343b160800000000000000
+      internalID: 7040045313656684602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_32
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 212
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2389d53899ecf35d0800000000000000
+      internalID: -3080516461368862670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_33
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305dc979ea67301e0800000000000000
+      internalID: -2232810498005609213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_34
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 214
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e6f679925ef8f80800000000000000
+      internalID: -8102005237819150754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_35
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 205
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb178e6fadc269f0800000000000000
+      internalID: -476592457190532125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_36
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 165
+        width: 41
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080963673ad4f1460800000000000000
+      internalID: 7214570492529119360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_37
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 217
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68287b06f86f70a80800000000000000
+      internalID: -8500554675975126394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_38
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 199
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2fa73691839e5e0800000000000000
+      internalID: -1879909687756131624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_39
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 183
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962be892d26867a00800000000000000
+      internalID: 753937516160004713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_40
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 198
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b7b74f67723ee30800000000000000
+      internalID: 4531509041926208355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_41
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 181
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b8091edc1c5ace0800000000000000
+      internalID: -1394495419604497564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_42
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 199
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8705946e34dc9f0800000000000000
+      internalID: -446626131688261383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_43
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 180
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931726d5bbdc84950800000000000000
+      internalID: 6433618272308064569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_44
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 183
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056438e7e90dd5220800000000000000
+      internalID: 2476364749269583440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_45
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 181
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab565ef9fbf0bd00800000000000000
+      internalID: 986565369526639530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_46
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 179
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8016bb869ac9a1ba0800000000000000
+      internalID: -6117404892408880888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_47
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc38d3ed034bd070800000000000000
+      internalID: 8132167279083797746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_48
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 183
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335aa2f98edc6abb0800000000000000
+      internalID: -4925022743496579789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_49
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 168
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9975432380463650800000000000000
+      internalID: 6212223667980827034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_50
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 174
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51ee4e393c3ebfe0800000000000000
+      internalID: -1171432636513590949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_51
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 174
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43eaf35dd5a718330800000000000000
+      internalID: 3711382111358266932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_52
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 170
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b20893b53da5c50800000000000000
+      internalID: 6654863788153514820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_53
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 167
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db74b49049ff14f90800000000000000
+      internalID: -6971009736916645955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_54
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 175
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14422a244efabb860800000000000000
+      internalID: 7546818995494724673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_55
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 175
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d2bfe016ba40c70800000000000000
+      internalID: 8936455993961426295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_56
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 180
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fffc004929862f40800000000000000
+      internalID: 5703396788372570099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_57
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 173
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31950f006b1e94480800000000000000
+      internalID: -8914345815587137261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_58
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 182
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509dc3d13a80f3db0800000000000000
+      internalID: -4810116380345181947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_59
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 183
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a6ed8f96cccbf80800000000000000
+      internalID: -8089366075145295333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 49
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eacd6df52f75fa40800000000000000
+      internalID: 5401363129243126497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_61
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 158
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708fadf9029ed5040800000000000000
+      internalID: 4638119517591631879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_62
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 158
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da1837214a766e50800000000000000
+      internalID: 6802258707439164115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_63
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 158
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb375af5dce388290800000000000000
+      internalID: -7887985695545527361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_64
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 160
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc19d5bfd1478d10800000000000000
+      internalID: 2127741778040265947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_65
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 167
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91be31eaad5bccfa0800000000000000
+      internalID: -5779044270995150055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_66
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 165
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83cb05e1f8fc6a10800000000000000
+      internalID: 1904170460284437390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_67
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 158
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa02b3920ead086d0800000000000000
+      internalID: -2990149496274739030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_68
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 167
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005009dbc41c97050800000000000000
+      internalID: 5798878530558231808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_69
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 151
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db6255251c836c70800000000000000
+      internalID: 8963161705845779414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_70
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 149
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fedbddfb8d40510800000000000000
+      internalID: 1514573693273894763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_71
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 143
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1487e484e30c9a5b0800000000000000
+      internalID: -5356538908046886847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_72
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 147
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c9fef99c4045a70800000000000000
+      internalID: 8814675634689121281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_73
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 135
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce61b69abcdd39c0800000000000000
+      internalID: -3945755004556448055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_74
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 143
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c26d659240a6d670800000000000000
+      internalID: 8563207949326836419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_75
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 127
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1558d49da6ba4300800000000000000
+      internalID: 237202787033175326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_76
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 135
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32fb99414c104a60800000000000000
+      internalID: 7656150433263252031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_77
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 135
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da90852e16dae930800000000000000
+      internalID: 4173383429678734041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_78
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 151
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec72261c792a45ab0800000000000000
+      internalID: -5020208911943063602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_79
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 143
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb533292f3ef11e0800000000000000
+      internalID: -2224809059923305492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_80
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 103
+        width: 16
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa8cc63ac91d9bc0800000000000000
+      internalID: -3774832556373144840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_81
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 136
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc822b33d6b128c0800000000000000
+      internalID: -4025735573546038068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_82
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 128
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ac891b9360ddef0800000000000000
+      internalID: -81902373360317821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_83
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 128
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b6a17f57c3acf30800000000000000
+      internalID: 4596552847039556379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_84
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 123
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0fc92d7025c0fe0800000000000000
+      internalID: -1221511205372497756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_85
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 135
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1753d1a34b721480800000000000000
+      internalID: -8929939580714264805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_86
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 110
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95942589e21f401f0800000000000000
+      internalID: -1079472828235757223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_87
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 117
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb0c872985342ca0800000000000000
+      internalID: -6042645936834081826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_88
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 111
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c77ea402ef7b160800000000000000
+      internalID: 7041375957066153050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_89
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 116
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48568a45238a7fa40800000000000000
+      internalID: 5401971212176352644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_90
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 111
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbfa2de5659159f0800000000000000
+      internalID: -481439420148679689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_91
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 103
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0d1259325583dd0800000000000000
+      internalID: -2506159581317443362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_92
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 103
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3aa914f9cd27d580800000000000000
+      internalID: -8802516601265345988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_93
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 93
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdccd4473154799e0800000000000000
+      internalID: -1614745991531082533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_94
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 78
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5663b38158dd6e60800000000000000
+      internalID: 7957253961247057503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_95
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 103
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f6ce0834bddc630800000000000000
+      internalID: 3949053531246063496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_96
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 81
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfeaf9f89016dfd0800000000000000
+      internalID: -2317646709020495942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_97
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 103
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf92f75131d5fe00800000000000000
+      internalID: 1077997695684222927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_98
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 71
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c740032625c3d630800000000000000
+      internalID: 3950718065720707013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_99
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 73
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bc809f549103430800000000000000
+      internalID: 3760533477175905133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_100
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 51
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e39c549f8d105a0800000000000000
+      internalID: -6556721017345458609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_101
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 47
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841bd4169c7743500800000000000000
+      internalID: 375056375783207240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_102
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 23
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec9e5228d919e980800000000000000
+      internalID: -8509241604859585304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_103
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 23
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c242b4a5ec080fca0800000000000000
+      internalID: -5985142281008896980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_104
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdc6b9dc961dc430800000000000000
+      internalID: 3804722123121282498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground-shadow_105
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 15
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8133e17ec52aa90800000000000000
+      internalID: -7304173497927657251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ground-shadow_0: 8728231918820932540
+      ground-shadow_1: -6822018905781726984
+      ground-shadow_10: -3629029692518609889
+      ground-shadow_100: -6556721017345458609
+      ground-shadow_101: 375056375783207240
+      ground-shadow_102: -8509241604859585304
+      ground-shadow_103: -5985142281008896980
+      ground-shadow_104: 3804722123121282498
+      ground-shadow_105: -7304173497927657251
+      ground-shadow_11: -4602398055545514910
+      ground-shadow_12: 5799632801524280323
+      ground-shadow_13: -6802778383218252708
+      ground-shadow_14: 386383195030009081
+      ground-shadow_15: -7207075285306384462
+      ground-shadow_16: 3981576731853708588
+      ground-shadow_17: 3968575950112651306
+      ground-shadow_18: -1168682670764714247
+      ground-shadow_19: -4678459525025746416
+      ground-shadow_2: 4711226021198704125
+      ground-shadow_20: 5284352177743613414
+      ground-shadow_21: -2164551569097184524
+      ground-shadow_22: 784883554864844840
+      ground-shadow_23: 8596835935524223088
+      ground-shadow_24: 1053655531884635721
+      ground-shadow_25: 1024228371632575620
+      ground-shadow_26: 921835904407871325
+      ground-shadow_27: 7562260470625436770
+      ground-shadow_28: 7510399191631659102
+      ground-shadow_29: 3052439732809922381
+      ground-shadow_3: -672843777959668301
+      ground-shadow_30: 4273693158008172066
+      ground-shadow_31: 7040045313656684602
+      ground-shadow_32: -3080516461368862670
+      ground-shadow_33: -2232810498005609213
+      ground-shadow_34: -8102005237819150754
+      ground-shadow_35: -476592457190532125
+      ground-shadow_36: 7214570492529119360
+      ground-shadow_37: -8500554675975126394
+      ground-shadow_38: -1879909687756131624
+      ground-shadow_39: 753937516160004713
+      ground-shadow_4: 3710856983429219663
+      ground-shadow_40: 4531509041926208355
+      ground-shadow_41: -1394495419604497564
+      ground-shadow_42: -446626131688261383
+      ground-shadow_43: 6433618272308064569
+      ground-shadow_44: 2476364749269583440
+      ground-shadow_45: 986565369526639530
+      ground-shadow_46: -6117404892408880888
+      ground-shadow_47: 8132167279083797746
+      ground-shadow_48: -4925022743496579789
+      ground-shadow_49: 6212223667980827034
+      ground-shadow_5: 7330398969942564053
+      ground-shadow_50: -1171432636513590949
+      ground-shadow_51: 3711382111358266932
+      ground-shadow_52: 6654863788153514820
+      ground-shadow_53: -6971009736916645955
+      ground-shadow_54: 7546818995494724673
+      ground-shadow_55: 8936455993961426295
+      ground-shadow_56: 5703396788372570099
+      ground-shadow_57: -8914345815587137261
+      ground-shadow_58: -4810116380345181947
+      ground-shadow_59: -8089366075145295333
+      ground-shadow_6: -2002588032108088478
+      ground-shadow_60: 5401363129243126497
+      ground-shadow_61: 4638119517591631879
+      ground-shadow_62: 6802258707439164115
+      ground-shadow_63: -7887985695545527361
+      ground-shadow_64: 2127741778040265947
+      ground-shadow_65: -5779044270995150055
+      ground-shadow_66: 1904170460284437390
+      ground-shadow_67: -2990149496274739030
+      ground-shadow_68: 5798878530558231808
+      ground-shadow_69: 8963161705845779414
+      ground-shadow_7: 7357621379316433360
+      ground-shadow_70: 1514573693273894763
+      ground-shadow_71: -5356538908046886847
+      ground-shadow_72: 8814675634689121281
+      ground-shadow_73: -3945755004556448055
+      ground-shadow_74: 8563207949326836419
+      ground-shadow_75: 237202787033175326
+      ground-shadow_76: 7656150433263252031
+      ground-shadow_77: 4173383429678734041
+      ground-shadow_78: -5020208911943063602
+      ground-shadow_79: -2224809059923305492
+      ground-shadow_8: -7750820848906442652
+      ground-shadow_80: -3774832556373144840
+      ground-shadow_81: -4025735573546038068
+      ground-shadow_82: -81902373360317821
+      ground-shadow_83: 4596552847039556379
+      ground-shadow_84: -1221511205372497756
+      ground-shadow_85: -8929939580714264805
+      ground-shadow_86: -1079472828235757223
+      ground-shadow_87: -6042645936834081826
+      ground-shadow_88: 7041375957066153050
+      ground-shadow_89: 5401971212176352644
+      ground-shadow_9: 5717660636996439033
+      ground-shadow_90: -481439420148679689
+      ground-shadow_91: -2506159581317443362
+      ground-shadow_92: -8802516601265345988
+      ground-shadow_93: -1614745991531082533
+      ground-shadow_94: 7957253961247057503
+      ground-shadow_95: 3949053531246063496
+      ground-shadow_96: -2317646709020495942
+      ground-shadow_97: 1077997695684222927
+      ground-shadow_98: 3950718065720707013
+      ground-shadow_99: 3760533477175905133
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

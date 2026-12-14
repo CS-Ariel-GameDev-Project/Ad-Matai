@@ -27,7 +27,8 @@ public class CommanderChecklistTests : RuntimeGameTests
         Assert.That(rows[0].isConnected && rows[1].isConnected, Is.True);
         Assert.That(rows[2].isConnected, Is.True);
         Assert.That(rows[2].game, Is.EqualTo(MinigameId.GuardDuty));
-        Assert.That(rows[3].isConnected, Is.False);
+        Assert.That(rows[3].isConnected, Is.True);
+        Assert.That(rows[3].game, Is.EqualTo(MinigameId.Marching));
 
         interaction.Interact();
         Assert.That(panel.activeSelf, Is.False, "A distant player cannot talk to the commander.");
@@ -36,9 +37,9 @@ public class CommanderChecklistTests : RuntimeGameTests
         yield return new WaitForFixedUpdate();
 
         // Check every combination, reopening the actual board after changing progress.
-        for (int combination = 0; combination < 8; combination++)
+        for (int combination = 0; combination < 16; combination++)
         {
-            for (int i = 0; i < 3; i++)
+            for (int i = 0; i < 4; i++)
             {
                 if ((combination & (1 << i)) != 0) GameProgress.CompleteTutorial(rows[i].game);
                 else GameProgress.ResetTutorial(rows[i].game);
@@ -54,9 +55,18 @@ public class CommanderChecklistTests : RuntimeGameTests
                 if (rows[i].isConnected)
                     Assert.That(GameProgress.HasCompletedTutorial(rows[i].game), Is.EqualTo(expected));
             }
-            Assert.That(message.text, Does.Contain("עוד לא סיימת"), "Unconnected stations must not be marked complete.");
+            Assert.That(message.text, Does.Contain(combination == 15 ? "עברת את כל ההדרכות" : "עוד לא סיימת"));
             panel.transform.Find("CloseChecklistButton").GetComponent<UnityEngine.UI.Button>().onClick.Invoke();
             Assert.That(panel.activeSelf, Is.False);
+            if (combination == 15)
+            {
+                // The completed board continues into the weekly assignments offer.
+                Assert.That(player.enabled, Is.False);
+                var weeklyDialogue = Object.FindFirstObjectByType<CommanderWeeklyDialogue>();
+                weeklyDialogue.NextLine();
+                weeklyDialogue.NextLine();
+                weeklyDialogue.ReturnToTraining();
+            }
             Assert.That(player.enabled, Is.True);
             board.CloseChecklist();
         }

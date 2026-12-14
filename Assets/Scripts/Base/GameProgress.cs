@@ -3,6 +3,26 @@ using UnityEngine;
 // Saves tutorial completion independently for each minigame.
 public static class GameProgress
 {
+    public static bool HasCompletedAnyTutorial
+    {
+        get
+        {
+            foreach (MinigameId game in System.Enum.GetValues(typeof(MinigameId)))
+                if (HasCompletedTutorial(game)) return true;
+            return false;
+        }
+    }
+
+    public static bool HasCompletedAllTutorials
+    {
+        get
+        {
+            foreach (MinigameId game in System.Enum.GetValues(typeof(MinigameId)))
+                if (!HasCompletedTutorial(game)) return false;
+            return true;
+        }
+    }
+
     private static string TutorialKey(MinigameId game)
     {
         switch (game)
@@ -10,6 +30,7 @@ public static class GameProgress
             case MinigameId.Kitchen: return "KitchenTutorialCompleted";
             // Keep the original guard tutorial key so existing progress is preserved.
             case MinigameId.GuardDuty: return "GuardDuty_HasCompletedTutorial";
+            case MinigameId.Marching: return "MarchingTutorialCompleted";
             default: return "RangeTutorialCompleted";
         }
     }
@@ -32,6 +53,13 @@ public static class GameProgress
     public static void ResetTutorial(MinigameId game)
     {
         PlayerPrefs.DeleteKey(TutorialKey(game));
+        PlayerPrefs.Save();
+    }
+
+    public static void ResetAllTutorials()
+    {
+        foreach (MinigameId game in System.Enum.GetValues(typeof(MinigameId)))
+            PlayerPrefs.DeleteKey(TutorialKey(game));
         PlayerPrefs.Save();
     }
 }

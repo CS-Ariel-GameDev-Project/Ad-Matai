@@ -30,7 +30,9 @@ public sealed class SimpleTriggerHappyBot : IShootingRangeBot
         for (int i = 0; i < activeTargets.Count; i++)
         {
             Target candidate = activeTargets[i];
-            if (candidate == null || !candidate.isActiveAndEnabled)
+            // Hit targets remain visible briefly while their collider is already disabled.
+            if (candidate == null || !candidate.isActiveAndEnabled ||
+                !candidate.GetComponent<Collider2D>().enabled)
                 continue;
 
             FireAt(candidate);
@@ -81,7 +83,8 @@ public sealed class SmartRedOnlyBot : IShootingRangeBot
         for (int i = 0; i < activeTargets.Count; i++)
         {
             Target candidate = activeTargets[i];
-            if (candidate == null || !candidate.isActiveAndEnabled)
+            if (candidate == null || !candidate.isActiveAndEnabled ||
+                !candidate.GetComponent<Collider2D>().enabled)
                 continue;
 
             if (candidate.IsPenaltyTarget)

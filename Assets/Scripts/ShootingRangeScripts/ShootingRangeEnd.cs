@@ -28,6 +28,7 @@ public class ShootingRangeEnd : MonoBehaviour
     {
         // Stop shooting and display the result reported by the timer.
         shooter.enabled = false;
+        if (WeeklyGameSequence.TryCompleteRound(MinigameId.ShootingRange, finalScore >= requiredScore)) return;
         resultTitle.text = finalScore >= requiredScore ? "השלב הושלם!" : "לא הגעת ליעד";
         finalScoreText.text = $"{finalScore} / {requiredScore}";
         endPanel.SetActive(true);

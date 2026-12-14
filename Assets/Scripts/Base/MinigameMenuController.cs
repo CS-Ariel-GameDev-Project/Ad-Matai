@@ -89,7 +89,10 @@ public class MinigameMenuController : MonoBehaviour
             return;
 
         isLoading = true;
-        MinigameSession.Select(currentStation.Game, mode, player.transform.position);
+        // Physics is authoritative; an interpolated Transform can still show an older position.
+        var playerBody = player.GetComponent<Rigidbody2D>();
+        Vector2 returnPosition = playerBody != null ? playerBody.position : (Vector2)player.transform.position;
+        MinigameSession.Select(currentStation.Game, mode, returnPosition);
         SceneManager.LoadSceneAsync(currentStation.SceneName);
     }
 }

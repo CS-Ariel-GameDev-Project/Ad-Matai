@@ -71,6 +71,8 @@ public class KitchenRoundView : MonoBehaviour
         if (!round.IsTimed)
             return;
 
+        if (WeeklyGameSequence.TryCompleteRound(MinigameId.Kitchen, round.HasReachedGoal)) return;
+
         finalCountText.text = $"{round.CustomersServed} / {round.RequiredCustomers}";
         resultTitle.text = round.HasReachedGoal ? "השלב הושלם!" : "לא הגעת ליעד";
         endPanel.SetActive(true);
