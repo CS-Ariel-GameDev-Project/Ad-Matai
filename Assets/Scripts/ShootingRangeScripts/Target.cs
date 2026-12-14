@@ -56,13 +56,17 @@ public class Target : MonoBehaviour, IPointerDownHandler
             TargetEvents.TriggerScoreHit();
         }
 
-        if (brokenSprite != null && spriteRenderer != null)
+        if (brokenSprite != null && spriteRenderer != null && Application.isPlaying)
         {
             StartCoroutine(ShatterRoutine());
         }
-        else
+        else if (Application.isPlaying)
         {
             Destroy(gameObject);
+        }
+        else
+        {
+            DestroyImmediate(gameObject);
         }
     }
 
