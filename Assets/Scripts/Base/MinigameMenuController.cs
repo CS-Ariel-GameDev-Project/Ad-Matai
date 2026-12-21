@@ -31,7 +31,7 @@ public class MinigameMenuController : MonoBehaviour
 
     public void OpenMenu(MinigameStation station)
     {
-        if (isOpen || isLoading || station == null)
+        if (isOpen || isLoading || station == null || !player.isActiveAndEnabled)
             return;
 
         // Completing the tutorial unlocks the difficulty menu.

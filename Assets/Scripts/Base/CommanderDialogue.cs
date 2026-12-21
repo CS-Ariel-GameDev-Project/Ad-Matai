@@ -9,6 +9,7 @@ public class CommanderDialogue : MonoBehaviour
     [SerializeField] private GameObject dialoguePanel;
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private PlayerMovement player;
+    [SerializeField] private GameObject continueHint;
 
     [Header("Dialogue Lines")]
     [SerializeField, TextArea(2, 4)]
@@ -35,6 +36,16 @@ public class CommanderDialogue : MonoBehaviour
     public void BeginDialogue()
     {
         BeginDialogue(lines);
+    }
+
+    // Ambient NPCs may use the common panel only while the player has control.
+    public bool TryBeginNearbyDialogue(string[] messages, Action completed)
+    {
+        if (!player.isActiveAndEnabled || isOpen || messages == null || messages.Length == 0)
+            return false;
+
+        BeginDialogue(messages, completed);
+        return true;
     }
 
     // Other base conversations can reuse the same panel and click-to-continue behaviour.
@@ -77,6 +88,7 @@ public class CommanderDialogue : MonoBehaviour
         // Keep Hebrew text in its logical order in the Inspector.
         dialogueText.isRightToLeftText = true;
         dialogueText.text = activeLines[currentLine];
+        if (continueHint != null) continueHint.SetActive(currentLine == 0);
     }
 
     private void EndDialogue()

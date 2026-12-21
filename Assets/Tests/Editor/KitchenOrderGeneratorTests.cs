@@ -59,4 +59,18 @@ public class KitchenOrderGeneratorTests : IsolatedGameTests
         for (int i = 0; i < 20; i++)
             Assert.That(generator.CreateOrder().Length, Is.InRange(expectedMin, expectedMax));
     }
+
+    [Test]
+    public void MediumOrderWeights_ProduceTheRequestedMix()
+    {
+        generator.ConfigureOrders(1, 3, new Vector3(10, 60, 30));
+        int[] counts = new int[4];
+        const int sampleSize = 3000;
+        for (int i = 0; i < sampleSize; i++)
+            counts[generator.CreateOrder().Length]++;
+
+        Assert.That((float)counts[1] / sampleSize, Is.InRange(.07f, .13f));
+        Assert.That((float)counts[2] / sampleSize, Is.InRange(.57f, .63f));
+        Assert.That((float)counts[3] / sampleSize, Is.InRange(.27f, .33f));
+    }
 }

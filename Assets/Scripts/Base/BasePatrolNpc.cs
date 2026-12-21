@@ -1,6 +1,4 @@
-using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class BasePatrolNpc : MonoBehaviour
 {
@@ -40,10 +38,9 @@ public class BasePatrolNpc : MonoBehaviour
     [SerializeField] private bool sortByYPosition = false;
     [SerializeField] private int sortingOrderOffset = 1;
 
-    [Header("Dialogue Banner (Reuse DialogueCanvas)")]
+    [Header("Nearby Conversation")]
     [SerializeField] private Transform playerTransform;
-    [SerializeField] private GameObject dialoguePanelRoot;
-    [SerializeField] private TMP_Text dialogueText;
+    [SerializeField] private CommanderDialogue dialogue;
     [SerializeField] private float talkRadius = DefaultTalkRadius;
     [SerializeField]
     private string[] dialogueLines =
@@ -53,7 +50,6 @@ public class BasePatrolNpc : MonoBehaviour
     };
 
     private static readonly int[] WalkSequence = { 1, 0, 2, 0 };
-    private static BasePatrolNpc activeSpeaker;
 
     private int currentWaypointIndex;
     private int waypointDirection = 1;
@@ -63,9 +59,7 @@ public class BasePatrolNpc : MonoBehaviour
     private FacingDirection currentFacing = FacingDirection.Down;
     private bool isWalking;
     private bool isTalkingToPlayer;
-    private bool wasPlayerInRange;
-    private int currentLineIndex;
-    private bool conversationFinishedForVisit;
+    private bool spokeThisVisit;
 
     private void Awake()
     {
@@ -77,11 +71,6 @@ public class BasePatrolNpc : MonoBehaviour
 
     private void Update()
     {
-        isTalkingToPlayer = false;
-
-        if (playerTransform != null)
-            UpdatePlayerProximity();
-
         if (!isTalkingToPlayer)
             UpdateMovement();
 
@@ -90,6 +79,28 @@ public class BasePatrolNpc : MonoBehaviour
         if (sortByYPosition && spriteRenderer != null)
             spriteRenderer.sortingOrder = Mathf.RoundToInt(-transform.position.y * SortingPrecisionMultiplier) + sortingOrderOffset;
     }
+
+    // A station's explicit interaction is processed in Update before an NPC can speak.
+    private void LateUpdate()
+    {
+        if (isTalkingToPlayer || playerTransform == null || dialogue == null) return;
+
+        Vector2 delta = playerTransform.position - transform.position;
+        if (delta.sqrMagnitude > talkRadius * talkRadius)
+        {
+            spokeThisVisit = false;
+            return;
+        }
+
+        if (spokeThisVisit || !dialogue.TryBeginNearbyDialogue(dialogueLines, FinishTalking)) return;
+        spokeThisVisit = true;
+        isTalkingToPlayer = true;
+        isWalking = false;
+        currentFacing = ResolveFacing(delta);
+        ApplySpriteFrame(0);
+    }
+
+    private void FinishTalking() => isTalkingToPlayer = false;
 
     private void UpdateMovement()
     {
@@ -193,80 +204,4 @@ public class BasePatrolNpc : MonoBehaviour
             spriteRenderer.sprite = sheetSprites[index];
     }
 
-    private void UpdatePlayerProximity()
-    {
-        Vector2 delta = playerTransform.position - transform.position;
-        bool isInRange = delta.sqrMagnitude <= talkRadius * talkRadius;
-
-        if (!isInRange)
-        {
-            if (wasPlayerInRange)
-                EndConversation();
-
-            wasPlayerInRange = false;
-            conversationFinishedForVisit = false;
-            return;
-        }
-
-        if (!wasPlayerInRange && !conversationFinishedForVisit)
-            StartConversation();
-
-        wasPlayerInRange = true;
-
-        if (activeSpeaker == this)
-        {
-            isTalkingToPlayer = true;
-            isWalking = false;
-            currentFacing = ResolveFacing(delta);
-            ApplySpriteFrame(0);
-
-            if (WasMouseClickedThisFrame())
-                AdvanceDialogueLine();
-        }
-    }
-
-    private void StartConversation()
-    {
-        if (dialoguePanelRoot == null || dialogueText == null || dialogueLines == null || dialogueLines.Length == 0)
-            return;
-
-        if (activeSpeaker != null && activeSpeaker != this)
-            return;
-
-        activeSpeaker = this;
-        currentLineIndex = 0;
-        dialogueText.text = dialogueLines[currentLineIndex];
-        dialoguePanelRoot.SetActive(true);
-    }
-
-    private void AdvanceDialogueLine()
-    {
-        currentLineIndex++;
-        if (currentLineIndex < dialogueLines.Length)
-        {
-            dialogueText.text = dialogueLines[currentLineIndex];
-        }
-        else
-        {
-            conversationFinishedForVisit = true;
-            EndConversation();
-        }
-    }
-
-    private void EndConversation()
-    {
-        if (activeSpeaker == this)
-            activeSpeaker = null;
-
-        if (dialoguePanelRoot != null)
-            dialoguePanelRoot.SetActive(false);
-    }
-
-    private static bool WasMouseClickedThisFrame()
-    {
-        if (Mouse.current != null)
-            return Mouse.current.leftButton.wasPressedThisFrame;
-
-        return Input.GetMouseButtonDown(0);
-    }
 }

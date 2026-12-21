@@ -277,17 +277,17 @@ MonoBehaviour:
   mediumPreset:
     label: Medium
     shiftDurationSeconds: 30
-    maxTiltAngle: 31
-    gravityTorque: 110
+    maxTiltAngle: 32
+    gravityTorque: 105
     playerTorque: 185
-    drowsinessJitter: 52
+    drowsinessJitter: 48
   hardPreset:
     label: Hard
     shiftDurationSeconds: 30
-    maxTiltAngle: 26
-    gravityTorque: 150
-    playerTorque: 245
-    drowsinessJitter: 74
+    maxTiltAngle: 30
+    gravityTorque: 120
+    playerTorque: 220
+    drowsinessJitter: 60
 --- !u!114 &49002697
 MonoBehaviour:
   m_ObjectHideFlags: 0

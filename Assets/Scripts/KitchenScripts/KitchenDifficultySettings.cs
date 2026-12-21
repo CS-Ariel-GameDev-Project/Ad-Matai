@@ -49,6 +49,8 @@ public class KitchenDifficultySettings : MonoBehaviour
         maxItems = 3,
         requiredCustomers = 8
     };
+    [SerializeField, Tooltip("Relative weights for orders with one, two and three items in Medium.")]
+    private Vector3 mediumItemCountWeights = new Vector3(10, 60, 30);
 
     private void Awake()
     {
@@ -85,7 +87,8 @@ public class KitchenDifficultySettings : MonoBehaviour
                 break;
         }
 
-        orderGenerator.ConfigureOrders(settings.minItems, settings.maxItems);
+        Vector3 weights = difficulty == KitchenDifficulty.Medium ? mediumItemCountWeights : Vector3.zero;
+        orderGenerator.ConfigureOrders(settings.minItems, settings.maxItems, weights);
         roundTimer.ConfigureRound(settings.roundDuration);
         round.ConfigureRound(settings.requiredCustomers, true);
     }

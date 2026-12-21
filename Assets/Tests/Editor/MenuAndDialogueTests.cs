@@ -133,4 +133,21 @@ public class MenuAndDialogueTests : IsolatedGameTests
         Assert.That(panel.activeSelf, Is.False);
         Assert.That(player.enabled, Is.True);
     }
+
+    [Test]
+    public void NearbyConversationAndStationMenu_CannotInterruptEachOther()
+    {
+        var dialogue = CreateDialogue(new[] { "שלום" });
+        menu.OpenMenu(station);
+        Assert.That(dialogue.TryBeginNearbyDialogue(new[] { "שיחה" }, null), Is.False);
+        menu.CloseMenu();
+
+        Assert.That(dialogue.TryBeginNearbyDialogue(new[] { "שיחה" }, null), Is.True);
+        menu.OpenMenu(station);
+        Assert.That(GameTestTools.Get<bool>(menu, "isOpen"), Is.False);
+
+        dialogue.NextLine();
+        menu.OpenMenu(station);
+        Assert.That(GameTestTools.Get<bool>(menu, "isOpen"), Is.True);
+    }
 }

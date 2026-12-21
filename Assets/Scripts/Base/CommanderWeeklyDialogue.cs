@@ -18,7 +18,7 @@ public class CommanderWeeklyDialogue : MonoBehaviour
 
     [Header("Commander Messages")]
     [SerializeField] private string firstLine = "יפה, חייל. עברת את כל ההדרכות.";
-    [SerializeField] private string secondLine = "עכשיו נראה מה אתה שווה בלי שמסבירים לך כל דבר.";
+    [SerializeField] private string secondLine = "משימות השבוע ייתנו לך ניסיון שיעזור לך לעלות בדרגה.";
     [SerializeField] private string homeQuestion = "רוצה לצאת הביתה?";
     [SerializeField] private string weeklyTasksLine = "קודם מסיימים את המשימות של השבוע.";
     [SerializeField] private string repeatWeeklyTasksLine = "בוא תעשה את המשימות השבועיות.";

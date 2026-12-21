@@ -6587,6 +6587,7 @@ MonoBehaviour:
     maxItems: 3
     roundDuration: 30
     requiredCustomers: 8
+  mediumItemCountWeights: {x: 10, y: 60, z: 30}
 --- !u!4 &1694166622
 Transform:
   m_ObjectHideFlags: 0

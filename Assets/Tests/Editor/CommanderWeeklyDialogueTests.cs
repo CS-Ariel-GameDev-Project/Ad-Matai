@@ -35,7 +35,7 @@ public class CommanderWeeklyDialogueTests : RuntimeGameTests
         Assert.That(panel.activeSelf, Is.True);
         Assert.That(player.enabled, Is.False);
         Assert.That(lines[0].text, Is.EqualTo("יפה, חייל. עברת את כל ההדרכות."));
-        Assert.That(lines[1].text, Is.EqualTo("עכשיו נראה מה אתה שווה בלי שמסבירים לך כל דבר."));
+        Assert.That(lines[1].text, Is.EqualTo("משימות השבוע ייתנו לך ניסיון שיעזור לך לעלות בדרגה."));
 
         // Choices must not skip the explanation pages.
         dialogue.AcceptAssignments();
