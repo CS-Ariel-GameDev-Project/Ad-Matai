@@ -23,7 +23,7 @@ public static class GameProgress
         }
     }
 
-    private static string TutorialKey(MinigameId game)
+    internal static string TutorialKey(MinigameId game)
     {
         switch (game)
         {
@@ -47,6 +47,7 @@ public static class GameProgress
     {
         PlayerPrefs.SetInt(TutorialKey(game), 1);
         PlayerPrefs.Save();
+        CloudProgress.SaveCheckpoint();
     }
 
     // Allows testing the first-time experience again during development.

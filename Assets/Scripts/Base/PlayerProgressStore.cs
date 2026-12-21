@@ -25,6 +25,7 @@ public static class PlayerProgressStore
     {
         PlayerPrefs.SetInt(IntroductionSeenKey, 1);
         PlayerPrefs.Save();
+        CloudProgress.SaveCheckpoint();
     }
 
     // Delete only this game's progress keys, keeping unrelated preferences untouched.
@@ -51,6 +52,7 @@ public static class PlayerProgressStore
     {
         PlayerPrefs.SetInt(CompletedWeeksKey, CompletedWeeks + 1);
         PlayerPrefs.Save();
+        CloudProgress.SaveCheckpoint();
     }
 
     // Returns false when there is no award to collect. Overflow carries into the new rank.
@@ -58,6 +60,7 @@ public static class PlayerProgressStore
     {
         if (!HasPendingPromotion || Rank == SoldierRank.SamalRishon) return false;
         SaveProgress((SoldierRank)((int)Rank + 1), Experience - RankProgression.RequiredExperience(Rank));
+        CloudProgress.SaveCheckpoint();
         return true;
     }
 

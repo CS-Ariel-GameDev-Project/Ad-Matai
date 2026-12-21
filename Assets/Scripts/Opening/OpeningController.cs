@@ -62,8 +62,7 @@ public class OpeningController : MonoBehaviour
             return;
 
         hasStarted = true;
-        playButton.interactable = false;
-        if (newGameButton != null) newGameButton.interactable = false;
+        SetMenuInteractable(false);
 
         // Load the video before displaying it.
         videoPlayer.Prepare();
@@ -103,9 +102,14 @@ public class OpeningController : MonoBehaviour
         player.Stop();
         videoDisplay.SetActive(false);
         hasStarted = false;
-        playButton.interactable = true;
-        if (newGameButton != null) newGameButton.interactable = true;
+        SetMenuInteractable(true);
 
         Debug.LogError($"Intro video failed: {message}", this);
+    }
+
+    internal void SetMenuInteractable(bool interactable)
+    {
+        playButton.interactable = interactable;
+        if (newGameButton != null) newGameButton.interactable = interactable;
     }
 }

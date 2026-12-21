@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -26,9 +27,18 @@ public class DischargeSequence : MonoBehaviour
         isFinishing = false;
     }
 
-    private void FinishService()
+    private async void FinishService()
     {
         player.enabled = false;
+        try { await CloudProgress.ResetAsync(); }
+        catch (Exception error)
+        {
+            if (this == null) return;
+            Debug.LogWarning($"Discharge ended before cloud progress could reset: {error.Message}");
+            StartCoroutine(LoadTitle());
+            return;
+        }
+        if (this == null) return;
         PlayerProgressStore.ResetProgress();
         // Explicit defaults also override any development values in the base Inspector.
         PlayerProgressStore.SaveProgress(SoldierRank.Turai, 0);
