@@ -34,18 +34,15 @@
 
 בכניסה למשחק מוצג מסך הפתיחה של **"עד מתי?!"** עם חלון התחברות שבו השחקן מתבקש להזין שם משתמש באנגלית (**הזינו שם משתמש באנגלית**) וללחוץ על כפתור **התחבר**.
 
-<p align="center">
-  <img src="image_872e87.png" alt="מסך התחברות" width="700" />
-</p>
+<img width="1312" height="771" alt="image" src="https://github.com/user-attachments/assets/4e473755-5f43-47b9-ba72-b2b27f0525c1" />
 
 ### שלב ב': מסך הרשמה
 
 במידה ושם המשתמש שהוזן אינו קיים במערכת, השחקן מועבר אוטומטית למסך **הרשמה** עם הודעה ברורה: *"המשתמש לא קיים. אפשר להירשם כאן"*.
 כאן השחקן יכול ללחוץ על **הירשם** כדי ליצור משתמש חדש (למשל <span dir="ltr">`elon`</span>), או על **חזרה** כדי לחזור למסך ההתחברות.
 
-<p align="center">
-  <img src="image_872edb.png" alt="מסך הרשמה" width="700" />
-</p>
+<img width="1215" height="731" alt="image" src="https://github.com/user-attachments/assets/415c9f90-e745-49f7-92ca-e300fa52d112" />
+
 
 ## 4. שמירת נתוני השחקן בענן (Unity Cloud Save)
 
@@ -58,8 +55,4 @@
 | <span dir="ltr">`username`</span> | `"yovel"` | שם המשתמש הייחודי באנגלית שאיתו השחקן התחבר. |
 | <span dir="ltr">`xp`</span> | <span dir="ltr">`100`</span> | כמות נקודות הניסיון (XP) שצבר השחקן. |
 
-<p align="center">
-  <img src="image_878c58.png" alt="שמירת נתונים בענן של יוניטי" width="700" />
-</p>
-
-</div>
+<img width="781" height="273" alt="image" src="https://github.com/user-attachments/assets/daf4c8f5-3081-4e0b-85fd-7c82c71f7f89" />
