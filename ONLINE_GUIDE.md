@@ -23,6 +23,7 @@ git clone --branch codex/shooting-range-online --single-branch https://github.co
 `Assets/OnlineShootingRange/Scenes/OnlineShootingRangeLobby.unity`
 
 לחץ **Play**, הקלד שם של 2–16 תווים וצור חדר או הצטרף בקוד. **Fusion והגדרותיו כבר בריפו; אין צורך בייבוא נוסף או בחשבון Dashboard.** אם תמונות לא נטענות, ודא ש־Git LFS מותקן והרץ `git lfs pull`.
+<img width="1433" height="726" alt="image" src="https://github.com/user-attachments/assets/1a87efde-1c58-4714-8b61-cc8d9e6e1236" />
 
 ## 2. איך משחקים
 
@@ -35,6 +36,7 @@ git clone --branch codex/shooting-range-online --single-branch https://github.co
 - בסיום, בעל הניקוד הגבוה ביותר מנצח; ניקוד שווה במקום הראשון הוא תיקו. מוצגות תוצאות בגרף, ומוביל החדר יכול להחזיר את כולם לחדר לסיבוב נוסף.
 
 אם מישהו יוצא ונשארים לפחות שניים, הסיבוב ממשיך. אם המוביל יצא, ההובלה עוברת אוטומטית. החייל שיצא מוצג מעומעם וניקודו נשאר בתוצאות, אך הוא אינו מועמד לניצחון. אם נשאר רק שחקן אחד במהלך הסיבוב, הוא מופסק ללא מנצח; חוזרים לחדר ומצרפים עוד משתתפים. החדר סגור למצטרפים חדשים מהספירה לאחור ועד החזרה לחדר.
+<img width="1433" height="742" alt="image" src="https://github.com/user-attachments/assets/f98ec2d1-e560-4770-a6ac-e71694d7251d" />
 
 ## 3. איפה הקוד ומה כל רכיב עושה
 
@@ -71,3 +73,4 @@ git clone --branch codex/shooting-range-online --single-branch https://github.co
 אחרי ההעלאה ל־itch.io, ניכנס **משני מחשבים לאותו קישור** ונצטרף באותו קוד. נבדוק פגיעות משותפות, ירוקה, סיום, סיבוב נוסף וניתוקים.
 
 כבר נבדקו ארבעה חיבורי Photon במקביל מהעורך. בדיקת הבילד בדפדפנים נפרדים עדיין נדרשת. אם בונים מקומית, בפרופיל ה־Web הנפרד צריכה להיות מסומנת רק הסצנה `OnlineShootingRangeLobby` באינדקס 0.
+<img width="1435" height="733" alt="image" src="https://github.com/user-attachments/assets/e7867d07-f1d1-4f04-a97f-ca7ba81db054" />
